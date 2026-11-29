@@ -1,31 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-11-28 09:35 UTC_
+_Generated on: 2026-11-29 09:37 UTC_
 
-## A Practical Markdown & Obsidian Setup for Software Engineers (ADRs, Bug Logs, and Clean Git Sync)
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Most engineering knowledge bases fail for the exact same reason: they mix fragile workspace state with raw notes, rely on proprietary cloud exports, or dump everything into an unsearchable scratchpad. When your notes...
-- Link: https://dev.to/larkandlever/a-practical-markdown-obsidian-setup-for-software-engineers-adrs-bug-logs-and-clean-git-sync-567i
-
----
-
-## Building a Lightweight Markdown Table Formatter SDK in Python
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Building a Robust Markdown Table Formatter in Python When generating markdown documentation programmatically, formatting clean tables with consistent alignment ( left , right , center ) is often a repetitive and error...
-- Link: https://dev.to/bi_quang_f7db903e86c1505/building-a-lightweight-markdown-table-formatter-sdk-in-python-4dog
-
----
-
-## Digital Marketing Agency in Chennai: Grow Your Business Online with MS Digital Media
+## Crypto Compliance Interview Questions: 20 Questions for Exchanges and Payments
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: As a digital marketing agency in Chennai , we work with businesses to improve their visibility across search engines, social media, and online advertising platforms. Whether you are building a new brand or looking to...
-- Link: https://dev.to/msdm_seo_403c68b6b70f4e2c/digital-marketing-agency-in-chennai-grow-your-business-online-with-ms-digital-media-33h0
+- Summary: Crypto compliance hiring is not looking for people who already know everything about chains. It is looking for people who can carry a compliance discipline into a domain they will have to learn. Here are 20 questions...
+- Link: https://dev.to/riskprepnotes/crypto-compliance-interview-questions-20-questions-for-exchanges-and-payments-l5f
+
+---
+
+## Fraud Interview Questions: 30 Questions Across Analyst, Manager and Head Levels
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: The same question means different things at different levels. Here are 30 fraud interview questions, grouped by the level they actually test, with one line on what the interviewer is listening for. Analyst level (10)...
+- Link: https://dev.to/riskprepnotes/fraud-interview-questions-30-questions-across-analyst-manager-and-head-levels-257c
 
 ---
 
@@ -56,6 +47,15 @@ _Generated on: 2026-11-28 09:35 UTC_
 
 ---
 
+## How to Identify Fake Online Job Offers: A Practical Digital Safety Guide
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: he internet has made it easier than ever to find remote jobs, freelance projects, and work-from-home opportunities. However, it has also created new risks for job seekers. Fake recruitment messages, suspicious website...
+- Link: https://dev.to/denny_denny_7040d129f63de/how-to-identify-fake-online-job-offers-a-practical-digital-safety-guide-59no
+
+---
+
 ## How to Set Up and Customize Light and Dark Mode in shadcn with Next.js
 
 - Source: freeCodeCamp News
@@ -74,39 +74,12 @@ _Generated on: 2026-11-28 09:35 UTC_
 
 ---
 
-## HTTP Basics: Read Every Line of curl -v
+## IBM's K-12 AI Study Finds Adoption Moving Faster Than School Readiness
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Series: HTTP lecture 1/6 (beginner). For new developers who use APIs every day but have never looked at the raw messages. By the end you will start a web server in one command, read every line of curl -v , and know wh...
-- Link: https://dev.to/tlaboratory/http-basics-read-every-line-of-curl-v-573f
-
----
-
-## I spent November in hackathons. One answer is still out.
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Today is 28 November in Manila. Nestlé Vietnam came back: we didn't get it. One result is still out, from UGREEN. I am writing this anyway, before I know. I am 57. I work from Manila, alone, with a team of AI agents t...
-- Link: https://dev.to/pinoycoach/i-spent-november-in-hackathons-one-answer-is-still-out-58io
-
----
-
-## LLM Evaluation in Python: Build an Eval Harness From Scratch
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build an LLM evaluation harness in Python that scores model outputs with code-based checks and an LLM judge you calibrate against human labels.
-- Link: https://realpython.com/llm-evaluation/
-
----
-
-## NodFirst: make your AI coding agent wait for your yes
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Ask a coding agent to "build me an app" and it will start building. Along the way it decides what your words meant, which edge cases matter and which libraries to add. You often find out after the code exists. NodFirs...
-- Link: https://dev.to/kaylit/nodfirst-make-your-ai-coding-agent-wait-for-your-yes-kn9
+- Summary: TL;DR IBM's September 2, 2026 study, commissioned by IBM and conducted by Morning Consult, describes a K-12 system where classroom use is becoming routine before the operating model around it is ready. IBM reports wee...
+- Link: https://dev.to/neticslabs/ibms-k-12-ai-study-finds-adoption-moving-faster-than-school-readiness-2728
 
 ---
 
@@ -116,6 +89,15 @@ _Generated on: 2026-11-28 09:35 UTC_
 - Category: Learning Article
 - Summary: The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o
 - Link: https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/
+
+---
+
+## Python Types and Mutability: Names, Copies, is vs ==
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Series: Python lecture 1/6 (beginner). For people who can write a few lines of Python but get surprised when a list changes "by itself". After this lecture you will be able to predict when two variables share one obje...
+- Link: https://dev.to/tlaboratory/python-types-and-mutability-names-copies-is-vs--1ke1
 
 ---
 
@@ -137,21 +119,30 @@ _Generated on: 2026-11-28 09:35 UTC_
 
 ---
 
-## Securing Webhooks in Python: A Lightweight HMAC Signer with Replay Attack Protection
+## Quiz: What Are Python Asterisk and Slash Special Parameters For?
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Securing Webhooks in Python: A Lightweight HMAC Signer with Replay Attack Protection Webhooks are essential for modern event-driven architectures (like payment gateways, CI/CD pipelines, and SaaS integrations). Howeve...
-- Link: https://dev.to/bi_quang_f7db903e86c1505/securing-webhooks-in-python-a-lightweight-hmac-signer-with-replay-attack-protection-535l
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.
+- Link: https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/
 
 ---
 
-## The real cost of studying abroad: a 7-step check before you accept an offer
+## Seeding Engineering Norms for AI Coding Agents
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Back in 2019, I wrote an article on Contino Engineering about seeding a winning engineering culture across distributed software teams. The core lesson from years of building scalable platforms was simple: good code be...
+- Link: https://dev.to/raklabsai/seeding-engineering-norms-for-ai-coding-agents-40l0
+
+---
+
+## The 3am Rule: Why I Review Night Worries After Breakfast
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Tuition is the number everyone compares, and it's often less than half of what a degree abroad really costs. Before you choose between offers, work out the full yearly cost of each one. I'm building SchoolUp, a study-...
-- Link: https://dev.to/ishan_dahal_8132aa7ef9acd/the-real-cost-of-studying-abroad-a-7-step-check-before-you-accept-an-offer-64a
+- Summary: At 3am, every worry looks like a production outage. At 9am, with coffee, the same worry turns into a ticket in the backlog. Sometimes a low-priority one. I noticed this pattern in my own head long before I had a name...
+- Link: https://dev.to/sergheipogor/the-3am-rule-why-i-review-night-worries-after-breakfast-kai
 
 ---
 
@@ -164,20 +155,29 @@ _Generated on: 2026-11-28 09:35 UTC_
 
 ---
 
-## Which hiring software do companies use? 34,235 career sites counted (Nov 2026)
+## WebSocket vs REST for Live Sports Betting Odds APIs
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: Every company career page runs on some applicant tracking system (ATS). We read the public job feeds of 34,235 company career sites with at least one open job, across 10 platforms, on 17 November 2026. Together they h...
-- Link: https://dev.to/prostyropor_data/which-hiring-software-do-companies-use-34235-career-sites-counted-nov-2026-3e6g
+- Category: Programming Tips
+- Summary: For a live sports betting odds feed, WebSocket beats REST whenever a stale price costs you something: the server pushes each change once, instead of you polling and hoping your interval was short enough. REST is still...
+- Link: https://dev.to/toolsforbettors/websocket-vs-rest-for-live-sports-betting-odds-apis-1748
 
 ---
 
-## Why a Personal Free AI Account at Work Is a Real Risk
+## What I Learned Launching a Niche Product With Zero Audience (Real Numbers)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: I understand why people do it. A task lands on the desk, a personal ChatGPT or Gemini tab is already open, and pasting a paragraph feels faster than asking whether the company has an approved tool. I still think it is...
-- Link: https://dev.to/sauliussteponkus/why-a-personal-free-ai-account-at-work-is-a-real-risk-4kah
+- Summary: I built a product for a niche audience I do not have access to, and launched it with no distribution. This is the honest log, with numbers, because the "growth hacking" posts always skip the part where nothing happene...
+- Link: https://dev.to/riskprepnotes/what-i-learned-launching-a-niche-product-with-zero-audience-real-numbers-e22
+
+---
+
+## Клієнтський онбординг у B2B
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Коли ви підписуєте контракт з новим B2B-клієнтом, ейфорія часто закриває очі на головне: перші 30 днів визначають, чи залишиться він з вами на роки. Без чіткого процесу онбордингу клієнт почувається покинутим, а коман...
+- Link: https://dev.to/nexoralabs_h/kliientskii-onbordingh-u-b2b-56p7
 
 ---

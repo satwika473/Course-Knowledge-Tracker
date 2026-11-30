@@ -1,22 +1,13 @@
 # Learning Insights
 
-_Generated on: 2026-11-29 09:37 UTC_
+_Generated on: 2026-11-30 10:46 UTC_
 
-## Crypto Compliance Interview Questions: 20 Questions for Exchanges and Payments
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Crypto compliance hiring is not looking for people who already know everything about chains. It is looking for people who can carry a compliance discipline into a domain they will have to learn. Here are 20 questions...
-- Link: https://dev.to/riskprepnotes/crypto-compliance-interview-questions-20-questions-for-exchanges-and-payments-l5f
-
----
-
-## Fraud Interview Questions: 30 Questions Across Analyst, Manager and Head Levels
+## Building an ANSI/HFES 100 Sitting & Standing Desk Height Engine in TypeScript
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: The same question means different things at different levels. Here are 30 fraud interview questions, grouped by the level they actually test, with one line on what the interviewer is listening for. Analyst level (10)...
-- Link: https://dev.to/riskprepnotes/fraud-interview-questions-30-questions-across-analyst-manager-and-head-levels-257c
+- Category: Programming Tips
+- Summary: Most desk-height calculators on the web hardcode three lookup buckets ("short", "average", "tall") and ignore the two numbers that actually break real home office layouts: under-desk knee clearance and seated chair pu...
+- Link: https://dev.to/clara_sutton/building-an-ansihfes-100-sitting-standing-desk-height-engine-in-typescript-4791
 
 ---
 
@@ -26,6 +17,15 @@ _Generated on: 2026-11-29 09:37 UTC_
 - Category: Developer Blog
 - Summary: Real Python's weekly AI news for November 21–27, 2026, explained in plain language: Workspace Agent Rules, Claude Skills, and Stolen Prompts.
 - Link: https://realpython.com/ai-news-weekly-2026-11-27/
+
+---
+
+## How Much Software, Coding & AI YouTubers Actually Make in 2026 (Empirical Study)
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: If you search for YouTube coding income breakdowns, you mostly see two extremes: mega-channels pulling millions of monthly views on 100-second framework explainers, or brand-new tutorial channels wondering why a video...
+- Link: https://dev.to/rpmpulse/how-much-software-coding-ai-youtubers-actually-make-in-2026-empirical-study-4647
 
 ---
 
@@ -47,15 +47,6 @@ _Generated on: 2026-11-29 09:37 UTC_
 
 ---
 
-## How to Identify Fake Online Job Offers: A Practical Digital Safety Guide
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: he internet has made it easier than ever to find remote jobs, freelance projects, and work-from-home opportunities. However, it has also created new risks for job seekers. Fake recruitment messages, suspicious website...
-- Link: https://dev.to/denny_denny_7040d129f63de/how-to-identify-fake-online-job-offers-a-practical-digital-safety-guide-59no
-
----
-
 ## How to Set Up and Customize Light and Dark Mode in shadcn with Next.js
 
 - Source: freeCodeCamp News
@@ -74,12 +65,12 @@ _Generated on: 2026-11-29 09:37 UTC_
 
 ---
 
-## IBM's K-12 AI Study Finds Adoption Moving Faster Than School Readiness
+## Latest Technology & Certification Updates: Data, Cloud & AI Skills for 2027
 
 - Source: DEV Community
-- Category: Programming Tips
-- Summary: TL;DR IBM's September 2, 2026 study, commissioned by IBM and conducted by Morning Consult, describes a K-12 system where classroom use is becoming routine before the operating model around it is ready. IBM reports wee...
-- Link: https://dev.to/neticslabs/ibms-k-12-ai-study-finds-adoption-moving-faster-than-school-readiness-2728
+- Category: Career Guidance
+- Summary: Latest Technology & Certification Updates – December 2026 Edition SQL SCHOOL | TECH & CAREERS Technology developments reviewed through November 30, 2026. As we prepare for 2027, the IT industry continues to evolve thr...
+- Link: https://dev.to/sql_school_2027/latest-technology-certification-updates-data-cloud-ai-skills-for-2027-1lg7
 
 ---
 
@@ -89,24 +80,6 @@ _Generated on: 2026-11-29 09:37 UTC_
 - Category: Learning Article
 - Summary: The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o
 - Link: https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/
-
----
-
-## Python Types and Mutability: Names, Copies, is vs ==
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Series: Python lecture 1/6 (beginner). For people who can write a few lines of Python but get surprised when a list changes "by itself". After this lecture you will be able to predict when two variables share one obje...
-- Link: https://dev.to/tlaboratory/python-types-and-mutability-names-copies-is-vs--1ke1
-
----
-
-## Quiz: Python and TOML: Read, Write, and Configure with tomllib
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your knowledge of TOML in Python. Review the syntax for tables and arrays, and read and write config files with tomllib, tomli_w, and tomlkit.
-- Link: https://realpython.com/quizzes/python-toml/
 
 ---
 
@@ -128,21 +101,39 @@ _Generated on: 2026-11-29 09:37 UTC_
 
 ---
 
-## Seeding Engineering Norms for AI Coding Agents
+## Quiz: What Are Python Wheels and Why Should You Care?
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Back in 2019, I wrote an article on Contino Engineering about seeding a winning engineering culture across distributed software teams. The core lesson from years of building scalable platforms was simple: good code be...
-- Link: https://dev.to/raklabsai/seeding-engineering-norms-for-ai-coding-agents-40l0
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of Python wheels, how they compare to source distributions, and how to build portable wheels for your own packages.
+- Link: https://realpython.com/quizzes/python-wheels/
 
 ---
 
-## The 3am Rule: Why I Review Night Worries After Breakfast
+## Stop Buying MacBook Airs for Desk Setups: $999 M5 Air (16GB) vs. $749 32GB Ryzen Mini PC
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Affiliate Disclosure: As an Amazon Associate, I earn from qualifying purchases. Links below support our free developer calculators at no extra cost to you. Every Black Friday, Apple drops the MacBook Air near $999 and...
+- Link: https://dev.to/quantvaluedesk/stop-buying-macbook-airs-for-desk-setups-999-m5-air-16gb-vs-749-32gb-ryzen-mini-pc-4k9b
+
+---
+
+## The API Bug That Starts With a Double-Click
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Imagine you're ordering something online. You select the product. Enter your details. Click Place Order. Nothing happens. You wait two seconds. Still nothing. So you click again. Suddenly, two orders appear. Congratul...
+- Link: https://dev.to/jaideepparashar/the-api-bug-that-starts-with-a-double-click-3032
+
+---
+
+## The day I shipped a security change I knew would hurt customers
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: At 3am, every worry looks like a production outage. At 9am, with coffee, the same worry turns into a ticket in the backlog. Sometimes a low-priority one. I noticed this pattern in my own head long before I had a name...
-- Link: https://dev.to/sergheipogor/the-3am-rule-why-i-review-night-worries-after-breakfast-kai
+- Summary: In the summer of 2025 our payment company was a few hours from a deadline. A card-industry audit needed one more control on the checkout page: the browser had to verify that the scripts it loaded were the exact script...
+- Link: https://dev.to/thkim_cloudscry/the-day-i-shipped-a-security-change-i-knew-would-hurt-customers-39hk
 
 ---
 
@@ -155,29 +146,38 @@ _Generated on: 2026-11-29 09:37 UTC_
 
 ---
 
-## WebSocket vs REST for Live Sports Betting Odds APIs
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: For a live sports betting odds feed, WebSocket beats REST whenever a stale price costs you something: the server pushes each change once, instead of you polling and hoping your interval was short enough. REST is still...
-- Link: https://dev.to/toolsforbettors/websocket-vs-rest-for-live-sports-betting-odds-apis-1748
-
----
-
-## What I Learned Launching a Niche Product With Zero Audience (Real Numbers)
+## Typing Practice Is More Than a WPM Counter: A Look at Typing Yatra
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: I built a product for a niche audience I do not have access to, and launched it with no distribution. This is the honest log, with numbers, because the "growth hacking" posts always skip the part where nothing happene...
-- Link: https://dev.to/riskprepnotes/what-i-learned-launching-a-niche-product-with-zero-audience-real-numbers-e22
+- Summary: Most typing practice websites follow a pretty familiar pattern. You open a page, get a paragraph, start typing, and receive your speed and accuracy at the end. There's nothing wrong with that. It's a useful way to pra...
+- Link: https://dev.to/aarav_17ea3ce0df95d07f9d8/typing-practice-is-more-than-a-wpm-counter-a-look-at-typing-yatra-1j9b
 
 ---
 
-## Клієнтський онбординг у B2B
+## Why 27-Inch 1440p QHD Monitors Look Blurry on macOS (109 PPI vs. 163 PPI)
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Коли ви підписуєте контракт з новим B2B-клієнтом, ейфорія часто закриває очі на головне: перші 30 днів визначають, чи залишиться він з вами на роки. Без чіткого процесу онбордингу клієнт почувається покинутим, а коман...
-- Link: https://dev.to/nexoralabs_h/kliientskii-onbordingh-u-b2b-56p7
+- Summary: Affiliate Disclosure: As an Amazon Associate, I earn from qualifying purchases. Every week developers debate whether to buy a 27-inch 4K 60Hz USB-C monitor or a 27-inch 1440p QHD 165Hz Fast IPS monitor . The actual pi...
+- Link: https://dev.to/quantvaluedesk/why-27-inch-1440p-qhd-monitors-look-blurry-on-macos-109-ppi-vs-163-ppi-17df
+
+---
+
+## Why Most Tech Job Applications Never Reach a Human Recruiter
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Applying to dozens of engineering roles with the exact same resume rarely works anymore. Modern Applicant Tracking Systems (ATS) rank candidates by contextual keyword overlap before a recruiter even opens the profile....
+- Link: https://dev.to/madnessbrains_i/why-most-tech-job-applications-never-reach-a-human-recruiter-5bfd
+
+---
+
+## Your Code Builds Products. Your Personal Brand Builds Opportunities
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: You can be a good developer and still struggle to get noticed professionally. Not because your skills aren't valuable, but because people outside your immediate team may have no idea what you're capable of. That's whe...
+- Link: https://dev.to/loboxofficial/your-code-builds-products-your-personal-brand-builds-opportunities-487a
 
 ---

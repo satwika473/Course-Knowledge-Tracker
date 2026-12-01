@@ -1,40 +1,49 @@
 # Learning Insights
 
-_Generated on: 2026-11-30 10:46 UTC_
+_Generated on: 2026-12-01 18:16 UTC_
 
-## Building an ANSI/HFES 100 Sitting & Standing Desk Height Engine in TypeScript
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Most desk-height calculators on the web hardcode three lookup buckets ("short", "average", "tall") and ignore the two numbers that actually break real home office layouts: under-desk knee clearance and seated chair pu...
-- Link: https://dev.to/clara_sutton/building-an-ansihfes-100-sitting-standing-desk-height-engine-in-typescript-4791
-
----
-
-## Google Sets a Deadline for AI Agents Working in Gmail
+## Generating Python Tests With AI: A Suite You Can Trust
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Real Python's weekly AI news for November 21–27, 2026, explained in plain language: Workspace Agent Rules, Claude Skills, and Stolen Prompts.
-- Link: https://realpython.com/ai-news-weekly-2026-11-27/
+- Summary: Generating Python tests with AI can retrofit an untested project. Build a reviewed pytest suite, measure branch coverage, and check it with mutmut.
+- Link: https://realpython.com/ai-python-test-generation/
 
 ---
 
-## How Much Software, Coding & AI YouTubers Actually Make in 2026 (Empirical Study)
+## Give AI product candidates the same pilot to review
 
 - Source: DEV Community
-- Category: Programming Tips
-- Summary: If you search for YouTube coding income breakdowns, you mostly see two extremes: mega-channels pulling millions of monthly views on 100-second framework explainers, or brand-new tutorial channels wondering why a video...
-- Link: https://dev.to/rpmpulse/how-much-software-coding-ai-youtubers-actually-make-in-2026-empirical-study-4647
+- Category: Career Guidance
+- Summary: Give everyone the same fictional service workflow and ask what would stop the pilot. Some candidates will talk about model performance. The version I want to hear also names who checks the outcome and what happens to...
+- Link: https://dev.to/daniilshakhovskiy/give-ai-product-candidates-the-same-pilot-to-review-302e
 
 ---
 
-## How Phishing Attacks Actually Work (And How Developers Can Spot Them)
+## How to Answer "Tell Me About a Time You Failed" in an EM Interview (Without Losing the Room)
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: How to Answer "Tell Me About a Time You Failed" in an EM Interview (Without Losing the Room) Every engineering manager loop includes a failure question: "Tell me about a time you failed." "Tell me about a mistake you...
+- Link: https://dev.to/rainbowroadprep/how-to-answer-tell-me-about-a-time-you-failed-in-an-em-interview-without-losing-the-room-53mh
+
+---
+
+## How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi
-- Link: https://www.freecodecamp.org/news/how-phishing-attacks-work/
+- Summary: Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure
+- Link: https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/
+
+---
+
+## How to Build a Secure Password Generator with Python
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it
+- Link: https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/
 
 ---
 
@@ -65,119 +74,110 @@ _Generated on: 2026-11-30 10:46 UTC_
 
 ---
 
-## Latest Technology & Certification Updates: Data, Cloud & AI Skills for 2027
+## I Handed Everything to Claude Code for Six Months. Yes, My Thinking Got Worse — But Only Where I Gave Away the Wrong...
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Latest Technology & Certification Updates – December 2026 Edition SQL SCHOOL | TECH & CAREERS Technology developments reviewed through November 30, 2026. As we prepare for 2027, the IT industry continues to evolve thr...
-- Link: https://dev.to/sql_school_2027/latest-technology-certification-updates-data-cloud-ai-skills-for-2027-1lg7
+- Summary: Let me say this up front: I'm about the last person who wants this to be true. For the past six months I've been handing most of my work to an AI agent. As I write this, that setup holds 80 custom skills, 58 automated...
+- Link: https://dev.to/nikokobo/i-handed-everything-to-claude-code-for-six-months-yes-my-thinking-got-worse-but-only-where-i-4fh2
 
 ---
 
-## Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam
+## LinkedIn Keywords List 2026: The Skills Recruiters Search For, by Role
 
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o
-- Link: https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Originally published on LinkedInRank . What Keywords Do Recruiters Search on LinkedIn? Recruiters search LinkedIn the way you search Google: they type words and filter the results. The words that matter most are: Job...
+- Link: https://dev.to/bhavishya_singla_05a678e6/linkedin-keywords-list-2026-the-skills-recruiters-search-for-by-role-32f6
 
 ---
 
-## Quiz: Python Timer Functions: Three Ways to Monitor Your Code
+## OUTREACHY JOURNEY
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I got accepted into @Outreachy with The Rust Project 🎉 I just got the email I've been hoping for: I've been selected as an Outreachy intern for the December 2026 to March 2027 round, working with The Rust Project. Wha...
+- Link: https://dev.to/msladyjojo/outreachy-journey-9m9
+
+---
+
+## Plotting Declarative Charts With Altair
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Test your knowledge of Python timer functions, from time.perf_counter() to timers built with classes, context managers, and decorators.
-- Link: https://realpython.com/quizzes/python-timer/
+- Summary: Learn to build interactive Python charts with Altair by mapping data to visual channels, faceting, linking selections, and exporting to HTML.
+- Link: https://realpython.com/courses/plotting-declarative-charts-with-altair/
 
 ---
 
-## Quiz: What Are Python Asterisk and Slash Special Parameters For?
+## Quiz: Generating Python Tests With AI: A Suite You Can Trust
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.
-- Link: https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/
+- Summary: Check how well you can generate Python tests with AI, from behavior tables and branch coverage to mutation testing with mutmut.
+- Link: https://realpython.com/quizzes/ai-python-test-generation/
 
 ---
 
-## Quiz: What Are Python Wheels and Why Should You Care?
+## Quiz: Using Python for Data Analysis
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Test your understanding of Python wheels, how they compare to source distributions, and how to build portable wheels for your own packages.
-- Link: https://realpython.com/quizzes/python-wheels/
+- Summary: Test your understanding of a Python data analysis workflow, from cleansing data with pandas to running a linear regression with scikit-learn.
+- Link: https://realpython.com/quizzes/using-python-for-data-analysis/
 
 ---
 
-## Stop Buying MacBook Airs for Desk Setups: $999 M5 Air (16GB) vs. $749 32GB Ryzen Mini PC
+## Step 5 Draws a Python Reading a Book
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Explore Step 5's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-step-5/
+
+---
+
+## Testing a maze generator as a graph
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Affiliate Disclosure: As an Amazon Associate, I earn from qualifying purchases. Links below support our free developer calculators at no extra cost to you. Every Black Friday, Apple drops the MacBook Air near $999 and...
-- Link: https://dev.to/quantvaluedesk/stop-buying-macbook-airs-for-desk-setups-999-m5-air-16gb-vs-749-32gb-ryzen-mini-pc-4k9b
+- Summary: A generated maze can look plausible while hiding an isolated cell or a wall that opens from only one side. Thinking of it as a graph gives you compact tests that work independently of the rendering method. Model the g...
+- Link: https://dev.to/mirai_tools_notes/testing-a-maze-generator-as-a-graph-3kg3
 
 ---
 
-## The API Bug That Starts With a Double-Click
+## The Rejected Process (Part 1): Why We Debug Others With Charity and Ourselves With Harsh Certainty
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Imagine you're ordering something online. You select the product. Enter your details. Click Place Order. Nothing happens. You wait two seconds. Still nothing. So you click again. Suddenly, two orders appear. Congratul...
-- Link: https://dev.to/jaideepparashar/the-api-bug-that-starts-with-a-double-click-3032
+- Summary: What if the deepest mistake we make after experiencing romantic rejection isn't an emotional flaw, but a logical error? When a message goes unanswered or affection isn't returned, the human mind hates leaving a blank...
+- Link: https://dev.to/professorjs/the-rejected-process-part-1-why-we-debug-others-with-charity-and-ourselves-with-harsh-certainty-ok4
 
 ---
 
-## The day I shipped a security change I knew would hurt customers
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: In the summer of 2025 our payment company was a few hours from a deadline. A card-industry audit needed one more control on the checkout page: the browser had to verify that the scripts it loaded were the exact script...
-- Link: https://dev.to/thkim_cloudscry/the-day-i-shipped-a-security-change-i-knew-would-hurt-customers-39hk
-
----
-
-## The Real Python Podcast – Episode #320: Optimizing Python Performance & Building a Django Static Site
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: What goes into moving from profiling the performance of a Python program to optimizing it? What are common techniques you should consider for speeding up your code, and which ones should you avoid? Christopher Trudeau...
-- Link: https://realpython.com/podcasts/rpp/320/
-
----
-
-## Typing Practice Is More Than a WPM Counter: A Look at Typing Yatra
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most typing practice websites follow a pretty familiar pattern. You open a page, get a paragraph, start typing, and receive your speed and accuracy at the end. There's nothing wrong with that. It's a useful way to pra...
-- Link: https://dev.to/aarav_17ea3ce0df95d07f9d8/typing-practice-is-more-than-a-wpm-counter-a-look-at-typing-yatra-1j9b
-
----
-
-## Why 27-Inch 1440p QHD Monitors Look Blurry on macOS (109 PPI vs. 163 PPI)
+## The Rejected Process (Part 2): Thread 0 and Escaping the 'Left on Read' Loop
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Affiliate Disclosure: As an Amazon Associate, I earn from qualifying purchases. Every week developers debate whether to buy a 27-inch 4K 60Hz USB-C monitor or a 27-inch 1440p QHD 165Hz Fast IPS monitor . The actual pi...
-- Link: https://dev.to/quantvaluedesk/why-27-inch-1440p-qhd-monitors-look-blurry-on-macos-109-ppi-vs-163-ppi-17df
+- Summary: In Part 1, we looked at Epistemic Asymmetry —the habit of giving other people the benefit of uncertainty while turning silence into harsh certainty about ourselves. Now let's zoom in on the exact moment that mental sp...
+- Link: https://dev.to/professorjs/the-rejected-process-part-2-thread-0-and-escaping-the-left-on-read-loop-58ba
 
 ---
 
-## Why Most Tech Job Applications Never Reach a Human Recruiter
+## The Rejected Process (Part 3): Thread X — Debugging Repeated Rejection Without Self-Condemnation
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: Applying to dozens of engineering roles with the exact same resume rarely works anymore. Modern Applicant Tracking Systems (ATS) rank candidates by contextual keyword overlap before a recruiter even opens the profile....
-- Link: https://dev.to/madnessbrains_i/why-most-tech-job-applications-never-reach-a-human-recruiter-5bfd
+- Category: Programming Tips
+- Summary: A single rejection is relatively easy to chalk up to bad timing or simple incompatibility. The real test happens when it repeats. Across multiple conversations, connections, or attempts, Process P keeps hitting a wall...
+- Link: https://dev.to/professorjs/the-rejected-process-part-3-thread-x-debugging-repeated-rejection-without-self-condemnation-5eaa
 
 ---
 
-## Your Code Builds Products. Your Personal Brand Builds Opportunities
+## The Rejected Process (Part 4): Thread hmzs26 — A 3-Stage Recovery Algorithm for Self-Doubt
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: You can be a good developer and still struggle to get noticed professionally. Not because your skills aren't valuable, but because people outside your immediate team may have no idea what you're capable of. That's whe...
-- Link: https://dev.to/loboxofficial/your-code-builds-products-your-personal-brand-builds-opportunities-487a
+- Category: Programming Tips
+- Summary: Across Parts 1–3, we looked at how Epistemic Asymmetry distorts single moments, how Thread 0 stops us from looping over an unanswered message in the present, and how Thread X extracts practical lessons from recurring...
+- Link: https://dev.to/professorjs/the-rejected-process-part-4-thread-hmzs26-a-3-stage-recovery-algorithm-for-self-doubt-j2
 
 ---

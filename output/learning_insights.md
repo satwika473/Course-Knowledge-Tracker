@@ -1,130 +1,139 @@
 # Learning Insights
 
-_Generated on: 2026-12-01 18:16 UTC_
+_Generated on: 2026-12-02 23:32 UTC_
 
-## Generating Python Tests With AI: A Suite You Can Trust
+## Agent-First Tooling Takes Center Stage: The New Stack for AI-Written Code
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: As AI agents transition from experimental chat interfaces to primary code authors, the developer ecosystem is rapidly adapting. Today's standout projects introduce dedicated agent programming languages, repo-native ma...
+- Link: https://dev.to/williamchen12340/agent-first-tooling-takes-center-stage-the-new-stack-for-ai-written-code-4hj2
+
+---
+
+## AI Agents Showed Me How Unclear I Was Before
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: The more I use AI agents, the more I realise how unclear my communication used to be. As developers, we know we should write down the context up front. Honestly? I usually skipped it. Then after a few rounds of vague...
+- Link: https://dev.to/kshyatisekhar_panda_a6076/ai-agents-showed-me-how-unclear-i-was-before-205n
+
+---
+
+## Amazon Ergo Draws a Python Reading a Book
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Generating Python tests with AI can retrofit an untested project. Build a reviewed pytest suite, measure branch coverage, and check it with mutmut.
-- Link: https://realpython.com/ai-python-test-generation/
+- Summary: Explore Amazon Ergo's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-amazon-ergo/
 
 ---
 
-## Give AI product candidates the same pilot to review
+## DyLoMo-DiT Uses Shared Transformer Loops to Focus Compute on Low-Noise Denoising
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: Give everyone the same fictional service workflow and ask what would stop the pilot. Some candidates will talk about model performance. The version I want to hear also names who checks the outcome and what happens to...
-- Link: https://dev.to/daniilshakhovskiy/give-ai-product-candidates-the-same-pilot-to-review-302e
+- Category: Programming Tips
+- Summary: This is a Plain English Papers summary of a research paper called DyLoMo-DiT Uses Shared Transformer Loops to Focus Compute on Low-Noise Denoising . If you like these kinds of analyses, you can find more AI and machin...
+- Link: https://dev.to/aimodels-fyi/dylomo-dit-uses-shared-transformer-loops-to-focus-compute-on-low-noise-denoising-4935
 
 ---
 
-## How to Answer "Tell Me About a Time You Failed" in an EM Interview (Without Losing the Room)
+## Embo-Harness: Closed-Loop Robot Control with Frontier Models Reaches 83.3% Success
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: How to Answer "Tell Me About a Time You Failed" in an EM Interview (Without Losing the Room) Every engineering manager loop includes a failure question: "Tell me about a time you failed." "Tell me about a mistake you...
-- Link: https://dev.to/rainbowroadprep/how-to-answer-tell-me-about-a-time-you-failed-in-an-em-interview-without-losing-the-room-53mh
+- Category: Programming Tips
+- Summary: This is a Plain English Papers summary of a research paper called Embo-Harness: Closed-Loop Robot Control with Frontier Models Reaches 83.3% Success . If you like these kinds of analyses, you can find more AI and mach...
+- Link: https://dev.to/aimodels-fyi/embo-harness-closed-loop-robot-control-with-frontier-models-reaches-833-success-4co4
 
 ---
 
-## How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure
-- Link: https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/
-
----
-
-## How to Build a Secure Password Generator with Python
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it
-- Link: https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/
-
----
-
-## How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files
-- Link: https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/
-
----
-
-## How to Set Up and Customize Light and Dark Mode in shadcn with Next.js
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting
-- Link: https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/
-
----
-
-## How Wearables Can Turn Your Body Into a Dashboard
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f
-- Link: https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/
-
----
-
-## I Handed Everything to Claude Code for Six Months. Yes, My Thinking Got Worse — But Only Where I Gave Away the Wrong...
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Let me say this up front: I'm about the last person who wants this to be true. For the past six months I've been handing most of my work to an AI agent. As I write this, that setup holds 80 custom skills, 58 automated...
-- Link: https://dev.to/nikokobo/i-handed-everything-to-claude-code-for-six-months-yes-my-thinking-got-worse-but-only-where-i-4fh2
-
----
-
-## LinkedIn Keywords List 2026: The Skills Recruiters Search For, by Role
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Originally published on LinkedInRank . What Keywords Do Recruiters Search on LinkedIn? Recruiters search LinkedIn the way you search Google: they type words and filter the results. The words that matter most are: Job...
-- Link: https://dev.to/bhavishya_singla_05a678e6/linkedin-keywords-list-2026-the-skills-recruiters-search-for-by-role-32f6
-
----
-
-## OUTREACHY JOURNEY
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: I got accepted into @Outreachy with The Rust Project 🎉 I just got the email I've been hoping for: I've been selected as an Outreachy intern for the December 2026 to March 2027 round, working with The Rust Project. Wha...
-- Link: https://dev.to/msladyjojo/outreachy-journey-9m9
-
----
-
-## Plotting Declarative Charts With Altair
+## GLM 5.4 Draws a Python Reading a Book
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn to build interactive Python charts with Altair by mapping data to visual channels, faceting, linking selections, and exporting to HTML.
-- Link: https://realpython.com/courses/plotting-declarative-charts-with-altair/
+- Summary: Explore GLM 5.4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-glm-5-4/
 
 ---
 
-## Quiz: Generating Python Tests With AI: A Suite You Can Trust
+## How I price every "can you also add" before it gets built (Asadulelah on scope creep)
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Check how well you can generate Python tests with AI, from behavior tables and branch coverage to mutation testing with mutmut.
-- Link: https://realpython.com/quizzes/ai-python-test-generation/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: This first appeared as an answer on asadulelah.com . I'm Asadulelah, and I build custom software and AI systems for businesses by directing teams of AI coding agents. You avoid scope creep by agreeing on paper what is...
+- Link: https://dev.to/asadulelah/how-i-price-every-can-you-also-add-before-it-gets-built-asadulelah-on-scope-creep-ip
 
 ---
 
-## Quiz: Using Python for Data Analysis
+## How long to study for Security+: an 8-week SY0-701 plan for beginners
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: How long should you study for Security+? This question comes up all the time, so here is the plan I'd give someone starting from zero. Each domain gets time in proportion to its share of the SY0-701 exam. The short an...
+- Link: https://dev.to/milindbhatt/how-long-to-study-for-security-an-8-week-sy0-701-plan-for-beginners-aao
+
+---
+
+## How Social Engineering Attacks work and How to Defend Against Them
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk
+- Link: https://www.freecodecamp.org/news/social-engineering-attacks-developers/
+
+---
+
+## How to Standardize Healthcare Data Using OMOP CDM and PySpark
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d
+- Link: https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/
+
+---
+
+## How to Use SQLAlchemy ORM to Work with Databases in Python
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje
+- Link: https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/
+
+---
+
+## Learn Cybersecurity for Back End Developers
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a
+- Link: https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/
+
+---
+
+## OPIc에서 말이 막힐 때 살아남는 법: 연결어와 시간 벌기 표현 완전 정리
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: 침묵은 감점, 연결어는 가점 OPIc 녹음을 다시 들어보면 많은 분들이 똑같은 지점에서 무너집니다. 할 말이 없어서가 아니라, 다음 문장을 생각하는 3초의 침묵 이 계속 반복되기 때문입니다. 채점자는 여러분의 머릿속을 보지 못합니다. 들리는 것은 '어...' 하는 소리, 긴 정적, 그리고 뚝뚝 끊어진 짧은 문장뿐입니다. 반대로 IH·AL을 받는 사람들의 녹음에는 공통점이 있습니다. 어휘...
+- Link: https://dev.to/_8901c372e0d14644f18b3/opiceseo-mali-maghil-ddae-salanamneun-beob-yeongyeoleowa-sigan-beolgi-pyohyeon-wanjeon-jeongri-i6d
+
+---
+
+## Python Microservices With gRPC
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Test your understanding of a Python data analysis workflow, from cleansing data with pandas to running a linear regression with scikit-learn.
-- Link: https://realpython.com/quizzes/using-python-for-data-analysis/
+- Summary: Learn to build robust, developer-friendly Python microservices with gRPC and Kubernetes, then add interceptors, integration tests, and TLS.
+- Link: https://realpython.com/python-microservices-grpc/
+
+---
+
+## Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of how an AI agent works in Python, from the harness and conversation context to tool calls and the agentic loop.
+- Link: https://realpython.com/quizzes/agentic-loop/
 
 ---
 
@@ -137,47 +146,29 @@ _Generated on: 2026-12-01 18:16 UTC_
 
 ---
 
-## Testing a maze generator as a graph
+## The Engineering Skills That Are Hardest to Put on a Résumé
 
 - Source: DEV Community
-- Category: Programming Tips
-- Summary: A generated maze can look plausible while hiding an isolated cell or a wall that opens from only one side. Thinking of it as a graph gives you compact tests that work independently of the rendering method. Model the g...
-- Link: https://dev.to/mirai_tools_notes/testing-a-maze-generator-as-a-graph-3kg3
+- Category: Career Guidance
+- Summary: “Built a REST API using Node.js and PostgreSQL.” That describes the technology. It leaves out many of the decisions that made the implementation useful. How did you handle partial failures? Why did you choose that dat...
+- Link: https://dev.to/hamilton_hembree_a79bf4bd/the-engineering-skills-that-are-hardest-to-put-on-a-resume-5bjk
 
 ---
 
-## The Rejected Process (Part 1): Why We Debug Others With Charity and Ourselves With Harsh Certainty
+## The Math Behind Using LoRA to Fine-Tune LLMs
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: What if the deepest mistake we make after experiencing romantic rejection isn't an emotional flaw, but a logical error? When a message goes unanswered or affection isn't returned, the human mind hates leaving a blank...
-- Link: https://dev.to/professorjs/the-rejected-process-part-1-why-we-debug-others-with-charity-and-ourselves-with-harsh-certainty-ok4
-
----
-
-## The Rejected Process (Part 2): Thread 0 and Escaping the 'Left on Read' Loop
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: In Part 1, we looked at Epistemic Asymmetry —the habit of giving other people the benefit of uncertainty while turning silence into harsh certainty about ourselves. Now let's zoom in on the exact moment that mental sp...
-- Link: https://dev.to/professorjs/the-rejected-process-part-2-thread-0-and-escaping-the-left-on-read-loop-58ba
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a
+- Link: https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/
 
 ---
 
-## The Rejected Process (Part 3): Thread X — Debugging Repeated Rejection Without Self-Condemnation
+## TLS Is a Setting. The Root of Trust Was a Purchase.
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A single rejection is relatively easy to chalk up to bad timing or simple incompatibility. The real test happens when it repeats. Across multiple conversations, connections, or attempts, Process P keeps hitting a wall...
-- Link: https://dev.to/professorjs/the-rejected-process-part-3-thread-x-debugging-repeated-rejection-without-self-condemnation-5eaa
-
----
-
-## The Rejected Process (Part 4): Thread hmzs26 — A 3-Stage Recovery Algorithm for Self-Doubt
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Across Parts 1–3, we looked at how Epistemic Asymmetry distorts single moments, how Thread 0 stops us from looping over an unanswered message in the present, and how Thread X extracts practical lessons from recurring...
-- Link: https://dev.to/professorjs/the-rejected-process-part-4-thread-hmzs26-a-3-stage-recovery-algorithm-for-self-doubt-j2
+- Summary: TLS is a setting. The root of trust was a purchase. NSA's December 2, 2026 note tells National Security Systems owners to speed up the move to post-quantum cryptography. Firmware signatures and hardware roots of trust...
+- Link: https://dev.to/puneet_nanda_dc25d8b489ad/tls-is-a-setting-the-root-of-trust-was-a-purchase-3i0h
 
 ---

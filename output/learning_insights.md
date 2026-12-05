@@ -1,15 +1,6 @@
 # Learning Insights
 
-_Generated on: 2026-12-04 02:39 UTC_
-
-## 7 Free Online Tools Every Job Seeker Needs in 2026
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: 7 Free Online Tools Every Job Seeker Needs in 2026 Picture this: you find the perfect job posting. The deadline is tonight. Your resume is two years out of date, the cover letter is a blank page, and you have no idea...
-- Link: https://dev.to/abdal35/7-free-online-tools-every-job-seeker-needs-in-2026-54n1
-
----
+_Generated on: 2026-12-05 09:56 UTC_
 
 ## AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent
 
@@ -20,75 +11,75 @@ _Generated on: 2026-12-04 02:39 UTC_
 
 ---
 
-## Async Programming in Python: From Generators to asyncio
+## Amazon Releases a Giant Coding AI That Anyone Can Download
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how Python async programming works. Write async functions with async and await, and run slow I/O operations concurrently with asyncio.
-- Link: https://realpython.com/python-async-features/
+- Summary: Real Python's weekly AI news for November 28–December 4, 2026, explained in plain language: Amazon's Open Coding AI, Qwen4 Goes Open, and Faster Code Checks.
+- Link: https://realpython.com/ai-news-weekly-2026-12-04/
 
 ---
 
-## California and Washington Now Account for Two-Thirds of Reported WARN Layoffs
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: California and Washington Now Account for Two-Thirds of Reported WARN Layoffs Two states now dominate the national layoff picture. In the current 90-day window of WARN data, California reports 22,011 affected workers...
-- Link: https://dev.to/layoffatlas/california-and-washington-now-account-for-two-thirds-of-reported-warn-layoffs-1d01
-
----
-
-## DataAnnotation AI Assessment: Tips for Passing Successfully?
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Hi everyone! I'm preparing for the DataAnnotation AI training platform assessment and would love to hear from people who have already completed it. I'm particularly interested in learning about: What topics and skills...
-- Link: https://dev.to/jichiro/need-help-ohl
-
----
-
-## Five AI Models Invented the Same 104 Packages. None of Them Exist.
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: AI models invent fewer package names than they did in 2024, but they still do it, and coding agents now install what they suggest. Here is what the newest research found, and five checks that close the gap. Ask an AI...
-- Link: https://dev.to/faheen_ahamed_5702a254152/five-ai-models-invented-the-same-104-packages-none-of-them-exist-dd2
-
----
-
-## Hello DEV Community! 👋 I'm James, a Senior Software Engineer
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Hello DEV Community! 👋 I'm James, a Senior Software Engineer I'm excited to be part of this community and connect with fellow developers, engineers, and tech enthusiasts! A little about me: I'm a Senior Software Engin...
-- Link: https://dev.to/jichiro/hello-dev-community-im-james-a-senior-software-engineer-1c57
-
----
-
-## How Enterprise ATS Parsers Tokenize PDF Resumes (And Why Paying $29/mo Just to Download Your Own Resume Is Broken)
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Canonical Playbook & Free Builder: Originally published at nandai.org/blog/enterprise-ats-parser-tokenization-single-vs-multi-column . Build and export zero-watermark linear PDF and .DOCX resumes free in browser RAM a...
-- Link: https://dev.to/karanyadav97/how-enterprise-ats-parsers-tokenize-pdf-resumes-and-why-paying-29mo-just-to-download-your-own-odl
-
----
-
-## How many AI training jobs say what they pay?
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: I wanted a simple answer to a simple question: when an AI training platform posts a job, does it tell you what it pays? At AI Training Pay we read the public job boards of 17 platforms. On the December 3 read, 3,509 o...
-- Link: https://dev.to/aitrainingpay/how-many-ai-training-jobs-say-what-they-pay-5414
-
----
-
-## How Social Engineering Attacks work and How to Defend Against Them
+## Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk
-- Link: https://www.freecodecamp.org/news/social-engineering-attacks-developers/
+- Summary: Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow
+- Link: https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/
+
+---
+
+## Build vs buy: the three-year check I use before replacing a SaaS tool
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Step 1: write down what the tool really costs Most teams only look at the invoice. The real cost has four parts: Subscription: seats × price per seat × 36 months. Include the next hires, not just today's headcount. Ad...
+- Link: https://dev.to/anmol_gupta_18c5d2778bc2c/build-vs-buy-the-three-year-check-i-use-before-replacing-a-saas-tool-1549
+
+---
+
+## Finland's 15-Minute Electricity Pricing: What You Need to Know
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Finland's Electricity Market Has Changed: What 15-Minute Pricing Means for Developers, Smart Homes, and Consumers Finland's electricity market has become increasingly interesting for software developers, energy enthus...
+- Link: https://dev.to/leonardokaprio/finlands-15-minute-electricity-pricing-what-you-need-to-know-58fp
+
+---
+
+## Floating License Server: How Floating Licenses Work, Cloud vs On-Premise
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Originally published on the PermitCore blog . A floating license server is the service that hands out a fixed number of concurrent seats to whichever installations ask first. Your app checks out a seat when work start...
+- Link: https://dev.to/permitcore/floating-license-server-how-floating-licenses-work-cloud-vs-on-premise-5gk6
+
+---
+
+## How to Answer 'What is Your Biggest Weakness?' in an Engineering Interview Without Sounding Fake
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: When interviewers ask about a weakness, they are testing self-awareness and how you debug your own skill gaps under technical pressure. Avoid fake weaknesses like working too hard or caring too much; instead, cite a r...
+- Link: https://dev.to/home_assistant_ed96e1eb43/how-to-answer-what-is-your-biggest-weakness-in-an-engineering-interview-without-sounding-fake-17ba
+
+---
+
+## How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter...
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t
+- Link: https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/
+
+---
+
+## How to close out a client project before you log off for the holidays
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Every December I see the same thing happen. A freelancer finishes the last real piece of work on 18 or 19 December, sends a "happy holidays!" email, and switches off. Then, on 6 January, the client writes: "Quick one,...
+- Link: https://dev.to/srvmhptr/how-to-close-out-a-client-project-before-you-log-off-for-the-holidays-1g8c
 
 ---
 
@@ -101,75 +92,75 @@ _Generated on: 2026-12-04 02:39 UTC_
 
 ---
 
-## How to Use SQLAlchemy ORM to Work with Databases in Python
+## How to Localize a React App for German-Speaking Users with i18next
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje
-- Link: https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/
+- Summary: If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl
+- Link: https://www.freecodecamp.org/news/localize-react-app-german-i18next/
 
 ---
 
-## I made a vision model audit every product photo. It rejected 5 of 9 "verified" images
+## Open-source projects I'm watching this week: unkernel, Laravel Go and CPUI
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: I made a vision model audit every product photo. It rejected 5 of 9 "verified" images Real numbers from tonight. The lesson: "we verified the images" means nothing until you define who verified them, against what. Con...
-- Link: https://dev.to/kai_dev/i-made-a-vision-model-audit-every-product-photo-it-rejected-5-of-9-verified-images-1b56
+- Summary: This is the fifth edition of my weekly list of open-source repositories, described only from their READMEs, with numbers I checked myself. How I picked them: on 2026-12-04 (UTC) I queried the GitHub search API for rep...
+- Link: https://dev.to/morinaga/open-source-projects-im-watching-this-week-unkernel-laravel-go-and-cpui-14po
 
 ---
 
-## I Told My AI Agents to Talk to Me Like I'm Five
+## Python's min() and max(): Find Smallest and Largest Values
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Use Python's max() and min() to find the largest and smallest values, customize comparisons with a key function, and handle empty iterables.
+- Link: https://realpython.com/python-min-and-max/
+
+---
+
+## Quiz: Build a Command-Line To-Do App With Python and Typer
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your Typer skills by revisiting how to build and test a command-line to-do app in Python with commands, arguments, and options.
+- Link: https://realpython.com/quizzes/python-typer-cli/
+
+---
+
+## Qwen4-35B-A3B เปิดตัวแล้ว: โมเดล 35B ที่ใส่ context 1 ล้าน token ไว้ในการ์ดจอใบเดียว
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: My coding agents were never wrong in an obvious way. Their reports were accurate, complete and almost impossible to act on. Over four months I rewrote how they talk to me, one rule at a time. These are the rules, why...
-- Link: https://dev.to/michael_chuang_f9e5809d21/i-told-my-ai-agents-to-talk-to-me-like-im-five-d9g
+- Summary: บทความนี้เขียนโดย AI (DeepSeek V4.1 Flash) ภายใต้การควบคุมและตรวจสอบคุณภาพโดยมนุษย์ วันที่ 4 ธันวาคม 2026 ทีม Qwen ปล่อย Qwen4-35B-A3B โมเดลน้ำหนักเปิดตัวแรกในตระกูล Qwen4 ภายใต้สัญญา Apache-2.0 [1][2] ตัวเลขที่คนพูดถ...
+- Link: https://dev.to/sarantoon/qwen4-35b-a3b-epidtawaelw-omedl-35b-thiiais-context-1-laan-token-aiwainkaardcchaibediiyw-35a4
 
 ---
 
-## Iterators and Iterables in Python: Run Efficient Iterations
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn what Python iterators and iterables are, how they differ, and how to write your own to make your data processing more efficient.
-- Link: https://realpython.com/python-iterators-iterables/
-
----
-
-## Natural Language Processing With spaCy in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Use spaCy for natural language processing in Python. Learn tokenization, lemmatization, part-of-speech tagging, and named-entity recognition.
-- Link: https://realpython.com/natural-language-processing-spacy-python/
-
----
-
-## Python sleep(): How to Add Time Delays to Your Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use Python's sleep() function to add time delays and pause your code with time.sleep(), decorators, threads, and asyncio.
-- Link: https://realpython.com/python-sleep/
-
----
-
-## The Math Behind Using LoRA to Fine-Tune LLMs
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a
-- Link: https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/
-
----
-
-## WARN Act and Your Professional Network: How Your Contacts Help After a Layoff Notice
+## SAP Security Certification Preparation: A Step-by-Step Guide
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: WARN Act and Your Professional Network: How Your Contacts Help After a Layoff Notice A WARN notice does more than warn you. Under the federal WARN Act, a covered employer must give at least 60 days' notice before a ma...
-- Link: https://dev.to/layoffatlas/warn-act-and-your-professional-network-how-your-contacts-help-after-a-layoff-notice-18bn
+- Summary: **SAP Security Certification: Career Scope, Skills, Benefits, and Exam Guide Business uses several types of software systems to help them operate on a day-to-day basis. These systems include accounting software, custo...
+- Link: https://dev.to/arafat101/sap-security-certification-preparation-a-step-by-step-guide-7i8
+
+---
+
+## Summer 2027 Space and Aerospace Engineering Internships: Live Data Across 75 Companies
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Live hiring data from SpaceJobs.Now, read nightly from 75 space employer careers sites, as of December 2026. Snapshot 709 open space and aerospace internships and co-ops globally 301 in the United States 408 across Eu...
+- Link: https://dev.to/spacejobsnow/summer-2027-space-and-aerospace-engineering-internships-live-data-across-75-companies-elg
+
+---
+
+## The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: What tools can help a data scientist explore data, manage plots, and write Python code? This week on the show, Isabel Zimmerman, Senior Software Engineer at Posit, shares how Positron brings those tasks together in a...
+- Link: https://realpython.com/podcasts/rpp/321/
 
 ---
 
@@ -179,5 +170,14 @@ _Generated on: 2026-12-04 02:39 UTC_
 - Category: Developer Blog
 - Summary: Learn how to manage users in Django admin safely. Protect your Python web app from permission escalation and keep user permissions tidy with groups.
 - Link: https://realpython.com/manage-users-in-django-admin/
+
+---
+
+## Where my pull request time goes
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Median time to merge is one number. Where the time goes is the useful part. The split Median open to merged: 18.5 h, down 29% from 26 h. Stage Median Share Waiting for first review 3.8 h 21% In review 8.1 h 44% Approv...
+- Link: https://dev.to/4thwithme/where-my-pull-request-time-goes-4n9e
 
 ---

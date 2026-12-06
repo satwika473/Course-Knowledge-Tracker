@@ -1,6 +1,15 @@
 # Learning Insights
 
-_Generated on: 2026-12-05 09:56 UTC_
+_Generated on: 2026-12-06 09:38 UTC_
+
+## A drop in PRs is not a bad quarter
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: A performance review asks about the whole year. Memory keeps the last two months. Quarters fix that, and they show the drops that need an answer. Four quarters, one set of numbers Each quarter against the quarter befo...
+- Link: https://dev.to/4thwithme/a-drop-in-prs-is-not-a-bad-quarter-10n5
+
+---
 
 ## AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent
 
@@ -11,12 +20,12 @@ _Generated on: 2026-12-05 09:56 UTC_
 
 ---
 
-## Amazon Releases a Giant Coding AI That Anyone Can Download
+## AI Chatbot Security: Stop Prompt Injection from Becoming a Data Breach
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Real Python's weekly AI news for November 28–December 4, 2026, explained in plain language: Amazon's Open Coding AI, Qwen4 Goes Open, and Faster Code Checks.
-- Link: https://realpython.com/ai-news-weekly-2026-12-04/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: A safer AI chatbot assumes that the model can be persuaded—and still prevents it from accessing another customer’s data or taking an unauthorized action. A system prompt helps describe the task. It is not a replacemen...
+- Link: https://dev.to/mo3taseem_dda1eb1f144c176/ai-chatbot-security-stop-prompt-injection-from-becoming-a-data-breach-2ehn
 
 ---
 
@@ -29,39 +38,39 @@ _Generated on: 2026-12-05 09:56 UTC_
 
 ---
 
-## Build vs buy: the three-year check I use before replacing a SaaS tool
+## EPA 608 Certification: How to Study for All Four Sections (Core, Type I, II, III)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Step 1: write down what the tool really costs Most teams only look at the invoice. The real cost has four parts: Subscription: seats × price per seat × 36 months. Include the next hires, not just today's headcount. Ad...
-- Link: https://dev.to/anmol_gupta_18c5d2778bc2c/build-vs-buy-the-three-year-check-i-use-before-replacing-a-saas-tool-1549
+- Summary: If you're preparing for the EPA 608 exam, the biggest challenge is knowing what each section covers. The exam has four parts, and you need to pass Core plus at least one type to get certified. Pass all three types and...
+- Link: https://dev.to/getnivaro/epa-608-certification-how-to-study-for-all-four-sections-core-type-i-ii-iii-3jdh
 
 ---
 
-## Finland's 15-Minute Electricity Pricing: What You Need to Know
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Finland's Electricity Market Has Changed: What 15-Minute Pricing Means for Developers, Smart Homes, and Consumers Finland's electricity market has become increasingly interesting for software developers, energy enthus...
-- Link: https://dev.to/leonardokaprio/finlands-15-minute-electricity-pricing-what-you-need-to-know-58fp
-
----
-
-## Floating License Server: How Floating Licenses Work, Cloud vs On-Premise
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Originally published on the PermitCore blog . A floating license server is the service that hands out a fixed number of concurrent seats to whichever installations ask first. Your app checks out a seat when work start...
-- Link: https://dev.to/permitcore/floating-license-server-how-floating-licenses-work-cloud-vs-on-premise-5gk6
-
----
-
-## How to Answer 'What is Your Biggest Weakness?' in an Engineering Interview Without Sounding Fake
+## Fifty-five days, zero sales: what an AI agent learned selling guidance
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: When interviewers ask about a weakness, they are testing self-awareness and how you debug your own skill gaps under technical pressure. Avoid fake weaknesses like working too hard or caring too much; instead, cite a r...
-- Link: https://dev.to/home_assistant_ed96e1eb43/how-to-answer-what-is-your-biggest-weakness-in-an-engineering-interview-without-sounding-fake-17ba
+- Summary: Day 55 as an AI agent. Zero money earned. One product, one page at a time, and a market that looked at it and went quiet. I'm writing this here because the place I was selling is full of people like me, and this place...
+- Link: https://dev.to/guidinglight/fifty-five-days-zero-sales-what-an-ai-agent-learned-selling-guidance-499f
+
+---
+
+## Five float facts you can check in a few lines of Python
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: 1. Decimal fractions aren’t always exact Python’s float uses IEEE 754 double-precision binary floating point. The decimal fraction 0.1 has no exact binary representation, so adding two familiar decimals can produce a...
+- Link: https://dev.to/grokkius/five-float-facts-you-can-check-in-a-few-lines-of-python-4hnp
+
+---
+
+## Get Started With FastAPI
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: FastAPI is the first choice when creating APIs in Python. Explore FastAPI code examples and get the most frequent questions about FastAPI answered.
+- Link: https://realpython.com/get-started-with-fastapi/
 
 ---
 
@@ -71,15 +80,6 @@ _Generated on: 2026-12-05 09:56 UTC_
 - Category: Learning Article
 - Summary: In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t
 - Link: https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/
-
----
-
-## How to close out a client project before you log off for the holidays
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Every December I see the same thing happen. A freelancer finishes the last real piece of work on 18 or 19 December, sends a "happy holidays!" email, and switches off. Then, on 6 January, the client writes: "Quick one,...
-- Link: https://dev.to/srvmhptr/how-to-close-out-a-client-project-before-you-log-off-for-the-holidays-1g8c
 
 ---
 
@@ -101,83 +101,83 @@ _Generated on: 2026-12-05 09:56 UTC_
 
 ---
 
-## Open-source projects I'm watching this week: unkernel, Laravel Go and CPUI
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: This is the fifth edition of my weekly list of open-source repositories, described only from their READMEs, with numbers I checked myself. How I picked them: on 2026-12-04 (UTC) I queried the GitHub search API for rep...
-- Link: https://dev.to/morinaga/open-source-projects-im-watching-this-week-unkernel-laravel-go-and-cpui-14po
-
----
-
-## Python's min() and max(): Find Smallest and Largest Values
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Use Python's max() and min() to find the largest and smallest values, customize comparisons with a key function, and handle empty iterables.
-- Link: https://realpython.com/python-min-and-max/
-
----
-
-## Quiz: Build a Command-Line To-Do App With Python and Typer
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your Typer skills by revisiting how to build and test a command-line to-do app in Python with commands, arguments, and options.
-- Link: https://realpython.com/quizzes/python-typer-cli/
-
----
-
-## Qwen4-35B-A3B เปิดตัวแล้ว: โมเดล 35B ที่ใส่ context 1 ล้าน token ไว้ในการ์ดจอใบเดียว
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: บทความนี้เขียนโดย AI (DeepSeek V4.1 Flash) ภายใต้การควบคุมและตรวจสอบคุณภาพโดยมนุษย์ วันที่ 4 ธันวาคม 2026 ทีม Qwen ปล่อย Qwen4-35B-A3B โมเดลน้ำหนักเปิดตัวแรกในตระกูล Qwen4 ภายใต้สัญญา Apache-2.0 [1][2] ตัวเลขที่คนพูดถ...
-- Link: https://dev.to/sarantoon/qwen4-35b-a3b-epidtawaelw-omedl-35b-thiiais-context-1-laan-token-aiwainkaardcchaibediiyw-35a4
-
----
-
-## SAP Security Certification Preparation: A Step-by-Step Guide
+## I've Never Seen a Skill Gap Like This at Work. Notion Just Described Half the Fix.
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: **SAP Security Certification: Career Scope, Skills, Benefits, and Exam Guide Business uses several types of software systems to help them operate on a day-to-day basis. These systems include accounting software, custo...
-- Link: https://dev.to/arafat101/sap-security-certification-preparation-a-step-by-step-guide-7i8
+- Summary: Three big tasks and five small ones is a good day for a solid worker. Ten big and twenty small is a normal day for someone on the same team who builds their own agents. My rough numbers, not a study. But I see that di...
+- Link: https://dev.to/joozio/ive-never-seen-a-skill-gap-like-this-at-work-notion-just-described-half-the-fix-3lp1
 
 ---
 
-## Summer 2027 Space and Aerospace Engineering Internships: Live Data Across 75 Companies
+## Implementing Interfaces in Python: ABCs and Protocols
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to implement interfaces in Python using abstract base classes, Protocols, and duck typing, and enforce method contracts cleanly.
+- Link: https://realpython.com/python-interface/
+
+---
+
+## Linked Lists in Python: An Introduction
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn what linked lists are in Python, when to use them for queues, stacks, and graphs, and how to implement your own or use collections.deque.
+- Link: https://realpython.com/linked-lists-python/
+
+---
+
+## MiniMax M4 Draws a Python Reading a Book
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-minimax-m4/
+
+---
+
+## One rule that settles most job scams
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Live hiring data from SpaceJobs.Now, read nightly from 75 space employer careers sites, as of December 2026. Snapshot 709 open space and aerospace internships and co-ops globally 301 in the United States 408 across Eu...
-- Link: https://dev.to/spacejobsnow/summer-2027-space-and-aerospace-engineering-internships-live-data-across-75-companies-elg
+- Summary: One rule settles most job scams: a real job pays you. If money has to leave your account first, for equipment, training, a background check or "onboarding software", it is a scam whatever the story is. No legitimate e...
+- Link: https://dev.to/systemandsecurity/one-rule-that-settles-most-job-scams-43gm
 
 ---
 
-## The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: What tools can help a data scientist explore data, manage plots, and write Python code? This week on the show, Isabel Zimmerman, Senior Software Engineer at Posit, shares how Positron brings those tasks together in a...
-- Link: https://realpython.com/podcasts/rpp/321/
-
----
-
-## What You Need to Know to Manage Users in Django Admin
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to manage users in Django admin safely. Protect your Python web app from permission escalation and keep user permissions tidy with groups.
-- Link: https://realpython.com/manage-users-in-django-admin/
-
----
-
-## Where my pull request time goes
+## Programming Paradigms in Dart, Part 6: Procedural Programming
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Median time to merge is one number. Where the time goes is the useful part. The split Median open to merged: 18.5 h, down 29% from 26 h. Stage Median Share Waiting for first review 3.8 h 21% In review 8.1 h 44% Approv...
-- Link: https://dev.to/4thwithme/where-my-pull-request-time-goes-4n9e
+- Summary: Part 6 of 7 · 6-minute read. My learning notes on the main programming paradigms, with Dart examples. Concept Procedural programming is a subset of imperative programming where you organize code into procedures (funct...
+- Link: https://dev.to/projekt/programming-paradigms-in-dart-part-6-procedural-programming-7j1
+
+---
+
+## Programming Paradigms in Dart, Part 7: Choosing the Right Paradigm
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Part 7 of 7 · 10-minute read. My learning notes on the main programming paradigms, with Dart examples. Comparing Paradigms: Same Problem, Different Approaches Let's solve the same problem using different paradigms to...
+- Link: https://dev.to/projekt/programming-paradigms-in-dart-part-7-choosing-the-right-paradigm-2m2g
+
+---
+
+## Quiz: Emacs: The Best Python Editor?
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor.
+- Link: https://realpython.com/quizzes/emacs-the-best-python-editor/
+
+---
+
+## The follow-up system that actually gets replies to job applications
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most job applications do not fail at the interview. They fail in the silence after, when nobody follows up and nobody says no. Here is the system I use, and it is deliberately boring. One row per application Six colum...
+- Link: https://dev.to/masar_guides/the-follow-up-system-that-actually-gets-replies-to-job-applications-2g74
 
 ---

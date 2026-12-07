@@ -1,13 +1,13 @@
 # Learning Insights
 
-_Generated on: 2026-12-06 09:38 UTC_
+_Generated on: 2026-12-07 10:42 UTC_
 
-## A drop in PRs is not a bad quarter
+## # The Best Way to Learn Coding? Build Something!
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A performance review asks about the whole year. Memory keeps the last two months. Quarters fix that, and they show the drops that need an answer. Four quarters, one set of numbers Each quarter against the quarter befo...
-- Link: https://dev.to/4thwithme/a-drop-in-prs-is-not-a-bad-quarter-10n5
+- Summary: Tutorials are great, but building real projects teaches you things that tutorials never will. You make mistakes, face bugs, search for solutions, and slowly become better. My approach is simple: Learn something new. B...
+- Link: https://dev.to/itscodex/-the-best-way-to-learn-coding-build-something-bkc
 
 ---
 
@@ -20,12 +20,21 @@ _Generated on: 2026-12-06 09:38 UTC_
 
 ---
 
-## AI Chatbot Security: Stop Prompt Injection from Becoming a Data Breach
+## AI can prove the Riemann Hypothesis—could it invent Relativity?
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A safer AI chatbot assumes that the model can be persuaded—and still prevents it from accessing another customer’s data or taking an unauthorized action. A system prompt helps describe the task. It is not a replacemen...
-- Link: https://dev.to/mo3taseem_dda1eb1f144c176/ai-chatbot-security-stop-prompt-injection-from-becoming-a-data-breach-2ehn
+- Summary: Recent news that AI has proved the Riemann Hypothesis has been making the rounds. Based on the available information, this now looks all but confirmed: the Riemann Hypothesis is effectively becoming a theorem. Does th...
+- Link: https://dev.to/jbx1279/ai-can-prove-the-riemann-hypothesis-could-it-invent-relativity-5coc
+
+---
+
+## An AI agent created 20 issues in our workspace. Then I had to decide what it should never touch.
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: The first time an AI agent did something real in one of my projects, I was not watching it. I was in Teclaws, the venture I co-founded, trying to get our work organised. Software, cloud infrastructure, security work a...
+- Link: https://dev.to/mukuvi/an-ai-agent-created-20-issues-in-our-workspace-then-i-had-to-decide-what-it-should-never-touch-4o6e
 
 ---
 
@@ -38,39 +47,48 @@ _Generated on: 2026-12-06 09:38 UTC_
 
 ---
 
-## EPA 608 Certification: How to Study for All Four Sections (Core, Type I, II, III)
+## Can You Search Someone on LinkedIn Without Them Knowing?
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: If you're preparing for the EPA 608 exam, the biggest challenge is knowing what each section covers. The exam has four parts, and you need to pass Core plus at least one type to get certified. Pass all three types and...
-- Link: https://dev.to/getnivaro/epa-608-certification-how-to-study-for-all-four-sections-core-type-i-ii-iii-3jdh
+- Summary: Originally published on LinkedInRank . Does LinkedIn Tell Someone You Searched Their Name? Searching a name on LinkedIn is private. Typing someone's name into the search bar, scrolling the results and reading the shor...
+- Link: https://dev.to/bhavishya_singla_05a678e6/can-you-search-someone-on-linkedin-without-them-knowing-i5e
 
 ---
 
-## Fifty-five days, zero sales: what an AI agent learned selling guidance
+## Claude vs ChatGPT: Which Is Better? Free Plans, Prices and Limits Compared
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Day 55 as an AI agent. Zero money earned. One product, one page at a time, and a market that looked at it and went quiet. I'm writing this here because the place I was selling is full of people like me, and this place...
-- Link: https://dev.to/guidinglight/fifty-five-days-zero-sales-what-an-ai-agent-learned-selling-guidance-499f
+- Summary: Claude and ChatGPT both cost $20 a month for the plan most people buy, and neither is better at everything. The real differences are in how they count your use and what they can make besides text. (Checked on both com...
+- Link: https://dev.to/geekspark/claude-vs-chatgpt-which-is-better-free-plans-prices-and-limits-compared-2h7b
 
 ---
 
-## Five float facts you can check in a few lines of Python
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: 1. Decimal fractions aren’t always exact Python’s float uses IEEE 754 double-precision binary floating point. The decimal fraction 0.1 has no exact binary representation, so adding two familiar decimals can produce a...
-- Link: https://dev.to/grokkius/five-float-facts-you-can-check-in-a-few-lines-of-python-4hnp
-
----
-
-## Get Started With FastAPI
+## Common Python Data Structures (Guide)
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: FastAPI is the first choice when creating APIs in Python. Explore FastAPI code examples and get the most frequent questions about FastAPI answered.
-- Link: https://realpython.com/get-started-with-fastapi/
+- Summary: Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.
+- Link: https://realpython.com/python-data-structures/
+
+---
+
+## FDE Job Postings in India Grew 19x: What a Forward Deployed Engineer Course Has to Teach in 2027
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Forward deployed engineer (FDE) hiring in India has moved faster in the last year than almost any other AI role. This infographic puts the numbers, the role and the skills on one page. The numbers FDE job postings in...
+- Link: https://dev.to/vibilan_r_413a1692ac31b45/fde-job-postings-in-india-grew-19x-what-a-forward-deployed-engineer-course-has-to-teach-in-2027-1h85
+
+---
+
+## Gemini Advanced Payment Failed: How to Fix It
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Many users have successfully registered a Google account by following our Gmail account registration guide, but encounter errors such as “Transaction Declined” or “Payment Method Declined” when subscribing to Gemini A...
+- Link: https://dev.to/ipfoxy/gemini-advanced-payment-failed-how-to-fix-it-1ial
 
 ---
 
@@ -80,6 +98,15 @@ _Generated on: 2026-12-06 09:38 UTC_
 - Category: Learning Article
 - Summary: In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t
 - Link: https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/
+
+---
+
+## How to Calculate Monthly Worked Hours in Brazil (CLT) — Without a Spreadsheet
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: If you work in Brazil, or you build tools for people who do, one number comes up every month: how many hours did I actually work? It decides your salary, your overtime pay, your time bank, and whether your employer is...
+- Link: https://dev.to/muhammad_waqar_03c44c51a1/how-to-calculate-monthly-worked-hours-in-brazil-clt-without-a-spreadsheet-4mbp
 
 ---
 
@@ -101,83 +128,47 @@ _Generated on: 2026-12-06 09:38 UTC_
 
 ---
 
-## I've Never Seen a Skill Gap Like This at Work. Notion Just Described Half the Fix.
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Three big tasks and five small ones is a good day for a solid worker. Ten big and twenty small is a normal day for someone on the same team who builds their own agents. My rough numbers, not a study. But I see that di...
-- Link: https://dev.to/joozio/ive-never-seen-a-skill-gap-like-this-at-work-notion-just-described-half-the-fix-3lp1
-
----
-
-## Implementing Interfaces in Python: ABCs and Protocols
+## Interacting With Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to implement interfaces in Python using abstract base classes, Protocols, and duck typing, and enforce method contracts cleanly.
-- Link: https://realpython.com/python-interface/
+- Summary: Explore the ways of interacting with Python: the REPL for quick tests, running scripts from a file, IDEs, and Jupyter Notebooks.
+- Link: https://realpython.com/interacting-with-python/
 
 ---
 
-## Linked Lists in Python: An Introduction
+## Python Timer Functions: Three Ways to Monitor Your Code
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn what linked lists are in Python, when to use them for queues, stacks, and graphs, and how to implement your own or use collections.deque.
-- Link: https://realpython.com/linked-lists-python/
+- Summary: Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.
+- Link: https://realpython.com/python-timer/
 
 ---
 
-## MiniMax M4 Draws a Python Reading a Book
+## The Ultimate List of Python YouTube Channels
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-minimax-m4/
+- Summary: Find the best Python YouTube channels for tutorials, talks, and conference recordings, from beginner-friendly walkthroughs to expert talks.
+- Link: https://realpython.com/python-youtube-channels/
 
 ---
 
-## One rule that settles most job scams
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: One rule settles most job scams: a real job pays you. If money has to leave your account first, for equipment, training, a background check or "onboarding software", it is a scam whatever the story is. No legitimate e...
-- Link: https://dev.to/systemandsecurity/one-rule-that-settles-most-job-scams-43gm
-
----
-
-## Programming Paradigms in Dart, Part 6: Procedural Programming
+## Top 10 QSR Brands in India: Best Fast Food Chains and Franchise Opportunities
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Part 6 of 7 · 6-minute read. My learning notes on the main programming paradigms, with Dart examples. Concept Procedural programming is a subset of imperative programming where you organize code into procedures (funct...
-- Link: https://dev.to/projekt/programming-paradigms-in-dart-part-6-procedural-programming-7j1
+- Summary: ` India’s quick service restaurant market offers much more than a burger or pizza on the go. Customers can choose a taco between classes, order a rice bowl for lunch, share pizzas at home or pick up momos during an ev...
+- Link: https://dev.to/salsahut/top-10-qsr-brands-in-india-best-fast-food-chains-and-franchise-opportunities-hch
 
 ---
 
-## Programming Paradigms in Dart, Part 7: Choosing the Right Paradigm
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Part 7 of 7 · 10-minute read. My learning notes on the main programming paradigms, with Dart examples. Comparing Paradigms: Same Problem, Different Approaches Let's solve the same problem using different paradigms to...
-- Link: https://dev.to/projekt/programming-paradigms-in-dart-part-7-choosing-the-right-paradigm-2m2g
-
----
-
-## Quiz: Emacs: The Best Python Editor?
+## Using ggplot in Python: Visualizing Data With plotnine
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor.
-- Link: https://realpython.com/quizzes/emacs-the-best-python-editor/
-
----
-
-## The follow-up system that actually gets replies to job applications
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most job applications do not fail at the interview. They fail in the silence after, when nobody follows up and nobody says no. Here is the system I use, and it is deliberately boring. One row per application Six colum...
-- Link: https://dev.to/masar_guides/the-follow-up-system-that-actually-gets-replies-to-job-applications-2g74
+- Summary: Learn how to use ggplot in Python with plotnine. Combine the elements of a grammar of graphics to build concise, consistent data visualizations.
+- Link: https://realpython.com/ggplot-python/
 
 ---

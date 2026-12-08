@@ -1,40 +1,31 @@
 # Learning Insights
 
-_Generated on: 2026-12-07 10:42 UTC_
+_Generated on: 2026-12-08 12:33 UTC_
 
-## # The Best Way to Learn Coding? Build Something!
+## Advanced Git Tips for Python Developers
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Tutorials are great, but building real projects teaches you things that tutorials never will. You make mistakes, face bugs, search for solutions, and slowly become better. My approach is simple: Learn something new. B...
-- Link: https://dev.to/itscodex/-the-best-way-to-learn-coding-build-something-bkc
-
----
-
-## AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales
-- Link: https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Go beyond the Git basics as a Python developer: address commits and ranges, stash work in progress, change history, and clean up mistakes.
+- Link: https://realpython.com/advanced-git-for-pythonistas/
 
 ---
 
-## AI can prove the Riemann Hypothesis—could it invent Relativity?
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Recent news that AI has proved the Riemann Hypothesis has been making the rounds. Based on the available information, this now looks all but confirmed: the Riemann Hypothesis is effectively becoming a theorem. Does th...
-- Link: https://dev.to/jbx1279/ai-can-prove-the-riemann-hypothesis-could-it-invent-relativity-5coc
-
----
-
-## An AI agent created 20 issues in our workspace. Then I had to decide what it should never touch.
+## Arc.dev Review for Clients: Pros, Cons and Alternatives (2026)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: The first time an AI agent did something real in one of my projects, I was not watching it. I was in Teclaws, the venture I co-founded, trying to get our work organised. Software, cloud infrastructure, security work a...
-- Link: https://dev.to/mukuvi/an-ai-agent-created-20-issues-in-our-workspace-then-i-had-to-decide-what-it-should-never-touch-4o6e
+- Summary: Originally published on New Wave Devs . Arc.dev is a remote hiring marketplace, a sister brand of Codementor, that sells companies two things: freelance developers billed by the hour and full-time hires billed as a on...
+- Link: https://dev.to/roman_oliinychenko/arcdev-review-for-clients-pros-cons-and-alternatives-2026-5g
+
+---
+
+## ATS friendly does not mean keyword soup
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most people read "make sure your resume is optimized for ATS systems" and instantly translate it to "cram in every keyword you can find." That's the claim that goes sideways. Your resume should be optimized for ATS, u...
+- Link: https://dev.to/sarah_m/ats-friendly-does-not-mean-keyword-soup-3dl1
 
 ---
 
@@ -47,48 +38,48 @@ _Generated on: 2026-12-07 10:42 UTC_
 
 ---
 
-## Can You Search Someone on LinkedIn Without Them Knowing?
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Originally published on LinkedInRank . Does LinkedIn Tell Someone You Searched Their Name? Searching a name on LinkedIn is private. Typing someone's name into the search bar, scrolling the results and reading the shor...
-- Link: https://dev.to/bhavishya_singla_05a678e6/can-you-search-someone-on-linkedin-without-them-knowing-i5e
-
----
-
-## Claude vs ChatGPT: Which Is Better? Free Plans, Prices and Limits Compared
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Claude and ChatGPT both cost $20 a month for the plan most people buy, and neither is better at everything. The real differences are in how they count your use and what they can make besides text. (Checked on both com...
-- Link: https://dev.to/geekspark/claude-vs-chatgpt-which-is-better-free-plans-prices-and-limits-compared-2h7b
-
----
-
-## Common Python Data Structures (Guide)
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.
-- Link: https://realpython.com/python-data-structures/
-
----
-
-## FDE Job Postings in India Grew 19x: What a Forward Deployed Engineer Course Has to Teach in 2027
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Forward deployed engineer (FDE) hiring in India has moved faster in the last year than almost any other AI role. This infographic puts the numbers, the role and the skills on one page. The numbers FDE job postings in...
-- Link: https://dev.to/vibilan_r_413a1692ac31b45/fde-job-postings-in-india-grew-19x-what-a-forward-deployed-engineer-course-has-to-teach-in-2027-1h85
-
----
-
-## Gemini Advanced Payment Failed: How to Fix It
+## FactDose: 5 Famous Bugs Recreated in a Few Lines of JavaScript
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Many users have successfully registered a Google account by following our Gmail account registration guide, but encounter errors such as “Transaction Declined” or “Payment Method Declined” when subscribing to Gemini A...
-- Link: https://dev.to/ipfoxy/gemini-advanced-payment-failed-how-to-fix-it-1ial
+- Summary: At FactDose we collect surprising facts and give each one its source. Some of our favourites are famous bugs, because most of them come down to something every developer has hit: a number that ran out of room. Here ar...
+- Link: https://dev.to/factdose/factdose-5-famous-bugs-recreated-in-a-few-lines-of-javascript-40p6
+
+---
+
+## How AI Is Changing Route Planning for Fleets in 2027
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Fuel is expensive, delivery windows keep shrinking, and customers now expect to track every parcel live on their phone. For fleet operators, that is a lot of pressure on one job: deciding which vehicle goes where, and...
+- Link: https://dev.to/sirajtimbaliya1/how-ai-is-changing-route-planning-for-fleets-in-2027-5170
+
+---
+
+## How JavaScript Can Help You Become a Full-Stack Developer: From Frontend to Backend
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Have you ever visited a website, interacted with its features, created an account, submitted a form, or purchased a product and wondered what makes everything work together? Behind every functional web application are...
+- Link: https://dev.to/okoye_ndidiamaka_5e3b7d30/how-javascript-can-help-you-become-a-full-stack-developer-from-frontend-to-backend-30bo
+
+---
+
+## How to Build a Container Runtime in Go
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di
+- Link: https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/
+
+---
+
+## How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi
+- Link: https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/
 
 ---
 
@@ -101,74 +92,92 @@ _Generated on: 2026-12-07 10:42 UTC_
 
 ---
 
-## How to Calculate Monthly Worked Hours in Brazil (CLT) — Without a Spreadsheet
+## How to Get Real Value from an AI Mock Interview (Instead of Just Talking to a Bot)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: If you work in Brazil, or you build tools for people who do, one number comes up every month: how many hours did I actually work? It decides your salary, your overtime pay, your time bank, and whether your employer is...
-- Link: https://dev.to/muhammad_waqar_03c44c51a1/how-to-calculate-monthly-worked-hours-in-brazil-clt-without-a-spreadsheet-4mbp
+- Summary: Most people prepare for interviews two ways: rereading notes, or doing one real interview cold. Practicing out loud is what actually moves the needle, and an AI mock interview makes that cheap to do daily. But the too...
+- Link: https://dev.to/myninegames/how-to-get-real-value-from-an-ai-mock-interview-instead-of-just-talking-to-a-bot-2bpa
 
 ---
 
-## How to Deploy Genkit Apps on Cloudflare Workers
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also
-- Link: https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/
-
----
-
-## How to Localize a React App for German-Speaking Users with i18next
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl
-- Link: https://www.freecodecamp.org/news/localize-react-app-german-i18next/
-
----
-
-## Interacting With Python
+## How to Publish an Open-Source Python Package to PyPI
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Explore the ways of interacting with Python: the REPL for quick tests, running scripts from a file, IDEs, and Jupyter Notebooks.
-- Link: https://realpython.com/interacting-with-python/
+- Summary: Package your Python project and publish it to PyPI: project layout, metadata, building a distribution, and uploading with twine.
+- Link: https://realpython.com/pypi-publish-python-package/
 
 ---
 
-## Python Timer Functions: Three Ways to Monitor Your Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.
-- Link: https://realpython.com/python-timer/
-
----
-
-## The Ultimate List of Python YouTube Channels
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Find the best Python YouTube channels for tutorials, talks, and conference recordings, from beginner-friendly walkthroughs to expert talks.
-- Link: https://realpython.com/python-youtube-channels/
-
----
-
-## Top 10 QSR Brands in India: Best Fast Food Chains and Franchise Opportunities
+## MVP Building vs Traditional Strategy in SaaS: Which Approach Should Founders Choose?
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: ` India’s quick service restaurant market offers much more than a burger or pizza on the go. Customers can choose a taco between classes, order a rice bowl for lunch, share pizzas at home or pick up momos during an ev...
-- Link: https://dev.to/salsahut/top-10-qsr-brands-in-india-best-fast-food-chains-and-franchise-opportunities-hch
+- Summary: MVP Building vs Traditional Strategy in SaaS: Which Approach Should Founders Choose? Target audience: SaaS founders, startup entrepreneurs, product managers, CTOs, and business owners. Recommended article length: Appr...
+- Link: https://dev.to/vandney_dubey_81a4a6d5f14/mvp-building-vs-traditional-strategy-in-saas-which-approach-should-founders-choose-1624
 
 ---
 
-## Using ggplot in Python: Visualizing Data With plotnine
+## My assistant rang my phone every 30 minutes. That's not a feature
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Nov 15. 30 commits. Mono now lives in one Android app: version 0.6.0 beta has my Live Board inside it, with 5 bottom tabs: Today, Board, Call, Chat, Me. Problem: when I missed a call, Mono kept ringing every 30 minute...
+- Link: https://dev.to/abdulwasaylodhi/my-assistant-rang-my-phone-every-30-minutes-thats-not-a-feature-5f1g
+
+---
+
+## Practical Text Classification With Python and Keras
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to use ggplot in Python with plotnine. Combine the elements of a grammar of graphics to build concise, consistent data visualizations.
-- Link: https://realpython.com/ggplot-python/
+- Summary: Build Python and Keras text classification models, from a bag-of-words baseline to convolutional neural networks and pretrained word embeddings.
+- Link: https://realpython.com/python-keras-text-classification/
+
+---
+
+## Python Development in Visual Studio Code
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Set up Python development in Visual Studio Code with the right extensions, then write, run, debug, and test your code without leaving the editor.
+- Link: https://realpython.com/python-development-visual-studio-code/
+
+---
+
+## Quiz: Build an AI Agent From Scratch in Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Check your understanding of building an AI agent in Python, from the harness and conversation context to tool calls and the agentic loop.
+- Link: https://realpython.com/quizzes/build-ai-agent-scratch-python/
+
+---
+
+## Step-by-Step Product Launch Framework for SaaS Startups: A Practical Execution Guide
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Step-by-Step Product Launch Framework for SaaS Startups: A Practical Execution Guide Launching a SaaS product involves much more than developing software and announcing its availability. A successful product launch re...
+- Link: https://dev.to/vandney_dubey_81a4a6d5f14/step-by-step-product-launch-framework-for-saas-startups-a-practical-execution-guide-3g79
+
+---
+
+## What Changed in DMARC in 2026? How to Update Your Records for RFC 9989
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your
+- Link: https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/
+
+---
+
+## What's the One Thing You Never Let AI Touch in Your Codebase?
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's confident, and it never sighs during standup. Now you're allowed to put one thing behind a velvet rope. One folder, one file...
+- Link: https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken
 
 ---

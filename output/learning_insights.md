@@ -1,183 +1,183 @@
 # Learning Insights
 
-_Generated on: 2026-12-08 12:33 UTC_
+_Generated on: 2026-12-09 13:53 UTC_
 
-## Advanced Git Tips for Python Developers
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Go beyond the Git basics as a Python developer: address commits and ranges, stash work in progress, change history, and clean up mistakes.
-- Link: https://realpython.com/advanced-git-for-pythonistas/
-
----
-
-## Arc.dev Review for Clients: Pros, Cons and Alternatives (2026)
+## 7 SQL interview patterns, and the edge case each one hides
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Originally published on New Wave Devs . Arc.dev is a remote hiring marketplace, a sister brand of Codementor, that sells companies two things: freelance developers billed by the hour and full-time hires billed as a on...
-- Link: https://dev.to/roman_oliinychenko/arcdev-review-for-clients-pros-cons-and-alternatives-2026-5g
+- Summary: Most SQL interview questions are one of a handful of patterns in a new costume. Knowing the pattern gets you a query that works on the sample data. The interviewer then asks "what if two people have the same salary?"...
+- Link: https://dev.to/uttej_i/7-sql-interview-patterns-and-the-edge-case-each-one-hides-5e57
 
 ---
 
-## ATS friendly does not mean keyword soup
+## A Self-Media Content Workflow with AI That Survives More Than Two Weeks
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Most people read "make sure your resume is optimized for ATS systems" and instantly translate it to "cram in every keyword you can find." That's the claim that goes sideways. Your resume should be optimized for ATS, u...
-- Link: https://dev.to/sarah_m/ats-friendly-does-not-mean-keyword-soup-3dl1
+- Summary: Every independent creator starts the same way: a burst of energy, daily posts for ten days, then silence. The collapse is rarely about talent or ideas. It is about workflow — the gap between "I should post something"...
+- Link: https://dev.to/aiefficiency/a-self-media-content-workflow-with-ai-that-survives-more-than-two-weeks-1j0n
 
 ---
 
-## Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow
-- Link: https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/
-
----
-
-## FactDose: 5 Famous Bugs Recreated in a Few Lines of JavaScript
+## Best 03 Sites to Buy Old Github Account in This Year ... 2026
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: At FactDose we collect surprising facts and give each one its source. Some of our favourites are famous bugs, because most of them come down to something every developer has hit: a number that ran out of room. Here ar...
-- Link: https://dev.to/factdose/factdose-5-famous-bugs-recreated-in-a-few-lines-of-javascript-40p6
+- Summary: Buy Old GitHub Accounts ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ 24/7 customer support. Telegram: @pvafastsmm WhatsApp:+44(786)8194928 Email:pvafastsmm.com Our Website link: https://pvafastsmm.com/product/buy-old-github-accounts/[](ur...
+- Link: https://dev.to/imam57u2u/best-03-sites-to-buy-old-github-account-in-this-year-2026-51ac
 
 ---
 
-## How AI Is Changing Route Planning for Fleets in 2027
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Fuel is expensive, delivery windows keep shrinking, and customers now expect to track every parcel live on their phone. For fleet operators, that is a lot of pressure on one job: deciding which vehicle goes where, and...
-- Link: https://dev.to/sirajtimbaliya1/how-ai-is-changing-route-planning-for-fleets-in-2027-5170
-
----
-
-## How JavaScript Can Help You Become a Full-Stack Developer: From Frontend to Backend
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Have you ever visited a website, interacted with its features, created an account, submitted a form, or purchased a product and wondered what makes everything work together? Behind every functional web application are...
-- Link: https://dev.to/okoye_ndidiamaka_5e3b7d30/how-javascript-can-help-you-become-a-full-stack-developer-from-frontend-to-backend-30bo
-
----
-
-## How to Build a Container Runtime in Go
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di
-- Link: https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/
-
----
-
-## How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi
-- Link: https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/
-
----
-
-## How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter...
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t
-- Link: https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/
-
----
-
-## How to Get Real Value from an AI Mock Interview (Instead of Just Talking to a Bot)
+## Exact-match skills keywords matter more than you think
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Most people prepare for interviews two ways: rereading notes, or doing one real interview cold. Practicing out loud is what actually moves the needle, and an AI mock interview makes that cheap to do daily. But the too...
-- Link: https://dev.to/myninegames/how-to-get-real-value-from-an-ai-mock-interview-instead-of-just-talking-to-a-bot-2bpa
+- Summary: A lot of you assume the parser is smart enough to know that "managing projects" is the same thing as "project management." It often is not. The systems that score your resume care a lot about exact-match skills keywor...
+- Link: https://dev.to/sarah_m/exact-match-skills-keywords-matter-more-than-you-think-35pm
 
 ---
 
-## How to Publish an Open-Source Python Package to PyPI
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Package your Python project and publish it to PyPI: project layout, metadata, building a distribution, and uploading with twine.
-- Link: https://realpython.com/pypi-publish-python-package/
-
----
-
-## MVP Building vs Traditional Strategy in SaaS: Which Approach Should Founders Choose?
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: MVP Building vs Traditional Strategy in SaaS: Which Approach Should Founders Choose? Target audience: SaaS founders, startup entrepreneurs, product managers, CTOs, and business owners. Recommended article length: Appr...
-- Link: https://dev.to/vandney_dubey_81a4a6d5f14/mvp-building-vs-traditional-strategy-in-saas-which-approach-should-founders-choose-1624
-
----
-
-## My assistant rang my phone every 30 minutes. That's not a feature
+## Get jobs and salaries from Greenhouse, Lever and Ashby with their public APIs (Python)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Nov 15. 30 commits. Mono now lives in one Android app: version 0.6.0 beta has my Live Board inside it, with 5 bottom tabs: Today, Board, Call, Chat, Me. Problem: when I missed a call, Mono kept ringing every 30 minute...
-- Link: https://dev.to/abdulwasaylodhi/my-assistant-rang-my-phone-every-30-minutes-thats-not-a-feature-5f1g
+- Summary: Most tech companies don't host their own careers page. It runs on an applicant tracking system (ATS) , and the three you see most often at startups and scale-ups are Greenhouse, Lever and Ashby . All three publish a p...
+- Link: https://dev.to/japan_data/get-jobs-and-salaries-from-greenhouse-lever-and-ashby-with-their-public-apis-python-1e4h
 
 ---
 
-## Practical Text Classification With Python and Keras
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build Python and Keras text classification models, from a bag-of-words baseline to convolutional neural networks and pretrained word embeddings.
-- Link: https://realpython.com/python-keras-text-classification/
-
----
-
-## Python Development in Visual Studio Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Set up Python development in Visual Studio Code with the right extensions, then write, run, debug, and test your code without leaving the editor.
-- Link: https://realpython.com/python-development-visual-studio-code/
-
----
-
-## Quiz: Build an AI Agent From Scratch in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Check your understanding of building an AI agent in Python, from the harness and conversation context to tool calls and the agentic loop.
-- Link: https://realpython.com/quizzes/build-ai-agent-scratch-python/
-
----
-
-## Step-by-Step Product Launch Framework for SaaS Startups: A Practical Execution Guide
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Step-by-Step Product Launch Framework for SaaS Startups: A Practical Execution Guide Launching a SaaS product involves much more than developing software and announcing its availability. A successful product launch re...
-- Link: https://dev.to/vandney_dubey_81a4a6d5f14/step-by-step-product-launch-framework-for-saas-startups-a-practical-execution-guide-3g79
-
----
-
-## What Changed in DMARC in 2026? How to Update Your Records for RFC 9989
+## How to Build a Job Search Engine with PostgreSQL and pgvector
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your
-- Link: https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/
+- Summary: Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.
+- Link: https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/
 
 ---
 
-## What's the One Thing You Never Let AI Touch in Your Codebase?
+## How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui
+- Link: https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/
+
+---
+
+## How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can
+- Link: https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/
+
+---
+
+## How to Manage Context for Long-Running AI Agents
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi
+- Link: https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/
+
+---
+
+## Interactive Data Visualization in Python With Bokeh
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Get up and running with Python's Bokeh library. Visualize real-world data, then customize, organize, and add interactivity to your plots.
+- Link: https://realpython.com/python-data-visualization-bokeh/
+
+---
+
+## Make a Location-Based Web App With Django and GeoDjango
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.
+- Link: https://realpython.com/location-based-app-with-geodjango-tutorial/
+
+---
+
+## Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann
+- Link: https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/
+
+---
+
+## Python import: Advanced Techniques and Tips
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.
+- Link: https://realpython.com/python-import/
+
+---
+
+## Quiz: Spec-Driven Development With AI: A Hands-on OpenSpec Guide
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your grasp of spec-driven development with OpenSpec, from proposing and reviewing specs to archiving changes and knowing when SDD pays off.
+- Link: https://realpython.com/quizzes/sdd-openspec/
+
+---
+
+## Quiz: Thonny: The Beginner-Friendly Python Editor
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Check your Thonny skills, from stepping through code in the debugger to spotting syntax errors and installing packages in this beginner IDE.
+- Link: https://realpython.com/quizzes/python-thonny/
+
+---
+
+## Qwen4-35B-A3B Hits 74.86 tok/s on 8GB VRAM: The GSQ-RCO IQ2_S Recipe, With the Two Config Files
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Qwen4-35B-A3B Hits 74.86 tok/s on 8GB VRAM: The GSQ-RCO IQ2_S Recipe, With the Two Config Files The GSQ-RCO IQ2_S quantization, combined with the model's built-in multi-token prediction (MTP), delivers 74.86 tokens pe...
+- Link: https://dev.to/8gblab/qwen4-35b-a3b-hits-7486-toks-on-8gb-vram-the-gsq-rco-iq2s-recipe-with-the-two-config-files-21i3
+
+---
+
+## RustJX vs Next.js benchmark: 6 pages, 64 connections, 10 minutes
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Would RustJX keep using more memory if we kept asking it for pages? We took six pages from the Inkspect website and kept 64 connections busy for ten minutes. Then we ran the same test with Next.js. We used the home pa...
+- Link: https://dev.to/redoh/rustjx-vs-nextjs-benchmark-6-pages-64-connections-10-minutes-5cnm
+
+---
+
+## The exact counter-offer email that added $18,500 to a salary (and the 5-part structure behind it)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's confident, and it never sighs during standup. Now you're allowed to put one thing behind a velvet rope. One folder, one file...
-- Link: https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken
+- Summary: If you're a dev who has ever accepted the first number a company offered, this one is for you. The offer was not a verdict on your worth — it was an opening bid. This post breaks down a composite case ($85,000 → $103,...
+- Link: https://dev.to/tintin_tintinriswantini_/the-exact-counter-offer-email-that-added-18500-to-a-salary-and-the-5-part-structure-behind-it-2kpm
+
+---
+
+## Understanding Global Variables, Local Variables, and Constants in C Programming
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Introduction When learning C programming, one of the important concepts to understand is how data is stored and managed inside a program. In C, variables allow us to store information, while constants allow us to work...
+- Link: https://dev.to/vincenttommi/understanding-global-variables-local-variables-and-constants-in-c-programming-35e2
+
+---
+
+## Why Running AI Coding Agents Is Harder Than Calling an LLM
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: I set a four-second timeout. My runner came back six seconds later, with a process still running. It had captured the diagnostic output, but one of its reader threads was still alive. The direct child had already been...
+- Link: https://dev.to/tohrusu/why-running-ai-coding-agents-is-harder-than-calling-an-llm-2484
 
 ---

@@ -1,58 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-12-09 13:53 UTC_
+_Generated on: 2026-12-10 16:06 UTC_
 
-## 7 SQL interview patterns, and the edge case each one hides
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most SQL interview questions are one of a handful of patterns in a new costume. Knowing the pattern gets you a query that works on the sample data. The interviewer then asks "what if two people have the same salary?"...
-- Link: https://dev.to/uttej_i/7-sql-interview-patterns-and-the-edge-case-each-one-hides-5e57
-
----
-
-## A Self-Media Content Workflow with AI That Survives More Than Two Weeks
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Every independent creator starts the same way: a burst of energy, daily posts for ten days, then silence. The collapse is rarely about talent or ideas. It is about workflow — the gap between "I should post something"...
-- Link: https://dev.to/aiefficiency/a-self-media-content-workflow-with-ai-that-survives-more-than-two-weeks-1j0n
-
----
-
-## Best 03 Sites to Buy Old Github Account in This Year ... 2026
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Buy Old GitHub Accounts ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ ✮ 24/7 customer support. Telegram: @pvafastsmm WhatsApp:+44(786)8194928 Email:pvafastsmm.com Our Website link: https://pvafastsmm.com/product/buy-old-github-accounts/[](ur...
-- Link: https://dev.to/imam57u2u/best-03-sites-to-buy-old-github-account-in-this-year-2026-51ac
-
----
-
-## Exact-match skills keywords matter more than you think
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: A lot of you assume the parser is smart enough to know that "managing projects" is the same thing as "project management." It often is not. The systems that score your resume care a lot about exact-match skills keywor...
-- Link: https://dev.to/sarah_m/exact-match-skills-keywords-matter-more-than-you-think-35pm
-
----
-
-## Get jobs and salaries from Greenhouse, Lever and Ashby with their public APIs (Python)
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most tech companies don't host their own careers page. It runs on an applicant tracking system (ATS) , and the three you see most often at startups and scale-ups are Greenhouse, Lever and Ashby . All three publish a p...
-- Link: https://dev.to/japan_data/get-jobs-and-salaries-from-greenhouse-lever-and-ashby-with-their-public-apis-python-1e4h
-
----
-
-## How to Build a Job Search Engine with PostgreSQL and pgvector
+## Build AI Agents from Scratch with JavaScript
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.
-- Link: https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/
+- Summary: An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram
+- Link: https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/
+
+---
+
+## Física de vehículos en juegos, explicada
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: En Mario Kart derrapás sobre cáscaras de plátano y lanzás caparazones mientras el kart flota en curvas imposibles. En iRacing, la gente invierte miles de dólares en volantes con force feedback para sentir cada gramo d...
+- Link: https://dev.to/lu1tr0n/fisica-de-vehiculos-en-juegos-explicada-4pne
 
 ---
 
@@ -74,6 +38,15 @@ _Generated on: 2026-12-09 13:53 UTC_
 
 ---
 
+## How to Get a Python Job With No Experience: Drill What Junior Postings Actually Test
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: The junior posting asks for two years of experience. The junior posting is also the one with 400 applicants. That is the whole problem in one screenshot: the door says junior, the line outside it says otherwise, and n...
+- Link: https://dev.to/aheadkit/how-to-get-a-python-job-with-no-experience-drill-what-junior-postings-actually-test-5ffl
+
+---
+
 ## How to Manage Context for Long-Running AI Agents
 
 - Source: freeCodeCamp News
@@ -83,21 +56,12 @@ _Generated on: 2026-12-09 13:53 UTC_
 
 ---
 
-## Interactive Data Visualization in Python With Bokeh
+## How to Push Back on a Deadline in English Without Saying “No”
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Get up and running with Python's Bokeh library. Visualize real-world data, then customize, organize, and add interactivity to your plots.
-- Link: https://realpython.com/python-data-visualization-bokeh/
-
----
-
-## Make a Location-Based Web App With Django and GeoDjango
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.
-- Link: https://realpython.com/location-based-app-with-geodjango-tutorial/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: When an engineering deadline looks risky, explain the specific constraint, its consequence, and a choice your team can make. Use a short script that offers options without promising a date you have not checked. A scri...
+- Link: https://dev.to/home_assistant_ed96e1eb43/how-to-push-back-on-a-deadline-in-english-without-saying-no-4j5i
 
 ---
 
@@ -110,74 +74,101 @@ _Generated on: 2026-12-09 13:53 UTC_
 
 ---
 
-## Python import: Advanced Techniques and Tips
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.
-- Link: https://realpython.com/python-import/
-
----
-
-## Quiz: Spec-Driven Development With AI: A Hands-on OpenSpec Guide
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your grasp of spec-driven development with OpenSpec, from proposing and reviewing specs to archiving changes and knowing when SDD pays off.
-- Link: https://realpython.com/quizzes/sdd-openspec/
-
----
-
-## Quiz: Thonny: The Beginner-Friendly Python Editor
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Check your Thonny skills, from stepping through code in the debugger to spotting syntax errors and installing packages in this beginner IDE.
-- Link: https://realpython.com/quizzes/python-thonny/
-
----
-
-## Qwen4-35B-A3B Hits 74.86 tok/s on 8GB VRAM: The GSQ-RCO IQ2_S Recipe, With the Two Config Files
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Qwen4-35B-A3B Hits 74.86 tok/s on 8GB VRAM: The GSQ-RCO IQ2_S Recipe, With the Two Config Files The GSQ-RCO IQ2_S quantization, combined with the model's built-in multi-token prediction (MTP), delivers 74.86 tokens pe...
-- Link: https://dev.to/8gblab/qwen4-35b-a3b-hits-7486-toks-on-8gb-vram-the-gsq-rco-iq2s-recipe-with-the-two-config-files-21i3
-
----
-
-## RustJX vs Next.js benchmark: 6 pages, 64 connections, 10 minutes
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Would RustJX keep using more memory if we kept asking it for pages? We took six pages from the Inkspect website and kept 64 connections busy for ten minutes. Then we ran the same test with Next.js. We used the home pa...
-- Link: https://dev.to/redoh/rustjx-vs-nextjs-benchmark-6-pages-64-connections-10-minutes-5cnm
-
----
-
-## The exact counter-offer email that added $18,500 to a salary (and the 5-part structure behind it)
+## Mexico tech jobs on OCC: a senior title meant 2.4 times the advertised pay
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: If you're a dev who has ever accepted the first number a company offered, this one is for you. The offer was not a verdict on your worth — it was an opening bid. This post breaks down a composite case ($85,000 → $103,...
-- Link: https://dev.to/tintin_tintinriswantini_/the-exact-counter-offer-email-that-added-18500-to-a-salary-and-the-5-part-structure-behind-it-2kpm
+- Summary: If you're pricing a tech hire in Mexico, or checking an offer, the level in the job title says more than the keyword. I collected 260 OCC Mundial listings from six tech searches. 147 (57%) showed a monthly salary in p...
+- Link: https://dev.to/automat42/mexico-tech-jobs-on-occ-a-senior-title-meant-24-times-the-advertised-pay-5ao7
 
 ---
 
-## Understanding Global Variables, Local Variables, and Constants in C Programming
+## NiceGUI: A Browser Frontend for Your Python Code
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Introduction When learning C programming, one of the important concepts to understand is how data is stored and managed inside a program. In C, variables allow us to store information, while constants allow us to work...
-- Link: https://dev.to/vincenttommi/understanding-global-variables-local-variables-and-constants-in-c-programming-35e2
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts.
+- Link: https://realpython.com/nicegui/
 
 ---
 
-## Why Running AI Coding Agents Is Harder Than Calling an LLM
+## Ohio Layoffs December 2026: WARN Numbers Explained
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Ohio Layoffs December 2026: WARN Numbers Explained Ohio's layoff picture in 2026 is quieter than the years before it — and almost all of it comes from secondary records, not official state filings. The Layoff Atlas re...
+- Link: https://dev.to/layoffatlas/ohio-layoffs-december-2026-warn-numbers-explained-9jl
+
+---
+
+## Price the Wait: The Minutes at the Counter Are Part of the Shift
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Every driver knows the feeling: the order is not ready, the line is not moving, and the app's timer is the only thing getting paid attention to — not you. Wait time feels like a pause in the shift. For true-profit mat...
+- Link: https://dev.to/vajgrtlabs/price-the-wait-the-minutes-at-the-counter-are-part-of-the-shift-2lgi
+
+---
+
+## Quiz: NiceGUI: A Browser Frontend for Your Python Code
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your NiceGUI knowledge by running apps in a browser or window, wiring buttons to Python functions, and building layouts and charts.
+- Link: https://realpython.com/quizzes/nicegui/
+
+---
+
+## Quiz: Python's enumerate()
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Once you learn about for loops in Python, you know that using an index to access items in a sequence isn't very Pythonic. So what do you do when you need that index value? In this tutorial, you'll learn all about Pyth...
+- Link: https://realpython.com/quizzes/python-enumerate/
+
+---
+
+## Quiz: Unicode & Character Encodings in Python: A Painless Guide
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of Unicode, UTF-8, and character encodings in Python, from code points and bytes to decoding errors.
+- Link: https://realpython.com/quizzes/python-encodings-guide/
+
+---
+
+## Readers found 4 bugs in my tested code in one week: what my tests missed
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: I set a four-second timeout. My runner came back six seconds later, with a process still running. It had captured the diagnostic output, but one of its reader threads was still alive. The direct child had already been...
-- Link: https://dev.to/tohrusu/why-running-ai-coding-agents-is-harder-than-calling-an-llm-2484
+- Summary: The code in my posts is code I ran, and the numbers come from that run. In one week, readers still found four real bugs in that code. None was a typo. Each one came from a case my tests never tried : a job that throws...
+- Link: https://dev.to/quantumbreakz/readers-found-4-bugs-in-my-tested-code-in-one-week-what-my-tests-missed-16eh
+
+---
+
+## Supercharge Your Classes With Python super()
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use Python super() to extend classes in single and multiple inheritance, and see how the method resolution order shapes each call.
+- Link: https://realpython.com/python-super/
+
+---
+
+## We scanned the source of 20 language runtimes and crypto libraries. Post-quantum crypto is already in almost all of them
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Earlier this week we checked the top 1000 websites for post-quantum TLS. This time we looked one layer down: the source code of the language runtimes and crypto libraries that applications build on. What we did We ran...
+- Link: https://dev.to/qshiftlabs/we-scanned-the-source-of-20-language-runtimes-and-crypto-libraries-post-quantum-crypto-is-already-2o3i
+
+---
+
+## Your Agent Has Too Many Tools. Anthropic's Own Guidance Agrees.
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Your Agent Has Too Many Tools. Anthropic's Own Guidance Agrees. An agent with 47 tools picks the same wrong one, confidently, every time. The right one sits right there in the list. It doesn't matter. The first instin...
+- Link: https://dev.to/debashish_ghosal/your-agent-has-too-many-tools-anthropics-own-guidance-agrees-3b6k
 
 ---

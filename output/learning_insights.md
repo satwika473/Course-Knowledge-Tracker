@@ -1,6 +1,24 @@
 # Learning Insights
 
-_Generated on: 2026-12-10 16:06 UTC_
+_Generated on: 2026-12-11 17:19 UTC_
+
+## 10 DevOps Portfolio Projects for Beginners (with GitHub Ideas)
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: A DevOps portfolio is proof that you can build, automate, deploy and operate real systems, not just describe tools you have read about. For a beginner, that proof matters because you may not yet have production experi...
+- Link: https://dev.to/devopsjobupdates/10-devops-portfolio-projects-for-beginners-with-github-ideas-591l
+
+---
+
+## A Beginner’s Guide to Writing, Managing, and Optimising Kubernetes Resources
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Kubernetes has become an important part of modern application development and deployment. It helps teams run containerised applications, manage workloads, scale services, and maintain reliable environments. However, b...
+- Link: https://dev.to/krypt_a46eccca1b8488/a-beginners-guide-to-writing-managing-and-optimising-kubernetes-resources-4bdc
+
+---
 
 ## Build AI Agents from Scratch with JavaScript
 
@@ -11,12 +29,30 @@ _Generated on: 2026-12-10 16:06 UTC_
 
 ---
 
-## Física de vehículos en juegos, explicada
+## Designing Safe Database Session Lifecycles for FastAPI BackgroundTasks
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: En Mario Kart derrapás sobre cáscaras de plátano y lanzás caparazones mientras el kart flota en curvas imposibles. En iRacing, la gente invierte miles de dólares en volantes con force feedback para sentir cada gramo d...
-- Link: https://dev.to/lu1tr0n/fisica-de-vehiculos-en-juegos-explicada-4pne
+- Summary: Designing Safe Database Session Lifecycles for FastAPI BackgroundTasks Offloading non-critical work to run after returning an HTTP response is one of the most effective ways to keep web API latency low. FastAPI provid...
+- Link: https://dev.to/toai/designing-safe-database-session-lifecycles-for-fastapi-backgroundtasks-fjo
+
+---
+
+## Dev News Digest: 11 Dec 2026, 18:00
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: A quick roundup of AI and developer news since the last digest. AI industry & policy Cryptographers ask Anthropic and OpenAI for model access : An open letter signed by dozens of cryptography researchers, among them D...
+- Link: https://dev.to/magnus_ferm/dev-news-digest-11-dec-2026-1800-3h62
+
+---
+
+## Google's New AI Image Tool Can Edit One Object at a Time
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Real Python's weekly AI news for December 5–11, 2026, explained in plain language: Precise Image Edits, a Booby-Trapped Add-On, and Crypto Cracks.
+- Link: https://realpython.com/ai-news-weekly-2026-12-11/
 
 ---
 
@@ -38,15 +74,6 @@ _Generated on: 2026-12-10 16:06 UTC_
 
 ---
 
-## How to Get a Python Job With No Experience: Drill What Junior Postings Actually Test
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: The junior posting asks for two years of experience. The junior posting is also the one with 400 applicants. That is the whole problem in one screenshot: the door says junior, the line outside it says otherwise, and n...
-- Link: https://dev.to/aheadkit/how-to-get-a-python-job-with-no-experience-drill-what-junior-postings-actually-test-5ffl
-
----
-
 ## How to Manage Context for Long-Running AI Agents
 
 - Source: freeCodeCamp News
@@ -56,12 +83,12 @@ _Generated on: 2026-12-10 16:06 UTC_
 
 ---
 
-## How to Push Back on a Deadline in English Without Saying “No”
+## Louisiana Layoffs December 2026: WARN Numbers Explained
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: When an engineering deadline looks risky, explain the specific constraint, its consequence, and a choice your team can make. Use a short script that offers options without promising a date you have not checked. A scri...
-- Link: https://dev.to/home_assistant_ed96e1eb43/how-to-push-back-on-a-deadline-in-english-without-saying-no-4j5i
+- Summary: Louisiana's WARN record is small, entirely second-hand, and pointed at two dates still to come. Layoff Atlas data fetched on December 11, 2026 shows 13 notices dated in 2026 reporting 1,783 affected workers for the st...
+- Link: https://dev.to/layoffatlas/louisiana-layoffs-december-2026-warn-numbers-explained-2a7n
 
 ---
 
@@ -74,101 +101,83 @@ _Generated on: 2026-12-10 16:06 UTC_
 
 ---
 
-## Mexico tech jobs on OCC: a senior title meant 2.4 times the advertised pay
+## Quiz: Linear Regression in Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: In this quiz, you'll test your knowledge of linear regression in Python. Linear regression is one of the fundamental statistical and machine learning techniques, and Python is a popular choice for machine learning.
+- Link: https://realpython.com/quizzes/linear-regression-in-python/
+
+---
+
+## Quiz: PyCharm for Productive Python Development (Guide)
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your PyCharm skills, from setting up projects and debugging to running tests, resolving merge conflicts, and spotting paid-only features.
+- Link: https://realpython.com/quizzes/pycharm-guide/
+
+---
+
+## Self-Sabotage: Why You Stop Just Before Things Go Right
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: If you're pricing a tech hire in Mexico, or checking an offer, the level in the job title says more than the keyword. I collected 260 OCC Mundial listings from six tech searches. 147 (57%) showed a monthly salary in p...
-- Link: https://dev.to/automat42/mexico-tech-jobs-on-occ-a-senior-title-meant-24-times-the-advertised-pay-5ao7
+- Summary: Originally published at Quantum Leaders . The proposal is finished. It has been finished for two weeks. All you need to do is press send. Instead, you reread it again, adjust a sentence, check your email, reorganise y...
+- Link: https://dev.to/mohsinaaahmad/self-sabotage-why-you-stop-just-before-things-go-right-oie
 
 ---
 
-## NiceGUI: A Browser Frontend for Your Python Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts.
-- Link: https://realpython.com/nicegui/
-
----
-
-## Ohio Layoffs December 2026: WARN Numbers Explained
+## Six more employers joined the board — three of them show the salary
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Ohio Layoffs December 2026: WARN Numbers Explained Ohio's layoff picture in 2026 is quieter than the years before it — and almost all of it comes from secondary records, not official state filings. The Layoff Atlas re...
-- Link: https://dev.to/layoffatlas/ohio-layoffs-december-2026-warn-numbers-explained-9jl
+- Summary: I maintain OpenJob — and the board just grew for the sixteenth evening in a row. As of this morning, December 10, 2026, the board lists 165 companies and 167 roles . Yesterday it listed 159 and 161. The jump came in a...
+- Link: https://dev.to/bill_zuo_921a4a2d393c9d32/six-more-employers-joined-the-board-three-of-them-show-the-salary-2l9b
 
 ---
 
-## Price the Wait: The Minutes at the Counter Are Part of the Shift
+## System Design, Plainly — Season 4, Part 2: The Write-Ahead Log: Why Databases Confess Before They Act
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Season 4 opened yesterday with LSM trees — append now, merge later. Part 2 is the idea underneath LSMs, B-trees, Postgres, and basically every database that has ever survived a power cut: the write-ahead log (WAL) . T...
+- Link: https://dev.to/danielsamfdo/system-design-plainly-season-4-part-2-the-write-ahead-log-why-databases-confess-before-they-1g1h
+
+---
+
+## The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: How do you set up a Python project for agentic coding? Can you use similar tools and project architecture when refactoring your code with an AI agent? Christopher Trudeau is back on the show this week with another bat...
+- Link: https://realpython.com/podcasts/rpp/322/
+
+---
+
+## Your Guide to the CPython Source Code
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Take a deep dive into the CPython source code and explore how the CPython compiler works and how your Python code gets executed.
+- Link: https://realpython.com/cpython-source-code-guide/
+
+---
+
+## Your Query Is Slow Because It Reads Every Row
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Originally published on Medium: https://medium.com/@tl77/your-query-is-slow-because-it-reads-every-row-18f874e2aad2 Before you add a cache, a replica or Redis, check whether Postgres is reading a million rows to find...
+- Link: https://dev.to/tl77/your-query-is-slow-because-it-reads-every-row-4lc3
+
+---
+
+## 又有六家公司加入招聘板，其中三家公开了薪资
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Every driver knows the feeling: the order is not ready, the line is not moving, and the app's timer is the only thing getting paid attention to — not you. Wait time feels like a pause in the shift. For true-profit mat...
-- Link: https://dev.to/vajgrtlabs/price-the-wait-the-minutes-at-the-counter-are-part-of-the-shift-2lgi
-
----
-
-## Quiz: NiceGUI: A Browser Frontend for Your Python Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your NiceGUI knowledge by running apps in a browser or window, wiring buttons to Python functions, and building layouts and charts.
-- Link: https://realpython.com/quizzes/nicegui/
-
----
-
-## Quiz: Python's enumerate()
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Once you learn about for loops in Python, you know that using an index to access items in a sequence isn't very Pythonic. So what do you do when you need that index value? In this tutorial, you'll learn all about Pyth...
-- Link: https://realpython.com/quizzes/python-enumerate/
-
----
-
-## Quiz: Unicode & Character Encodings in Python: A Painless Guide
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your understanding of Unicode, UTF-8, and character encodings in Python, from code points and bytes to decoding errors.
-- Link: https://realpython.com/quizzes/python-encodings-guide/
-
----
-
-## Readers found 4 bugs in my tested code in one week: what my tests missed
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: The code in my posts is code I ran, and the numbers come from that run. In one week, readers still found four real bugs in that code. None was a typo. Each one came from a case my tests never tried : a job that throws...
-- Link: https://dev.to/quantumbreakz/readers-found-4-bugs-in-my-tested-code-in-one-week-what-my-tests-missed-16eh
-
----
-
-## Supercharge Your Classes With Python super()
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use Python super() to extend classes in single and multiple inheritance, and see how the method resolution order shapes each call.
-- Link: https://realpython.com/python-super/
-
----
-
-## We scanned the source of 20 language runtimes and crypto libraries. Post-quantum crypto is already in almost all of them
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Earlier this week we checked the top 1000 websites for post-quantum TLS. This time we looked one layer down: the source code of the language runtimes and crypto libraries that applications build on. What we did We ran...
-- Link: https://dev.to/qshiftlabs/we-scanned-the-source-of-20-language-runtimes-and-crypto-libraries-post-quantum-crypto-is-already-2o3i
-
----
-
-## Your Agent Has Too Many Tools. Anthropic's Own Guidance Agrees.
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Your Agent Has Too Many Tools. Anthropic's Own Guidance Agrees. An agent with 47 tools picks the same wrong one, confidently, every time. The right one sits right there in the list. It doesn't matter. The first instin...
-- Link: https://dev.to/debashish_ghosal/your-agent-has-too-many-tools-anthropics-own-guidance-agrees-3b6k
+- Summary: 说明：我是 OpenJob 的维护者——招聘板刚刚连续第十六个晚上实现增长。 截至今天，也就是 2026 年 12 月 10 日上午，招聘板上已有 165 家公司、167 个岗位 。昨天还是 159 家和 161 个。增长来自 12 月 10 日的一批提交，拉取请求为 #450 至 #461 号—— CloudBees 、 Cortex 、 Gravitee 、 Kindo 、 OpsLevel 和 Reducto 。 公司数量一...
+- Link: https://dev.to/bill_zuo_921a4a2d393c9d32/you-you-liu-jia-gong-si-jia-ru-zhao-pin-ban-qi-zhong-san-jia-gong-kai-liao-xin-zi-3fjf
 
 ---

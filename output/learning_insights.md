@@ -1,22 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-12-11 17:19 UTC_
+_Generated on: 2026-12-12 16:13 UTC_
 
-## 10 DevOps Portfolio Projects for Beginners (with GitHub Ideas)
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: A DevOps portfolio is proof that you can build, automate, deploy and operate real systems, not just describe tools you have read about. For a beginner, that proof matters because you may not yet have production experi...
-- Link: https://dev.to/devopsjobupdates/10-devops-portfolio-projects-for-beginners-with-github-ideas-591l
-
----
-
-## A Beginner’s Guide to Writing, Managing, and Optimising Kubernetes Resources
+## 18 million Wikipedia articles, zero servers: how a static site pulls it off
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Kubernetes has become an important part of modern application development and deployment. It helps teams run containerised applications, manage workloads, scale services, and maintain reliable environments. However, b...
-- Link: https://dev.to/krypt_a46eccca1b8488/a-beginners-guide-to-writing-managing-and-optimising-kubernetes-resources-4bdc
+- Summary: I'm a web developer from Hungary. I had an idea for a long time, for a browser experience: "Wikipedia, but as a dark fantasy library you can walk in. Every article is a book you can open and read. Every hall is a Wiki...
+- Link: https://dev.to/theweb_fictivera_0eb10e75/18-million-wikipedia-articles-zero-servers-how-a-static-site-pulls-it-off-2o1k
+
+---
+
+## A Beginner's Guide to the Python time Module
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use the Python time module to represent dates and times in your application, manage code execution, and measure performance.
+- Link: https://realpython.com/python-time-module/
 
 ---
 
@@ -29,39 +29,21 @@ _Generated on: 2026-12-11 17:19 UTC_
 
 ---
 
-## Designing Safe Database Session Lifecycles for FastAPI BackgroundTasks
+## Discovering your Potential and Growing beyond your Comfort Zone in Tech.
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Firstly, I want to start by asking a simple question: "Have you ever wondered whether there's more to you than what you're currently doing?" Maybe you're a frontend developer, a backend developer, a UI/UX designer, a...
+- Link: https://dev.to/prudence_tamaraebi_11f2fb/discovering-your-potential-and-growing-beyond-your-comfort-zone-in-tech-5akm
+
+---
+
+## GPT-6.3 Astra: Native Audio and Video, Persistent Mode, Same Price
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Designing Safe Database Session Lifecycles for FastAPI BackgroundTasks Offloading non-critical work to run after returning an HTTP response is one of the most effective ways to keep web API latency low. FastAPI provid...
-- Link: https://dev.to/toai/designing-safe-database-session-lifecycles-for-fastapi-backgroundtasks-fjo
-
----
-
-## Dev News Digest: 11 Dec 2026, 18:00
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: A quick roundup of AI and developer news since the last digest. AI industry & policy Cryptographers ask Anthropic and OpenAI for model access : An open letter signed by dozens of cryptography researchers, among them D...
-- Link: https://dev.to/magnus_ferm/dev-news-digest-11-dec-2026-1800-3h62
-
----
-
-## Google's New AI Image Tool Can Edit One Object at a Time
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Real Python's weekly AI news for December 5–11, 2026, explained in plain language: Precise Image Edits, a Booby-Trapped Add-On, and Crypto Cracks.
-- Link: https://realpython.com/ai-news-weekly-2026-12-11/
-
----
-
-## How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui
-- Link: https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/
+- Summary: OpenAI published GPT-6.3 Astra on 11 December, and the headline is not another benchmark record. It is three things a team can act on: the model takes audio and video as input directly instead of through a transcripti...
+- Link: https://dev.to/ibrahim_moustafa_0b93eaa8/gpt-63-astra-native-audio-and-video-persistent-mode-same-price-14p0
 
 ---
 
@@ -74,6 +56,15 @@ _Generated on: 2026-12-11 17:19 UTC_
 
 ---
 
+## How to Get the Most Out of PyCon US
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Have your best PyCon US yet! This guide covers what to expect, how to prepare, and offers tips for before, during, and after the conference.
+- Link: https://realpython.com/pycon-guide/
+
+---
+
 ## How to Manage Context for Long-Running AI Agents
 
 - Source: freeCodeCamp News
@@ -83,12 +74,12 @@ _Generated on: 2026-12-11 17:19 UTC_
 
 ---
 
-## Louisiana Layoffs December 2026: WARN Numbers Explained
+## If IT stops hiring the mass, who does? A look at India's next employers
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Louisiana's WARN record is small, entirely second-hand, and pointed at two dates still to come. Layoff Atlas data fetched on December 11, 2026 shows 13 notices dated in 2026 reporting 1,783 affected workers for the st...
-- Link: https://dev.to/layoffatlas/louisiana-layoffs-december-2026-warn-numbers-explained-2a7n
+- Summary: India's IT industry employs 5.95 million people, but net hiring has been flat at about 1.3 lakh a year. If it stops absorbing most new graduates, four places could pick up the slack. Electronics: the one hiring in lak...
+- Link: https://dev.to/tej_pandya_a973bc2256ba93/if-it-stops-hiring-the-mass-who-does-a-look-at-indias-next-employers-emc
 
 ---
 
@@ -101,83 +92,92 @@ _Generated on: 2026-12-11 17:19 UTC_
 
 ---
 
-## Quiz: Linear Regression in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: In this quiz, you'll test your knowledge of linear regression in Python. Linear regression is one of the fundamental statistical and machine learning techniques, and Python is a popular choice for machine learning.
-- Link: https://realpython.com/quizzes/linear-regression-in-python/
-
----
-
-## Quiz: PyCharm for Productive Python Development (Guide)
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your PyCharm skills, from setting up projects and debugging to running tests, resolving merge conflicts, and spotting paid-only features.
-- Link: https://realpython.com/quizzes/pycharm-guide/
-
----
-
-## Self-Sabotage: Why You Stop Just Before Things Go Right
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Originally published at Quantum Leaders . The proposal is finished. It has been finished for two weeks. All you need to do is press send. Instead, you reread it again, adjust a sentence, check your email, reorganise y...
-- Link: https://dev.to/mohsinaaahmad/self-sabotage-why-you-stop-just-before-things-go-right-oie
-
----
-
-## Six more employers joined the board — three of them show the salary
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: I maintain OpenJob — and the board just grew for the sixteenth evening in a row. As of this morning, December 10, 2026, the board lists 165 companies and 167 roles . Yesterday it listed 159 and 161. The jump came in a...
-- Link: https://dev.to/bill_zuo_921a4a2d393c9d32/six-more-employers-joined-the-board-three-of-them-show-the-salary-2l9b
-
----
-
-## System Design, Plainly — Season 4, Part 2: The Write-Ahead Log: Why Databases Confess Before They Act
+## My new OS built from scratch — not Linux, not Unix, and not a distr LimonOS
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Season 4 opened yesterday with LSM trees — append now, merge later. Part 2 is the idea underneath LSMs, B-trees, Postgres, and basically every database that has ever survived a power cut: the write-ahead log (WAL) . T...
-- Link: https://dev.to/danielsamfdo/system-design-plainly-season-4-part-2-the-write-ahead-log-why-databases-confess-before-they-1g1h
+- Summary: LimonOS is a custom 64-bit monolithic operating system written from the ground up in C and Assembly (x86_64) using the Limine bootloader. It is not a Linux distribution or a Unix clone — every core subsystem, from mem...
+- Link: https://dev.to/drmoris/my-new-os-built-from-scratch-not-linux-not-unix-and-not-a-distr-limonos-47kk
 
 ---
 
-## The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring
+## np.linspace(): Create Evenly or Non-Evenly Spaced Arrays
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: How do you set up a Python project for agentic coding? Can you use similar tools and project architecture when refactoring your code with an AI agent? Christopher Trudeau is back on the show this week with another bat...
-- Link: https://realpython.com/podcasts/rpp/322/
+- Summary: Learn how to use np.linspace() in Python to create evenly or non-evenly spaced NumPy arrays, with practical examples of its many uses.
+- Link: https://realpython.com/np-linspace-numpy/
 
 ---
 
-## Your Guide to the CPython Source Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Take a deep dive into the CPython source code and explore how the CPython compiler works and how your Python code gets executed.
-- Link: https://realpython.com/cpython-source-code-guide/
-
----
-
-## Your Query Is Slow Because It Reads Every Row
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Originally published on Medium: https://medium.com/@tl77/your-query-is-slow-because-it-reads-every-row-18f874e2aad2 Before you add a cache, a replica or Redis, check whether Postgres is reading a million rows to find...
-- Link: https://dev.to/tl77/your-query-is-slow-because-it-reads-every-row-4lc3
-
----
-
-## 又有六家公司加入招聘板，其中三家公开了薪资
+## office days at 30 big tech employers, december 2026: who wants 5, who stays remote
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: 说明：我是 OpenJob 的维护者——招聘板刚刚连续第十六个晚上实现增长。 截至今天，也就是 2026 年 12 月 10 日上午，招聘板上已有 165 家公司、167 个岗位 。昨天还是 159 家和 161 个。增长来自 12 月 10 日的一批提交，拉取请求为 #450 至 #461 号—— CloudBees 、 Cortex 、 Gravitee 、 Kindo 、 OpsLevel 和 Reducto 。 公司数量一...
-- Link: https://dev.to/bill_zuo_921a4a2d393c9d32/you-you-liu-jia-gong-si-jia-ru-zhao-pin-ban-qi-zhong-san-jia-gong-kai-liao-xin-zi-3fjf
+- Summary: i keep a return-to-office tracker on Forgot for 111 large US employers (how many office days each one asks for, when the rule started, plus the sources). 30 of them are tech companies, so here's where those 30 stand,...
+- Link: https://dev.to/petarjs/office-days-at-30-big-tech-employers-december-2026-who-wants-5-who-stays-remote-41cj
+
+---
+
+## Operating System Interview Questions, Explained
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Operating systems is one of the four core subjects in fresher technical interviews, next to DBMS, computer networks and OOP. It also turns up in experienced interviews under other names: "why is this service using so...
+- Link: https://dev.to/abhishek_sahu_3a99d6ad0d8/operating-system-interview-questions-explained-49ng
+
+---
+
+## PlainWeb: la promesa de una web P2P sin servidores centrales
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: pwb, el repositorio que se presenta como PlainWeb, propone una web descentralizada: sin servidor que la aloje ni buscador central que decida qué aparece. Indexar, rankear, verificar el trabajo de los pares y repartir...
+- Link: https://dev.to/lu1tr0n/plainweb-la-promesa-de-una-web-p2p-sin-servidores-centrales-1leo
+
+---
+
+## Playing and Recording Sound in Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to play and record sound in Python with libraries like PyAudio and python-sounddevice, and how to convert between audio file formats.
+- Link: https://realpython.com/playing-and-recording-sound-python/
+
+---
+
+## The Saturday Mile Audit: Your Busiest Day Is the One Most Worth Pricing Honestly
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Saturday is the day most delivery drivers gross the most — and the day the gap between gross and true profit is usually widest. More offers means more miles, more waiting, and more empty drives back from the far edge...
+- Link: https://dev.to/vajgrtlabs/the-saturday-mile-audit-your-busiest-day-is-the-one-most-worth-pricing-honestly-1fo9
+
+---
+
+## Unicode & Character Encodings in Python: A Painless Guide
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how Python handles Unicode and character encodings, from ASCII and code points to UTF-8 and bytes, so you can stop fighting decode errors.
+- Link: https://realpython.com/python-encodings-guide/
+
+---
+
+## URL Encoding for Space: %20 vs + Explained
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Web addresses cannot contain a plain space, so when a link, search query or file name has spaces, they must be encoded. That is where URL encoding for space gets confusing: sometimes you see %20, sometimes a plus sign...
+- Link: https://dev.to/toolkitfree/url-encoding-for-space-20-vs-explained-4g3
+
+---
+
+## Weight Space Programming Explained
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard
+- Link: https://www.freecodecamp.org/news/weight-space-programming-explained/
 
 ---

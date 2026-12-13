@@ -1,22 +1,13 @@
 # Learning Insights
 
-_Generated on: 2026-12-12 16:13 UTC_
+_Generated on: 2026-12-13 15:12 UTC_
 
-## 18 million Wikipedia articles, zero servers: how a static site pulls it off
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: I'm a web developer from Hungary. I had an idea for a long time, for a browser experience: "Wikipedia, but as a dark fantasy library you can walk in. Every article is a book you can open and read. Every hall is a Wiki...
-- Link: https://dev.to/theweb_fictivera_0eb10e75/18-million-wikipedia-articles-zero-servers-how-a-static-site-pulls-it-off-2o1k
-
----
-
-## A Beginner's Guide to the Python time Module
+## Build a URL Shortener With FastAPI and Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to use the Python time module to represent dates and times in your application, manage code execution, and measure performance.
-- Link: https://realpython.com/python-time-module/
+- Summary: Build a Python URL shortener with FastAPI that creates and manages short URLs, then try out your API endpoints in the automatic API docs.
+- Link: https://realpython.com/build-a-python-url-shortener-with-fastapi/
 
 ---
 
@@ -29,21 +20,21 @@ _Generated on: 2026-12-12 16:13 UTC_
 
 ---
 
-## Discovering your Potential and Growing beyond your Comfort Zone in Tech.
+## Building Product Manager Resumes: First Principles You Must Know
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Firstly, I want to start by asking a simple question: "Have you ever wondered whether there's more to you than what you're currently doing?" Maybe you're a frontend developer, a backend developer, a UI/UX designer, a...
-- Link: https://dev.to/prudence_tamaraebi_11f2fb/discovering-your-potential-and-growing-beyond-your-comfort-zone-in-tech-5akm
+- Summary: There’s a 90% chance that if this guide is used effectively, you will penetrate the top 5% of the candidate pool. If your goal is to land a product management role in record time, your resume is one of the most import...
+- Link: https://dev.to/salemevb/building-product-manager-resumes-first-principles-you-must-know-3ank
 
 ---
 
-## GPT-6.3 Astra: Native Audio and Video, Persistent Mode, Same Price
+## DOM Manipulation for Beginners: Make Web Pages Respond to Clicks
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: OpenAI published GPT-6.3 Astra on 11 December, and the headline is not another benchmark record. It is three things a team can act on: the model takes audio and video as input directly instead of through a transcripti...
-- Link: https://dev.to/ibrahim_moustafa_0b93eaa8/gpt-63-astra-native-audio-and-video-persistent-mode-same-price-14p0
+- Summary: The DOM is the browser's live model of your page — every heading, button, and paragraph as objects JavaScript can read and change. DOM manipulation is how static pages become interactive. The core moves are select, ch...
+- Link: https://dev.to/arhan_khan/dom-manipulation-for-beginners-make-web-pages-respond-to-clicks-5776
 
 ---
 
@@ -56,15 +47,6 @@ _Generated on: 2026-12-12 16:13 UTC_
 
 ---
 
-## How to Get the Most Out of PyCon US
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Have your best PyCon US yet! This guide covers what to expect, how to prepare, and offers tips for before, during, and after the conference.
-- Link: https://realpython.com/pycon-guide/
-
----
-
 ## How to Manage Context for Long-Running AI Agents
 
 - Source: freeCodeCamp News
@@ -74,12 +56,39 @@ _Generated on: 2026-12-12 16:13 UTC_
 
 ---
 
-## If IT stops hiring the mass, who does? A look at India's next employers
+## How to Use Python: Your First Steps
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use Python: install it, run code, and work with data types, functions, classes, and loops to build a solid foundation.
+- Link: https://realpython.com/python-first-steps/
+
+---
+
+## I ran the same checks on 40 funded homepages and 45 local ones. The finding was not what I expected.
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: India's IT industry employs 5.95 million people, but net hiring has been flat at about 1.3 lakh a year. If it stops absorbing most new graduates, four places could pick up the slack. Electronics: the one hiring in lak...
-- Link: https://dev.to/tej_pandya_a973bc2256ba93/if-it-stops-hiring-the-mass-who-does-a-look-at-indias-next-employers-emc
+- Summary: Every "website audit" pitch ends with a slide about taste. I wanted a number instead, so I took the checks I actually sell (fourteen to twenty-two of them, one fetch, no crawler) and ran them on 40 public homepages of...
+- Link: https://dev.to/kele8studio/i-ran-the-same-checks-on-40-funded-homepages-and-45-local-ones-the-finding-was-not-what-i-expected-3lhp
+
+---
+
+## Learning in Public: The Habit That Compounds a Developer's Career
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Learning in public means sharing what you learn as you learn it — a short post, a demo, a note about a bug you fixed. It feels risky ("everyone will see I am a beginner"), but it is one of the highest-return habits a...
+- Link: https://dev.to/arhan_khan/learning-in-public-the-habit-that-compounds-a-developers-career-4f2f
+
+---
+
+## Mastering First Principles Thinking: Part 1
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I wrote this to be an easy read—perfect for your commute, while waiting for your bus, or just scrolling through the internet. Product management has been my only career all my life, with both failures and successes ex...
+- Link: https://dev.to/salemevb/mastering-first-principles-thinking-part-1-1ej8
 
 ---
 
@@ -92,84 +101,48 @@ _Generated on: 2026-12-12 16:13 UTC_
 
 ---
 
-## My new OS built from scratch — not Linux, not Unix, and not a distr LimonOS
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: LimonOS is a custom 64-bit monolithic operating system written from the ground up in C and Assembly (x86_64) using the Limine bootloader. It is not a Linux distribution or a Unix clone — every core subsystem, from mem...
-- Link: https://dev.to/drmoris/my-new-os-built-from-scratch-not-linux-not-unix-and-not-a-distr-limonos-47kk
-
----
-
-## np.linspace(): Create Evenly or Non-Evenly Spaced Arrays
+## NumPy arange(): How to Use np.arange()
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to use np.linspace() in Python to create evenly or non-evenly spaced NumPy arrays, with practical examples of its many uses.
-- Link: https://realpython.com/np-linspace-numpy/
+- Summary: Learn how to use np.arange() to create NumPy arrays with evenly spaced values, and see how it compares to Python's built-in range class.
+- Link: https://realpython.com/how-to-use-numpy-arange/
 
 ---
 
-## office days at 30 big tech employers, december 2026: who wants 5, who stays remote
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: i keep a return-to-office tracker on Forgot for 111 large US employers (how many office days each one asks for, when the rule started, plus the sources). 30 of them are tech companies, so here's where those 30 stand,...
-- Link: https://dev.to/petarjs/office-days-at-30-big-tech-employers-december-2026-who-wants-5-who-stays-remote-41cj
-
----
-
-## Operating System Interview Questions, Explained
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Operating systems is one of the four core subjects in fresher technical interviews, next to DBMS, computer networks and OOP. It also turns up in experienced interviews under other names: "why is this service using so...
-- Link: https://dev.to/abhishek_sahu_3a99d6ad0d8/operating-system-interview-questions-explained-49ng
-
----
-
-## PlainWeb: la promesa de una web P2P sin servidores centrales
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: pwb, el repositorio que se presenta como PlainWeb, propone una web descentralizada: sin servidor que la aloje ni buscador central que decida qué aparece. Indexar, rankear, verificar el trabajo de los pares y repartir...
-- Link: https://dev.to/lu1tr0n/plainweb-la-promesa-de-una-web-p2p-sin-servidores-centrales-1leo
-
----
-
-## Playing and Recording Sound in Python
+## Python pandas: Tricks & Features You May Not Know
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to play and record sound in Python with libraries like PyAudio and python-sounddevice, and how to convert between audio file formats.
-- Link: https://realpython.com/playing-and-recording-sound-python/
+- Summary: Explore lesser-known Python pandas tricks and idiomatic features that give your data code better readability, versatility, and speed.
+- Link: https://realpython.com/python-pandas-tricks/
 
 ---
 
-## The Saturday Mile Audit: Your Busiest Day Is the One Most Worth Pricing Honestly
+## Reading Books as a Developer: Slow Learning That Sticks
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Saturday is the day most delivery drivers gross the most — and the day the gap between gross and true profit is usually widest. More offers means more miles, more waiting, and more empty drives back from the far edge...
-- Link: https://dev.to/vajgrtlabs/the-saturday-mile-audit-your-busiest-day-is-the-one-most-worth-pricing-honestly-1fo9
+- Summary: Videos are fast, but books are deep. A good programming or career book gives you the mental models behind the tools — why things are designed the way they are — and that understanding survives every framework change....
+- Link: https://dev.to/arhan_khan/reading-books-as-a-developer-slow-learning-that-sticks-4ack
 
 ---
 
-## Unicode & Character Encodings in Python: A Painless Guide
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how Python handles Unicode and character encodings, from ASCII and code points to UTF-8 and bytes, so you can stop fighting decode errors.
-- Link: https://realpython.com/python-encodings-guide/
-
----
-
-## URL Encoding for Space: %20 vs + Explained
+## Responsive Design for Beginners: One Website That Fits Every Screen
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Web addresses cannot contain a plain space, so when a link, search query or file name has spaces, they must be encoded. That is where URL encoding for space gets confusing: sometimes you see %20, sometimes a plus sign...
-- Link: https://dev.to/toolkitfree/url-encoding-for-space-20-vs-explained-4g3
+- Summary: Responsive design means your website adapts to the screen — phone, tablet, or wide monitor — instead of forcing one fixed layout on everyone. Most visitors now arrive on phones, so this is not optional polish. Three i...
+- Link: https://dev.to/arhan_khan/responsive-design-for-beginners-one-website-that-fits-every-screen-4eg5
+
+---
+
+## Side Projects for Beginners: Finish Small Things, Learn Big Lessons
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Tutorials teach syntax; side projects teach building. The gap between "I followed along" and "I made this" is where real skill forms — debugging your own choices, reading docs, finishing. The secret is scope. Pick pro...
+- Link: https://dev.to/arhan_khan/side-projects-for-beginners-finish-small-things-learn-big-lessons-197c
 
 ---
 
@@ -179,5 +152,14 @@ _Generated on: 2026-12-12 16:13 UTC_
 - Category: Learning Article
 - Summary: On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard
 - Link: https://www.freecodecamp.org/news/weight-space-programming-explained/
+
+---
+
+## Working With Linear Systems in Python With scipy.linalg
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn to solve linear systems in Python with scipy.linalg, using NumPy vectors and matrices to model practical problems.
+- Link: https://realpython.com/python-scipy-linalg/
 
 ---

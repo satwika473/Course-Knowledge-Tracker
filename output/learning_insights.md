@@ -1,13 +1,31 @@
 # Learning Insights
 
-_Generated on: 2026-12-13 15:12 UTC_
+_Generated on: 2026-12-14 16:34 UTC_
 
-## Build a URL Shortener With FastAPI and Python
+## 287 GB for a 25 MB Log: The Quadratic Bug Hiding in 'Just Write the Whole File'
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build a Python URL shortener with FastAPI that creates and manages short URLs, then try out your API endpoints in the automatic API docs.
-- Link: https://realpython.com/build-a-python-url-shortener-with-fastapi/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: On Monday a GitHub issue climbed the Hacker News front page with a title that reads like a typo: an AI coding agent's command-line tool wrote 287 GB to disk in about three and a half hours to maintain a log file that...
+- Link: https://dev.to/korayyalcin/287-gb-for-a-25-mb-log-the-quadratic-bug-hiding-in-just-write-the-whole-file-4lkn
+
+---
+
+## Advent of Code 2026 Without Letting an AI Write My Code
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Last week I wrote about rebuilding a website with Claude Code , where I barely wrote a line of code myself. This week is the opposite. For Advent of Code 2026 I set myself one rule, and I wrote it into the README of t...
+- Link: https://dev.to/robinreinecke/advent-of-code-2026-without-letting-an-ai-write-my-code-2ddb
+
+---
+
+## Best platforms to hire Latin America software developers and AI engineers for startups in 2026
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Hiring engineers from Latin America has quietly become one of the smartest moves a startup can make in 2026. The timezone overlap with US teams is real, the technical talent is deep, and the cost math works out in a w...
+- Link: https://dev.to/taavetthehire/best-platforms-to-hire-latin-america-software-developers-and-ai-engineers-for-startups-in-2026-1pic
 
 ---
 
@@ -20,21 +38,39 @@ _Generated on: 2026-12-13 15:12 UTC_
 
 ---
 
-## Building Product Manager Resumes: First Principles You Must Know
+## Build an Asteroids Game With Python and Pygame
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: There’s a 90% chance that if this guide is used effectively, you will penetrate the top 5% of the candidate pool. If your goal is to land a product management role in record time, your resume is one of the most import...
-- Link: https://dev.to/salemevb/building-product-manager-resumes-first-principles-you-must-know-3ank
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a clone of the Asteroids game in Python with Pygame. Step by step, you'll add images, input handling, game logic, sounds, and text.
+- Link: https://realpython.com/asteroids-game-python/
 
 ---
 
-## DOM Manipulation for Beginners: Make Web Pages Respond to Clicks
+## Build an LLM RAG Chatbot With LangChain
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app.
+- Link: https://realpython.com/build-llm-rag-chatbot-with-langchain/
+
+---
+
+## First Steps With PySpark and Big Data Processing
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Take your first steps with Spark, PySpark, and Big Data processing. You'll learn the functional Python ideas behind PySpark and run programs locally.
+- Link: https://realpython.com/pyspark-intro/
+
+---
+
+## Free 3D Loft Conversion Planner: Visualize Your Space Before Building
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: The DOM is the browser's live model of your page — every heading, button, and paragraph as objects JavaScript can read and change. DOM manipulation is how static pages become interactive. The core moves are select, ch...
-- Link: https://dev.to/arhan_khan/dom-manipulation-for-beginners-make-web-pages-respond-to-clicks-5776
+- Summary: TL;DR: A flat loft floor plan lies to you, because much of the floor sits under the slope of the roof. I built a free browser tool that colours the whole floor by headroom, tests a rear dormer against England's permit...
+- Link: https://dev.to/julianneagu/free-3d-loft-conversion-planner-visualize-your-space-before-building-2lpa
 
 ---
 
@@ -47,6 +83,15 @@ _Generated on: 2026-12-13 15:12 UTC_
 
 ---
 
+## How to Implement a Python Stack
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to implement a Python stack with list, deque, and LifoQueue, and see which one fits your program, with or without threads.
+- Link: https://realpython.com/how-to-implement-python-stack/
+
+---
+
 ## How to Manage Context for Long-Running AI Agents
 
 - Source: freeCodeCamp News
@@ -56,39 +101,21 @@ _Generated on: 2026-12-13 15:12 UTC_
 
 ---
 
-## How to Use Python: Your First Steps
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use Python: install it, run code, and work with data types, functions, classes, and loops to build a solid foundation.
-- Link: https://realpython.com/python-first-steps/
-
----
-
-## I ran the same checks on 40 funded homepages and 45 local ones. The finding was not what I expected.
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Every "website audit" pitch ends with a slide about taste. I wanted a number instead, so I took the checks I actually sell (fourteen to twenty-two of them, one fetch, no crawler) and ran them on 40 public homepages of...
-- Link: https://dev.to/kele8studio/i-ran-the-same-checks-on-40-funded-homepages-and-45-local-ones-the-finding-was-not-what-i-expected-3lhp
-
----
-
-## Learning in Public: The Habit That Compounds a Developer's Career
+## How to test AI agent tool writes without sending real emails
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Learning in public means sharing what you learn as you learn it — a short post, a demo, a note about a bug you fixed. It feels risky ("everyone will see I am a beginner"), but it is one of the highest-return habits a...
-- Link: https://dev.to/arhan_khan/learning-in-public-the-habit-that-compounds-a-developers-career-4f2f
+- Summary: A dry run for an AI agent needs more than a blocked send button. If the agent creates an email draft and then reads it back, its test session needs to see a draft that does not exist in the real mailbox. Microsoft's T...
+- Link: https://dev.to/reidmarlow/how-to-test-ai-agent-tool-writes-without-sending-real-emails-3l7a
 
 ---
 
-## Mastering First Principles Thinking: Part 1
+## Mansurul Haque — Video Editor & Motion Graphics Designer from Bangladesh
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: I wrote this to be an easy read—perfect for your commute, while waiting for your bus, or just scrolling through the internet. Product management has been my only career all my life, with both failures and successes ex...
-- Link: https://dev.to/salemevb/mastering-first-principles-thinking-part-1-1ej8
+- Summary: Hello DEV Community! 👋 I'm Mansurul Haque , a Video Editor and Motion Graphics Designer from Bangladesh . I create engaging video content, motion graphics, and digital tools resources for creators, brands, and small b...
+- Link: https://dev.to/mansurulhaquebd/mansurul-haque-video-editor-motion-graphics-designer-from-bangladesh-5a6d
 
 ---
 
@@ -101,48 +128,48 @@ _Generated on: 2026-12-13 15:12 UTC_
 
 ---
 
-## NumPy arange(): How to Use np.arange()
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use np.arange() to create NumPy arrays with evenly spaced values, and see how it compares to Python's built-in range class.
-- Link: https://realpython.com/how-to-use-numpy-arange/
-
----
-
-## Python pandas: Tricks & Features You May Not Know
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Explore lesser-known Python pandas tricks and idiomatic features that give your data code better readability, versatility, and speed.
-- Link: https://realpython.com/python-pandas-tricks/
-
----
-
-## Reading Books as a Developer: Slow Learning That Sticks
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Videos are fast, but books are deep. A good programming or career book gives you the mental models behind the tools — why things are designed the way they are — and that understanding survives every framework change....
-- Link: https://dev.to/arhan_khan/reading-books-as-a-developer-slow-learning-that-sticks-4ack
-
----
-
-## Responsive Design for Beginners: One Website That Fits Every Screen
+## My agents edit their own rulebook. Here is what that looks like in production
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Responsive design means your website adapts to the screen — phone, tablet, or wide monitor — instead of forcing one fixed layout on everyone. Most visitors now arrive on phones, so this is not optional polish. Three i...
-- Link: https://dev.to/arhan_khan/responsive-design-for-beginners-one-website-that-fits-every-screen-4eg5
+- Summary: Recursive self-improvement is usually discussed as a thought experiment about a future model that rewrites its own weights. I want to describe a much smaller version that already exists, because I run it every day. At...
+- Link: https://dev.to/dm_maslennikov/my-agents-edit-their-own-rulebook-here-is-what-that-looks-like-in-production-35i6
 
 ---
 
-## Side Projects for Beginners: Finish Small Things, Learn Big Lessons
+## People-Pleasing at Work and Home: How to Say No Without Guilt
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Tutorials teach syntax; side projects teach building. The gap between "I followed along" and "I made this" is where real skill forms — debugging your own choices, reading docs, finishing. The secret is scope. Pick pro...
-- Link: https://dev.to/arhan_khan/side-projects-for-beginners-finish-small-things-learn-big-lessons-197c
+- Summary: Originally published at Quantum Leaders . Your manager asks if you can take on “just one more” project. A colleague needs help with a presentation due tomorrow. Your cousin wants you to host relatives for two weeks. A...
+- Link: https://dev.to/mohsinaaahmad/people-pleasing-at-work-and-home-how-to-say-no-without-guilt-53lp
+
+---
+
+## PyCharm for Productive Python Development (Guide)
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use PyCharm to be a more productive Python developer, from writing, running, and debugging code to testing and version control.
+- Link: https://realpython.com/pycharm-guide/
+
+---
+
+## Software Business
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Hello, I have a long-term software project idea that could become a good source of additional income, and I would love to tell you more about it. It is completely remote and would only require a small amount of your t...
+- Link: https://dev.to/kaito_suzuki_3d1bf04db62f/software-business-l7e
+
+---
+
+## The First Shift of the Week Sets the Rate: A Monday Reset for Gig Drivers
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most drivers judge a week on Friday, when it is too late to change much about it. The cheaper moment is Monday, before the first shift — when you can still decide what your time has to earn, and which work is worth ta...
+- Link: https://dev.to/vajgrtlabs/the-first-shift-of-the-week-sets-the-rate-a-monday-reset-for-gig-drivers-47ol
 
 ---
 
@@ -152,14 +179,5 @@ _Generated on: 2026-12-13 15:12 UTC_
 - Category: Learning Article
 - Summary: On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard
 - Link: https://www.freecodecamp.org/news/weight-space-programming-explained/
-
----
-
-## Working With Linear Systems in Python With scipy.linalg
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn to solve linear systems in Python with scipy.linalg, using NumPy vectors and matrices to model practical problems.
-- Link: https://realpython.com/python-scipy-linalg/
 
 ---

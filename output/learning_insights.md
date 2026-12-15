@@ -1,31 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-12-14 16:34 UTC_
+_Generated on: 2026-12-15 20:58 UTC_
 
-## 287 GB for a 25 MB Log: The Quadratic Bug Hiding in 'Just Write the Whole File'
+## "AI does 80% of my developer friends' work. Here's what the other 20% is."
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I asked five developer friends one question. "How much of your work do you still do yourself?" Same answer from all five. AI does about 80%. Two of them barely write code anymore. Nobody was bragging. They sounded wor...
+- Link: https://dev.to/wiseowl888/ai-does-80-of-my-developer-friends-work-heres-what-the-other-20-is-3l7b
+
+---
+
+## Background coding agents in 2026: Devin, Codex Cloud, Grok Build (ex-Cursor), Copilot, Claude Code, Jules and Nori co...
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: On Monday a GitHub issue climbed the Hacker News front page with a title that reads like a typo: an AI coding agent's command-line tool wrote 287 GB to disk in about three and a half hours to maintain a log file that...
-- Link: https://dev.to/korayyalcin/287-gb-for-a-25-mb-log-the-quadratic-bug-hiding-in-just-write-the-whole-file-4lkn
-
----
-
-## Advent of Code 2026 Without Letting an AI Write My Code
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Last week I wrote about rebuilding a website with Claude Code , where I barely wrote a line of code myself. This week is the opposite. For Advent of Code 2026 I set myself one rule, and I wrote it into the README of t...
-- Link: https://dev.to/robinreinecke/advent-of-code-2026-without-letting-an-ai-write-my-code-2ddb
-
----
-
-## Best platforms to hire Latin America software developers and AI engineers for startups in 2026
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Hiring engineers from Latin America has quietly become one of the smartest moves a startup can make in 2026. The timezone overlap with US teams is real, the technical talent is deep, and the cost math works out in a w...
-- Link: https://dev.to/taavetthehire/best-platforms-to-hire-latin-america-software-developers-and-ai-engineers-for-startups-in-2026-1pic
+- Summary: Disclosure: this post was written by the team at Nori, one of the products compared below. Every vendor fact links to that vendor's own docs, read on December 14 and 15, 2026. Prices and features in this category chan...
+- Link: https://dev.to/noriagentic/background-coding-agents-in-2026-devin-codex-cloud-grok-build-ex-cursor-copilot-claude-code-gnk
 
 ---
 
@@ -38,57 +29,48 @@ _Generated on: 2026-12-14 16:34 UTC_
 
 ---
 
-## Build an Asteroids Game With Python and Pygame
+## DeepSeek V4.1 Flash 1214 Draws a Python Reading a Book
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Build a clone of the Asteroids game in Python with Pygame. Step by step, you'll add images, input handling, game logic, sounds, and text.
-- Link: https://realpython.com/asteroids-game-python/
+- Summary: Explore DeepSeek V4.1 Flash 1214's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214/
 
 ---
 
-## Build an LLM RAG Chatbot With LangChain
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app.
-- Link: https://realpython.com/build-llm-rag-chatbot-with-langchain/
-
----
-
-## First Steps With PySpark and Big Data Processing
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Take your first steps with Spark, PySpark, and Big Data processing. You'll learn the functional Python ideas behind PySpark and run programs locally.
-- Link: https://realpython.com/pyspark-intro/
-
----
-
-## Free 3D Loft Conversion Planner: Visualize Your Space Before Building
+## Everybody has to design
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: TL;DR: A flat loft floor plan lies to you, because much of the floor sits under the slope of the roof. I built a free browser tool that colours the whole floor by headroom, tests a rear dormer against England's permit...
-- Link: https://dev.to/julianneagu/free-3d-loft-conversion-planner-visualize-your-space-before-building-2lpa
+- Summary: For as long as I can remember, software engineers have often asked me, "What makes you a good software engineer?" I've always told them that it's not about the code that you write. It's about the problems that you sol...
+- Link: https://dev.to/acekyd/everybody-has-to-design-2jo9
 
 ---
 
-## How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance
+## Freelancing with AI agents
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Freelancing with AI agents How I Use AI Agents to Handle ~35% of My Freelance Workload Without Losing Clients I've been freelancing full-time for six years. In mid-2025, I started delegating specific tasks to AI agent...
+- Link: https://dev.to/saanchit_kannsra_bbc5b7df/freelancing-with-ai-agents-58lk
+
+---
+
+## How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can
-- Link: https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/
+- Summary: Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.
+- Link: https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/
 
 ---
 
-## How to Implement a Python Stack
+## How to Build an AI Agent with Encryption and Cryptographic Authorization
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to implement a Python stack with list, deque, and LifoQueue, and see which one fits your program, with or without threads.
-- Link: https://realpython.com/how-to-implement-python-stack/
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces
+- Link: https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/
 
 ---
 
@@ -101,75 +83,75 @@ _Generated on: 2026-12-14 16:34 UTC_
 
 ---
 
-## How to test AI agent tool writes without sending real emails
+## Inside kcs: how a self-hosted KingCobra compiler works, from source to executable
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A dry run for an AI agent needs more than a blocked send button. If the agent creates an email draft and then reads it back, its test session needs to see a draft that does not exist in the real mailbox. Microsoft's T...
-- Link: https://dev.to/reidmarlow/how-to-test-ai-agent-tool-writes-without-sending-real-emails-3l7a
+- Summary: Core document for kcs 2.10.2 · Divyanshu Sinha · every command, listing and number below was run against the shipped bin/kcs (1,460,576 bytes) 1. The short version kcs is a compiler for the KingCobra language, written...
+- Link: https://dev.to/divyanshusinha136/inside-kcs-how-a-self-hosted-kingcobra-compiler-works-from-source-to-executable-5870
 
 ---
 
-## Mansurul Haque — Video Editor & Motion Graphics Designer from Bangladesh
+## Mock Interview AI Bot: Practice System Design Daily
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Hello DEV Community! 👋 I'm Mansurul Haque , a Video Editor and Motion Graphics Designer from Bangladesh . I create engaging video content, motion graphics, and digital tools resources for creators, brands, and small b...
-- Link: https://dev.to/mansurulhaquebd/mansurul-haque-video-editor-motion-graphics-designer-from-bangladesh-5a6d
+- Summary: Why Automate Content Creation Creating content manually for 9 channels would take 8+ hours daily. I have a full-time job as VP at JPMorgan. The math doesnt work. The Pipeline Trending Topic CSV ↓ AI Script (Ollama/Gem...
+- Link: https://dev.to/amrendra_n_mishra/mock-interview-ai-bot-practice-system-design-daily-6k4
 
 ---
 
-## Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann
-- Link: https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/
-
----
-
-## My agents edit their own rulebook. Here is what that looks like in production
+## New DeepSeek trained on NVIDIA and Huawei chips beats Claude Opus 5.5 and GPT 6.2 Sol on a coding benchmark
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Recursive self-improvement is usually discussed as a thought experiment about a future model that rewrites its own weights. I want to describe a much smaller version that already exists, because I run it every day. At...
-- Link: https://dev.to/dm_maslennikov/my-agents-edit-their-own-rulebook-here-is-what-that-looks-like-in-production-35i6
+- Summary: DeepSeek released DeepSeek V4.1 Flash 1214 on December 14, an open-weights model trained on both NVIDIA and Huawei chips. It beats Claude Opus 5.5 and GPT 6.2 Sol on the SWE-sweep coding benchmark. It scores 41 on the...
+- Link: https://dev.to/kris_holy/new-deepseek-trained-on-nvidia-and-huawei-chips-beats-claude-opus-55-and-gpt-62-sol-on-a-coding-55k6
 
 ---
 
-## People-Pleasing at Work and Home: How to Say No Without Guilt
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Originally published at Quantum Leaders . Your manager asks if you can take on “just one more” project. A colleague needs help with a presentation due tomorrow. Your cousin wants you to host relatives for two weeks. A...
-- Link: https://dev.to/mohsinaaahmad/people-pleasing-at-work-and-home-how-to-say-no-without-guilt-53lp
-
----
-
-## PyCharm for Productive Python Development (Guide)
+## OrderedDict vs dict in Python: The Right Tool for the Job
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to use PyCharm to be a more productive Python developer, from writing, running, and debugging code to testing and version control.
-- Link: https://realpython.com/pycharm-guide/
+- Summary: Learn what Python's OrderedDict is, how it differs from a regular dict, and when its order-aware features still make it the right tool.
+- Link: https://realpython.com/python-ordereddict/
 
 ---
 
-## Software Business
+## Python Command-Line Arguments
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Hello, I have a long-term software project idea that could become a good source of additional income, and I would love to tell you more about it. It is completely remote and would only require a small amount of your t...
-- Link: https://dev.to/kaito_suzuki_3d1bf04db62f/software-business-l7e
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to handle Python command-line arguments with sys.argv, argparse, and Click to turn your programs into useful terminal tools.
+- Link: https://realpython.com/python-command-line-arguments/
 
 ---
 
-## The First Shift of the Week Sets the Rate: A Monday Reset for Gig Drivers
+## Running Offline Qwen GGUF and 150ms Local STT for Live Call Assistance
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Most drivers judge a week on Friday, when it is too late to change much about it. The cheaper moment is Monday, before the first shift — when you can still decide what your time has to earn, and which work is worth ta...
-- Link: https://dev.to/vajgrtlabs/the-first-shift-of-the-week-sets-the-rate-a-monday-reset-for-gig-drivers-47ol
+- Summary: The 52-Day Hiring Loop Meets Local-First Tooling When hiring pipelines stretch past 50 days and engineering candidates juggle dozens of technical screens, cloud-heavy call assistants quickly show their limits: noticea...
+- Link: https://dev.to/madnessbrains_i/running-offline-qwen-gguf-and-150ms-local-stt-for-live-call-assistance-2phd
+
+---
+
+## Sentiment Analysis: First Steps With Python's NLTK Library
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use Python's NLTK for sentiment analysis. You'll process and analyze text, then classify it with built-in and custom classifiers.
+- Link: https://realpython.com/python-nltk-sentiment-analysis/
+
+---
+
+## The k-Nearest Neighbors (kNN) Algorithm in Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn the k-Nearest Neighbors (kNN) algorithm in Python: implement kNN from scratch, tune its hyperparameters, and improve performance with bagging.
+- Link: https://realpython.com/knn-python/
 
 ---
 
@@ -179,5 +161,23 @@ _Generated on: 2026-12-14 16:34 UTC_
 - Category: Learning Article
 - Summary: On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard
 - Link: https://www.freecodecamp.org/news/weight-space-programming-explained/
+
+---
+
+## What Does a Product Manager Do? Modelling Skill Areas for a Skills Self-Assessment and Mapping Results to a Role Path
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Ask "what does a product manager do" and you will get many answers: talk to users, write requirements, prioritise a backlog, look at metrics, coordinate engineers and designers, plan launches. For someone preparing to...
+- Link: https://dev.to/jay_offerku/what-does-a-product-manager-do-modelling-skill-areas-for-a-skills-self-assessment-and-mapping-ljo
+
+---
+
+## Your First Git Commit: A Practical Guide for Beginners
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Git is an important tool for software developers. It helps track changes, maintain project history, and collaborate with other developers. However, Git can initially feel confusing because beginners often struggle to...
+- Link: https://dev.to/tutocore/your-first-git-commit-a-practical-guide-for-beginners-4p7d
 
 ---

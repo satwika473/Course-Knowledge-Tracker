@@ -1,22 +1,13 @@
 # Learning Insights
 
-_Generated on: 2026-12-15 20:58 UTC_
+_Generated on: 2026-12-16 12:58 UTC_
 
-## "AI does 80% of my developer friends' work. Here's what the other 20% is."
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: I asked five developer friends one question. "How much of your work do you still do yourself?" Same answer from all five. AI does about 80%. Two of them barely write code anymore. Nobody was bragging. They sounded wor...
-- Link: https://dev.to/wiseowl888/ai-does-80-of-my-developer-friends-work-heres-what-the-other-20-is-3l7b
-
----
-
-## Background coding agents in 2026: Devin, Codex Cloud, Grok Build (ex-Cursor), Copilot, Claude Code, Jules and Nori co...
+## Automatyzacja SEO, GEO i budowania cyfrowego autorytetu marki z NovaReach Authority Engine™
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Disclosure: this post was written by the team at Nori, one of the products compared below. Every vendor fact links to that vendor's own docs, read on December 14 and 15, 2026. Prices and features in this category chan...
-- Link: https://dev.to/noriagentic/background-coding-agents-in-2026-devin-codex-cloud-grok-build-ex-cursor-copilot-claude-code-gnk
+- Summary: Poniżej znajduje się kompletna, zaktualizowana wersja artykułu. Uwzględniłem wszystkie pięć wskazanych adresów NovaReach Authority Engine™, zachowałem cztery linki do podstron SimDif oraz linki do obu stron głównych w...
+- Link: https://dev.to/krzysztof_gumiela_c601748/automatyzacja-seo-geo-i-budowania-cyfrowego-autorytetu-marki-z-novareach-authority-engine-29mc
 
 ---
 
@@ -29,30 +20,21 @@ _Generated on: 2026-12-15 20:58 UTC_
 
 ---
 
-## DeepSeek V4.1 Flash 1214 Draws a Python Reading a Book
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Explore DeepSeek V4.1 Flash 1214's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214/
-
----
-
-## Everybody has to design
+## Claude Code Voice Conversations Are Live in Beta: Talk Through the Build, Approve on Screen
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: For as long as I can remember, software engineers have often asked me, "What makes you a good software engineer?" I've always told them that it's not about the code that you write. It's about the problems that you sol...
-- Link: https://dev.to/acekyd/everybody-has-to-design-2jo9
+- Summary: Claude Code can now hold a conversation with you, out loud, while it works. Anthropic announced on December 15 (US time) that voice conversations are rolling out in beta. Inside a session you press the sound-wave "Tal...
+- Link: https://dev.to/paullovelace/claude-code-voice-conversations-are-live-in-beta-talk-through-the-build-approve-on-screen-539i
 
 ---
 
-## Freelancing with AI agents
+## How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Freelancing with AI agents How I Use AI Agents to Handle ~35% of My Freelance Workload Without Losing Clients I've been freelancing full-time for six years. In mid-2025, I started delegating specific tasks to AI agent...
-- Link: https://dev.to/saanchit_kannsra_bbc5b7df/freelancing-with-ai-agents-58lk
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending
+- Link: https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/
 
 ---
 
@@ -74,48 +56,39 @@ _Generated on: 2026-12-15 20:58 UTC_
 
 ---
 
-## How to Manage Context for Long-Running AI Agents
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi
-- Link: https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/
-
----
-
-## Inside kcs: how a self-hosted KingCobra compiler works, from source to executable
+## I Kept Adding Rules to My AGENTS.md. It Made the AI Worse.
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Core document for kcs 2.10.2 · Divyanshu Sinha · every command, listing and number below was run against the shipped bin/kcs (1,460,576 bytes) 1. The short version kcs is a compiler for the KingCobra language, written...
-- Link: https://dev.to/divyanshusinha136/inside-kcs-how-a-self-hosted-kingcobra-compiler-works-from-source-to-executable-5870
+- Summary: 10 a.m. I asked my AI coding agent to add a feature to a website I'm building, and it cheerfully resurrected a piece of logic I had deleted weeks ago. "That feature is retired — please remove it," I said. It did. Then...
+- Link: https://dev.to/yorozuyait/i-kept-adding-rules-to-my-agentsmd-it-made-the-ai-worse-20d8
 
 ---
 
-## Mock Interview AI Bot: Practice System Design Daily
+## Java Full Stack or Python Full Stack: Which Should a Fresher Pick First?
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Why Automate Content Creation Creating content manually for 9 channels would take 8+ hours daily. I have a full-time job as VP at JPMorgan. The math doesnt work. The Pipeline Trending Topic CSV ↓ AI Script (Ollama/Gem...
-- Link: https://dev.to/amrendra_n_mishra/mock-interview-ai-bot-practice-system-design-daily-6k4
+- Summary: Every fresher trying to pick a full stack path runs into the same wall: Java and Python both have huge job markets, both have mature frameworks, and everyone online has a strong opinion. The honest answer is that the...
+- Link: https://dev.to/indhupriya_growmore/java-full-stack-or-python-full-stack-which-should-a-fresher-pick-first-21ph
 
 ---
 
-## New DeepSeek trained on NVIDIA and Huawei chips beats Claude Opus 5.5 and GPT 6.2 Sol on a coding benchmark
+## Meeting notes are not tasks: the 20-minute pass that ends the "what did we agree?" email
 
 - Source: DEV Community
-- Category: Programming Tips
-- Summary: DeepSeek released DeepSeek V4.1 Flash 1214 on December 14, an open-weights model trained on both NVIDIA and Huawei chips. It beats Claude Opus 5.5 and GPT 6.2 Sol on the SWE-sweep coding benchmark. It scores 41 on the...
-- Link: https://dev.to/kris_holy/new-deepseek-trained-on-nvidia-and-huawei-chips-beats-claude-opus-55-and-gpt-62-sol-on-a-coding-55k6
+- Category: Career Guidance
+- Summary: A client call produces two things: a conversation and a list. The conversation ends when everyone stands up. The list is what you get paid for, and it is the part almost everyone improvises. The result is a familiar e...
+- Link: https://dev.to/backpronote/meeting-notes-are-not-tasks-the-20-minute-pass-that-ends-the-what-did-we-agree-email-1om9
 
 ---
 
-## OrderedDict vs dict in Python: The Right Tool for the Job
+## Most US ML engineer listings are mid, lead or senior
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn what Python's OrderedDict is, how it differs from a regular dict, and when its order-aware features still make it the right tool.
-- Link: https://realpython.com/python-ordereddict/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Out of 56 US machine learning engineer postings in the last 7 days, only 1 was entry level. That surprised me more than the remote rate, more than the salary ranges, more than anything else in this snapshot. This is o...
+- Link: https://dev.to/sarah_m/most-us-ml-engineer-listings-are-mid-lead-or-senior-4cge
 
 ---
 
@@ -128,30 +101,57 @@ _Generated on: 2026-12-15 20:58 UTC_
 
 ---
 
-## Running Offline Qwen GGUF and 150ms Local STT for Live Call Assistance
+## Quiz: Generate Images in Python With OpenAI's GPT Image API
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of generating images in Python with OpenAI's GPT Image models, from text prompts and Base64 decoding to size, quality, and edits.
+- Link: https://realpython.com/quizzes/generate-images-openai/
+
+---
+
+## Quiz: Grow Your Python Developer Career With JavaScript
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your JavaScript basics as a Python developer, from where JavaScript runs to why a JavaScript Set vanishes in JSON. Check what you know.
+- Link: https://realpython.com/quizzes/python-developer-career-javascript/
+
+---
+
+## Quiz: How to Defend a Python RAG App Against Prompt Injection
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of prompt injection defenses for Python RAG apps, from escaped delimiters and regex tripwires to stronger prompts and canary checks.
+- Link: https://realpython.com/quizzes/prompt-injection-python/
+
+---
+
+## Quiz: Python Coding Interviews: Tips & Best Practices
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Check your Python coding interview skills, from enumerate() and f-strings to sets, deques, Counter, and handy standard library modules.
+- Link: https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/
+
+---
+
+## SiliconOS 10.0 - Freiheit für User und Entwickler
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: SiliconOS ist kein Konzept. Es ist kein Mockup. Es ist ein echtes Betriebssystem, das komplett im Browser läuft. Kein Installieren. Kein Download. Nur Link öffnen. Für Entwickler Wenn du Apps bauen willst, brauchst du...
+- Link: https://dev.to/siliconinc1/siliconos-100-freiheit-fur-user-und-entwickler-46e1
+
+---
+
+## The Take-Home Where the Filter Picks Rows, Not Totals
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: The 52-Day Hiring Loop Meets Local-First Tooling When hiring pipelines stretch past 50 days and engineering candidates juggle dozens of technical screens, cloud-heavy call assistants quickly show their limits: noticea...
-- Link: https://dev.to/madnessbrains_i/running-offline-qwen-gguf-and-150ms-local-stt-for-live-call-assistance-2phd
-
----
-
-## Sentiment Analysis: First Steps With Python's NLTK Library
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use Python's NLTK for sentiment analysis. You'll process and analyze text, then classify it with built-in and custom classifiers.
-- Link: https://realpython.com/python-nltk-sentiment-analysis/
-
----
-
-## The k-Nearest Neighbors (kNN) Algorithm in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn the k-Nearest Neighbors (kNN) algorithm in Python: implement kNN from scratch, tune its hyperparameters, and improve performance with bagging.
-- Link: https://realpython.com/knn-python/
+- Summary: Example scenario (hypothetical). You are reviewing a take-home for an AI-workbench role, and the candidate has been handed one admin page and one invented ledger. The task is not to make the numbers add up. It is to s...
+- Link: https://dev.to/devio_4040/the-take-home-where-the-filter-picks-rows-not-totals-3d4k
 
 ---
 
@@ -164,20 +164,11 @@ _Generated on: 2026-12-15 20:58 UTC_
 
 ---
 
-## What Does a Product Manager Do? Modelling Skill Areas for a Skills Self-Assessment and Mapping Results to a Role Path
+## Your hourly rate is a rumour until you log the hours
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Ask "what does a product manager do" and you will get many answers: talk to users, write requirements, prioritise a backlog, look at metrics, coordinate engineers and designers, plan launches. For someone preparing to...
-- Link: https://dev.to/jay_offerku/what-does-a-product-manager-do-modelling-skill-areas-for-a-skills-self-assessment-and-mapping-ljo
-
----
-
-## Your First Git Commit: A Practical Guide for Beginners
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Git is an important tool for software developers. It helps track changes, maintain project history, and collaborate with other developers. However, Git can initially feel confusing because beginners often struggle to...
-- Link: https://dev.to/tutocore/your-first-git-commit-a-practical-guide-for-beginners-4p7d
+- Summary: Every freelancer has two rates. The one they quote, and the one they actually earn. The gap between them is rarely a pricing problem. It is a measurement problem: almost nobody logs hours for longer than a week, so th...
+- Link: https://dev.to/backpronote/your-hourly-rate-is-a-rumour-until-you-log-the-hours-56p9
 
 ---

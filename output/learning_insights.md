@@ -1,31 +1,76 @@
 # Learning Insights
 
-_Generated on: 2026-12-16 12:58 UTC_
+_Generated on: 2026-12-17 07:53 UTC_
 
-## Automatyzacja SEO, GEO i budowania cyfrowego autorytetu marki z NovaReach Authority Engine™
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Poniżej znajduje się kompletna, zaktualizowana wersja artykułu. Uwzględniłem wszystkie pięć wskazanych adresów NovaReach Authority Engine™, zachowałem cztery linki do podstron SimDif oraz linki do obu stron głównych w...
-- Link: https://dev.to/krzysztof_gumiela_c601748/automatyzacja-seo-geo-i-budowania-cyfrowego-autorytetu-marki-z-novareach-authority-engine-29mc
-
----
-
-## Build AI Agents from Scratch with JavaScript
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram
-- Link: https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/
-
----
-
-## Claude Code Voice Conversations Are Live in Beta: Talk Through the Build, Approve on Screen
+## "SECS/GEM Equipment vs Host: Roles, Responsibilities, and Message Flow"
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Claude Code can now hold a conversation with you, out loud, while it works. Anthropic announced on December 15 (US time) that voice conversations are rolling out in beta. Inside a session you press the sound-wave "Tal...
-- Link: https://dev.to/paullovelace/claude-code-voice-conversations-are-live-in-beta-talk-through-the-build-approve-on-screen-539i
+- Summary: A fab integration engineer gets a call: a new tool has been connected to the MES, the network team confirms the port is open, and the host log shows a TCP connection that comes up and drops again. The tool's screen sa...
+- Link: https://dev.to/einnosys/secsgem-equipment-vs-host-roles-responsibilities-and-message-flow-1n0a
+
+---
+
+## AI Is Not Replacing Developers, It's Replacing the Wrong Kind
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: The headlines say AI is killing developer jobs. The data says otherwise. The global software market is on track to grow from $740B in 2025 to $1.23T by 2030, and the U.S. Bureau of Labor Statistics projects developer...
+- Link: https://dev.to/brightnation/ai-is-not-replacing-developers-its-replacing-the-wrong-kind-3hl7
+
+---
+
+## Build a Bulk File Rename Tool With Python and PyQt
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a bulk file rename tool with Python, pathlib, and PyQt. You'll rename files in a worker thread so the GUI stays responsive.
+- Link: https://realpython.com/bulk-file-rename-tool-python/
+
+---
+
+## Build a Contact Book With Python, PyQt, and SQLite
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a Python contact book app with a PyQt GUI and an SQLite database, and manage contact data using PyQt's Model-View architecture.
+- Link: https://realpython.com/python-contact-book/
+
+---
+
+## Build a Python Directory Tree Generator for the Command Line
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a directory tree generator in Python for your command line. You'll code the CLI with argparse and traverse the file system with pathlib.
+- Link: https://realpython.com/directory-tree-generator-python/
+
+---
+
+## Data Analyst Projects That Get Interviews: Build a Portfolio That Proves You Can Do the Job
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: You finished the course. You have a Titanic notebook, a Netflix dashboard and a certificate. You've sent out dozens of applications and heard nothing back. The problem usually isn't that you lack data analyst projects...
+- Link: https://dev.to/user_practon/data-analyst-projects-that-get-interviews-build-a-portfolio-that-proves-you-can-do-the-job-55b3
+
+---
+
+## Four AI tools for contract review: a guide for legal teams
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Four practical candidates can assist in-house legal teams with contract review: MiniMax Code , Harvey, Luminance, and Microsoft 365 Copilot. They support different layers of the work, so the most useful choice depends...
+- Link: https://dev.to/hvt54emr/four-ai-tools-for-contract-review-a-guide-for-legal-teams-jgn
+
+---
+
+## FrontPocket: Your Entire Presence in One Link
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Your work is on GitHub. Your profile is on LinkedIn. Your resume is a PDF in an old chat, your projects are scattered across demos and repositories, and your social accounts each tell a small part of the story. Then a...
+- Link: https://dev.to/jayaprakash_d439aaf51ece8/frontpocket-your-entire-presence-in-one-link-2pbd
 
 ---
 
@@ -35,6 +80,15 @@ _Generated on: 2026-12-16 12:58 UTC_
 - Category: Learning Article
 - Summary: Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending
 - Link: https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/
+
+---
+
+## How TF-IDF Trap Penalties Stopped Our SRE Agent From Blaming Redis
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: LLMs are remarkably good at sounding confident while repeating a mistake you already solved last month. During our early tests on AEGIS SRE , even after storing past post-mortems in memory, the model still occasionall...
+- Link: https://dev.to/vyshnavi_yekkirala_f2c486/how-tf-idf-trap-penalties-stopped-our-sre-agent-from-blaming-redis-1o1i
 
 ---
 
@@ -56,119 +110,74 @@ _Generated on: 2026-12-16 12:58 UTC_
 
 ---
 
-## I Kept Adding Rules to My AGENTS.md. It Made the AI Worse.
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: 10 a.m. I asked my AI coding agent to add a feature to a website I'm building, and it cheerfully resurrected a piece of logic I had deleted weeks ago. "That feature is retired — please remove it," I said. It did. Then...
-- Link: https://dev.to/yorozuyait/i-kept-adding-rules-to-my-agentsmd-it-made-the-ai-worse-20d8
-
----
-
-## Java Full Stack or Python Full Stack: Which Should a Fresher Pick First?
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Every fresher trying to pick a full stack path runs into the same wall: Java and Python both have huge job markets, both have mature frameworks, and everyone online has a strong opinion. The honest answer is that the...
-- Link: https://dev.to/indhupriya_growmore/java-full-stack-or-python-full-stack-which-should-a-fresher-pick-first-21ph
-
----
-
-## Meeting notes are not tasks: the 20-minute pass that ends the "what did we agree?" email
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: A client call produces two things: a conversation and a list. The conversation ends when everyone stands up. The list is what you get paid for, and it is the part almost everyone improvises. The result is a familiar e...
-- Link: https://dev.to/backpronote/meeting-notes-are-not-tasks-the-20-minute-pass-that-ends-the-what-did-we-agree-email-1om9
-
----
-
-## Most US ML engineer listings are mid, lead or senior
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Out of 56 US machine learning engineer postings in the last 7 days, only 1 was entry level. That surprised me more than the remote rate, more than the salary ranges, more than anything else in this snapshot. This is o...
-- Link: https://dev.to/sarah_m/most-us-ml-engineer-listings-are-mid-lead-or-senior-4cge
-
----
-
-## Python Command-Line Arguments
+## How to Use Redis With Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to handle Python command-line arguments with sys.argv, argparse, and Click to turn your programs into useful terminal tools.
-- Link: https://realpython.com/python-command-line-arguments/
+- Summary: Learn to use Python with Redis through the redis-py client library, from basic commands and hashes to pipelines, transactions, and encryption.
+- Link: https://realpython.com/python-redis/
 
 ---
 
-## Quiz: Generate Images in Python With OpenAI's GPT Image API
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your understanding of generating images in Python with OpenAI's GPT Image models, from text prompts and Base64 decoding to size, quality, and edits.
-- Link: https://realpython.com/quizzes/generate-images-openai/
-
----
-
-## Quiz: Grow Your Python Developer Career With JavaScript
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your JavaScript basics as a Python developer, from where JavaScript runs to why a JavaScript Set vanishes in JSON. Check what you know.
-- Link: https://realpython.com/quizzes/python-developer-career-javascript/
-
----
-
-## Quiz: How to Defend a Python RAG App Against Prompt Injection
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your understanding of prompt injection defenses for Python RAG apps, from escaped delimiters and regex tripwires to stronger prompts and canary checks.
-- Link: https://realpython.com/quizzes/prompt-injection-python/
-
----
-
-## Quiz: Python Coding Interviews: Tips & Best Practices
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Check your Python coding interview skills, from enumerate() and f-strings to sets, deques, Counter, and handy standard library modules.
-- Link: https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/
-
----
-
-## SiliconOS 10.0 - Freiheit für User und Entwickler
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: SiliconOS ist kein Konzept. Es ist kein Mockup. Es ist ein echtes Betriebssystem, das komplett im Browser läuft. Kein Installieren. Kein Download. Nur Link öffnen. Für Entwickler Wenn du Apps bauen willst, brauchst du...
-- Link: https://dev.to/siliconinc1/siliconos-100-freiheit-fur-user-und-entwickler-46e1
-
----
-
-## The Take-Home Where the Filter Picks Rows, Not Totals
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Example scenario (hypothetical). You are reviewing a take-home for an AI-workbench role, and the candidate has been handed one admin page and one invented ledger. The task is not to make the numbers add up. It is to s...
-- Link: https://dev.to/devio_4040/the-take-home-where-the-filter-picks-rows-not-totals-3d4k
-
----
-
-## Weight Space Programming Explained
+## Introducing Contributor Cohorts
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard
-- Link: https://www.freecodecamp.org/news/weight-space-programming-explained/
+- Summary: Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi
+- Link: https://www.freecodecamp.org/news/introducing-contributor-cohorts/
 
 ---
 
-## Your hourly rate is a rumour until you log the hours
+## Python Class Constructors: Control Your Object Instantiation
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how a Python class constructor works, from creating an instance with .__new__() to initializing it with .__init__(), and when to override each.
+- Link: https://realpython.com/python-class-constructor/
+
+---
+
+## Three AI Tools for Daily Production Report Anomaly Detection
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: MiniMax Code, ChatGPT, and Claude can help compare daily production reports and flag unusual changes when the team supplies approved baselines, thresholds, join keys, and a consistent output contract. MiniMax Code is...
+- Link: https://dev.to/y8r60lu9/three-ai-tools-for-daily-production-report-anomaly-detection-1ocg
+
+---
+
+## Two AI workflows for comparing daily production reports and flagging unusual changes
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: MiniMax Code and ChatGPT can compare daily production reports and flag unusual changes, but they fit different operating patterns: MiniMax Code is the more suitable option when the analysis must work directly with an...
+- Link: https://dev.to/3fqq856g/two-ai-workflows-for-comparing-daily-production-reports-and-flagging-unusual-changes-5gi3
+
+---
+
+## What a Good Client Brief Looks Like (From the Developer's Side of a Remote Project)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Every freelancer has two rates. The one they quote, and the one they actually earn. The gap between them is rarely a pricing problem. It is a measurement problem: almost nobody logs hours for longer than a week, so th...
-- Link: https://dev.to/backpronote/your-hourly-rate-is-a-rumour-until-you-log-the-hours-56p9
+- Summary: Most scope creep I've seen starts on day one, with a brief that fits in one WhatsApp message. Here's what I wish every remote client sent me, and what I try to give them in return. Four things carry most of the weight...
+- Link: https://dev.to/pariwarsewa4/what-a-good-client-brief-looks-like-from-the-developers-side-of-a-remote-project-4g0f
+
+---
+
+## What Happens When RSA Encryption Actually Breaks
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr
+- Link: https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/
+
+---
+
+## What recruiters see after your HireVue coding interview, according to HireVue's docs
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: If a company sends you a HireVue link for an engineering role, you may get two things in one sitting: video questions you answer to a camera, and a coding challenge in the browser. The coding part is called CodeVue. M...
+- Link: https://dev.to/colloqa/what-recruiters-see-after-your-hirevue-coding-interview-according-to-hirevues-docs-2da8
 
 ---

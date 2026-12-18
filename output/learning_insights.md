@@ -1,76 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-12-17 07:53 UTC_
+_Generated on: 2026-12-18 07:28 UTC_
 
-## "SECS/GEM Equipment vs Host: Roles, Responsibilities, and Message Flow"
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: A fab integration engineer gets a call: a new tool has been connected to the MES, the network team confirms the port is open, and the host log shows a TCP connection that comes up and drops again. The tool's screen sa...
-- Link: https://dev.to/einnosys/secsgem-equipment-vs-host-roles-responsibilities-and-message-flow-1n0a
-
----
-
-## AI Is Not Replacing Developers, It's Replacing the Wrong Kind
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: The headlines say AI is killing developer jobs. The data says otherwise. The global software market is on track to grow from $740B in 2025 to $1.23T by 2030, and the U.S. Bureau of Labor Statistics projects developer...
-- Link: https://dev.to/brightnation/ai-is-not-replacing-developers-its-replacing-the-wrong-kind-3hl7
-
----
-
-## Build a Bulk File Rename Tool With Python and PyQt
+## Build a Tic-Tac-Toe Game With Python and Tkinter
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Build a bulk file rename tool with Python, pathlib, and PyQt. You'll rename files in a worker thread so the GUI stays responsive.
-- Link: https://realpython.com/bulk-file-rename-tool-python/
+- Summary: Build a tic-tac-toe game in Python with Tkinter, and organize the board and game logic into classes using the model-view-controller pattern.
+- Link: https://realpython.com/tic-tac-toe-python/
 
 ---
 
-## Build a Contact Book With Python, PyQt, and SQLite
+## Embedded Python: Build a Game on the BBC micro:bit
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Build a Python contact book app with a PyQt GUI and an SQLite database, and manage contact data using PyQt's Model-View architecture.
-- Link: https://realpython.com/python-contact-book/
-
----
-
-## Build a Python Directory Tree Generator for the Command Line
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build a directory tree generator in Python for your command line. You'll code the CLI with argparse and traverse the file system with pathlib.
-- Link: https://realpython.com/directory-tree-generator-python/
-
----
-
-## Data Analyst Projects That Get Interviews: Build a Portfolio That Proves You Can Do the Job
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: You finished the course. You have a Titanic notebook, a Netflix dashboard and a certificate. You've sent out dozens of applications and heard nothing back. The problem usually isn't that you lack data analyst projects...
-- Link: https://dev.to/user_practon/data-analyst-projects-that-get-interviews-build-a-portfolio-that-proves-you-can-do-the-job-55b3
-
----
-
-## Four AI tools for contract review: a guide for legal teams
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Four practical candidates can assist in-house legal teams with contract review: MiniMax Code , Harvey, Luminance, and Microsoft 365 Copilot. They support different layers of the work, so the most useful choice depends...
-- Link: https://dev.to/hvt54emr/four-ai-tools-for-contract-review-a-guide-for-legal-teams-jgn
-
----
-
-## FrontPocket: Your Entire Presence in One Link
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Your work is on GitHub. Your profile is on LinkedIn. Your resume is a PDF in an old chat, your projects are scattered across demos and repositories, and your social accounts each tell a small part of the story. Then a...
-- Link: https://dev.to/jayaprakash_d439aaf51ece8/frontpocket-your-entire-presence-in-one-link-2pbd
+- Summary: Learn how embedded Python brings your code into the physical world, compare your hardware options, and build a game on the BBC micro:bit.
+- Link: https://realpython.com/embedded-python/
 
 ---
 
@@ -83,12 +29,12 @@ _Generated on: 2026-12-17 07:53 UTC_
 
 ---
 
-## How TF-IDF Trap Penalties Stopped Our SRE Agent From Blaming Redis
+## How to Add Python to PATH
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: LLMs are remarkably good at sounding confident while repeating a mistake you already solved last month. During our early tests on AEGIS SRE , even after storing past post-mortems in memory, the model still occasionall...
-- Link: https://dev.to/vyshnavi_yekkirala_f2c486/how-tf-idf-trap-penalties-stopped-our-sre-agent-from-blaming-redis-1o1i
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to add Python to PATH on Windows, macOS, and Linux, and find out what PATH is and why the order of its entries matters.
+- Link: https://realpython.com/add-python-to-path/
 
 ---
 
@@ -101,21 +47,21 @@ _Generated on: 2026-12-17 07:53 UTC_
 
 ---
 
-## How to Build an AI Agent with Encryption and Cryptographic Authorization
+## How to Handle Errors and Retries in n8n Workflows
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces
-- Link: https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/
+- Summary: A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s
+- Link: https://www.freecodecamp.org/news/n8n-error-handling-and-retries/
 
 ---
 
-## How to Use Redis With Python
+## How to Improve Spoken English: 10 Practical Tips for Beginners
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn to use Python with Redis through the redis-py client library, from basic commands and hashes to pipelines, transactions, and encryption.
-- Link: https://realpython.com/python-redis/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: 10 Practical Tips for Beginners Introduction English communication plays an important role in education, career development and everyday life. Many students understand English but hesitate to speak because of a lack o...
+- Link: https://dev.to/jasika_j_50a17e22cfca45db/how-to-improve-spoken-english-10-practical-tips-for-beginners-5h5p
 
 ---
 
@@ -128,39 +74,93 @@ _Generated on: 2026-12-17 07:53 UTC_
 
 ---
 
-## Python Class Constructors: Control Your Object Instantiation
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how a Python class constructor works, from creating an instance with .__new__() to initializing it with .__init__(), and when to override each.
-- Link: https://realpython.com/python-class-constructor/
-
----
-
-## Three AI Tools for Daily Production Report Anomaly Detection
+## Missed the Ctrl key while copying text and accidentally replaced the selection with a lowercase c? I’ve added a featu...
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: MiniMax Code, ChatGPT, and Claude can help compare daily production reports and flag unusual changes when the team supplies approved baselines, thresholds, join keys, and a consistent output contract. MiniMax Code is...
-- Link: https://dev.to/y8r60lu9/three-ai-tools-for-daily-production-report-anomaly-detection-1ocg
+- Summary: 
+- Link: https://dev.to/yutakahirata/missed-the-ctrl-key-while-copying-text-and-accidentally-replaced-the-selection-with-a-lowercase-c-17f3
 
 ---
 
-## Two AI workflows for comparing daily production reports and flagging unusual changes
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: MiniMax Code and ChatGPT can compare daily production reports and flag unusual changes, but they fit different operating patterns: MiniMax Code is the more suitable option when the analysis must work directly with an...
-- Link: https://dev.to/3fqq856g/two-ai-workflows-for-comparing-daily-production-reports-and-flagging-unusual-changes-5gi3
-
----
-
-## What a Good Client Brief Looks Like (From the Developer's Side of a Remote Project)
+## Oklahoma Layoffs December 2026: WARN Numbers Explained
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Most scope creep I've seen starts on day one, with a brief that fits in one WhatsApp message. Here's what I wish every remote client sent me, and what I try to give them in return. Four things carry most of the weight...
-- Link: https://dev.to/pariwarsewa4/what-a-good-client-brief-looks-like-from-the-developers-side-of-a-remote-project-4g0f
+- Summary: Oklahoma's December 2026 WARN record is unusual in a specific way: the notices exist, but the numbers do not. The state has 220 non-cancelled imported WARN notices in the Layoff Atlas archive, and every one of them ha...
+- Link: https://dev.to/layoffatlas/oklahoma-layoffs-december-2026-warn-numbers-explained-1moa
+
+---
+
+## One course, four certifications. Two of these six bodies publish a number
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: You hold four certifications. Last month you sat through a ten-hour course. How many of those four does it renew? It is the most ordinary question a multiply-certified person can ask, and the six bodies read for this...
+- Link: https://dev.to/exametics/one-course-four-certifications-two-of-these-six-bodies-publish-a-number-4j9c
+
+---
+
+## Preventing SQL Injection Attacks With Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to prevent Python SQL injection attacks by composing queries with parameters and executing them safely in your database.
+- Link: https://realpython.com/prevent-python-sql-injection/
+
+---
+
+## Refuse, don't pad: gk stops inventing audio that wasn't there
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: gk turns a source recording into a new rhythm by cutting it into grains and placing them with a short script. In one day of work, 2026-12-18, a run of commits in the public repository went after one class of bug: a co...
+- Link: https://dev.to/ilya_mozerov_867dbdd91feb/refuse-dont-pad-gk-stops-inventing-audio-that-wasnt-there-4nnf
+
+---
+
+## Simplify Complex Numbers With Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn to use Python complex numbers in arithmetic, polar coordinates, and the cmath module to solve science and engineering problems.
+- Link: https://realpython.com/python-complex-numbers/
+
+---
+
+## Stop Comparing AI Models by Token Price. You're Calculating the Wrong Thing.
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Choosing an AI model based on its API pricing looks like a smart engineering decision. One model costs less per million tokens. Another costs more. The cheaper one wins the comparison. Except there's a problem. The ch...
+- Link: https://dev.to/devsulaiman/stop-comparing-ai-models-by-token-price-youre-calculating-the-wrong-thing-3dl6
+
+---
+
+## Stripe Subscription Integration: Billing and Access
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Stripe subscription integration connects a billing lifecycle to the access rules inside your application. Taking a first payment is only one part of that work. The product also needs to decide what happens after a ren...
+- Link: https://dev.to/mecanik-dev/stripe-subscription-integration-billing-and-access-56jk
+
+---
+
+## Twelve Years of Hiring Engineers Taught Me That Speed Is a Process, Not Luck
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: The first time I lost a quarter to an open role, I blamed bad luck. By the fifth time, I understood it was a process problem, and that changed how I think about hiring. Working with the right Tech Staffing & Recruitme...
+- Link: https://dev.to/priya_indorewale_3145e619/twelve-years-of-hiring-engineers-taught-me-that-speed-is-a-process-not-luck-3h45
+
+---
+
+## What a 25% AI Discount Saves on 10,000 Invoices
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: A print shop processes 10,000 invoices. Its AI provider cuts token prices by 25%. How many extra invoices would a clerk have to check before the savings disappear? Five. At 45 seconds per invoice, that’s less than fou...
+- Link: https://dev.to/relayrouter/what-a-25-ai-discount-saves-on-10000-invoices-3jj
 
 ---
 
@@ -173,11 +173,11 @@ _Generated on: 2026-12-17 07:53 UTC_
 
 ---
 
-## What recruiters see after your HireVue coding interview, according to HireVue's docs
+## What to check in the 30 seconds before you hit Apply
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: If a company sends you a HireVue link for an engineering role, you may get two things in one sitting: video questions you answer to a camera, and a coding challenge in the browser. The coding part is called CodeVue. M...
-- Link: https://dev.to/colloqa/what-recruiters-see-after-your-hirevue-coding-interview-according-to-hirevues-docs-2da8
+- Summary: On my first full-time job search, a few years ago, I sent about 800 applications and got about 30 interviews. At that volume, each application gets very little attention. It is easy to spend it on postings that were n...
+- Link: https://dev.to/bigfiiish/what-to-check-in-the-30-seconds-before-you-hit-apply-326d
 
 ---

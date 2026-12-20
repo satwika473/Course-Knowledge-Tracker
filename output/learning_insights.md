@@ -1,31 +1,13 @@
 # Learning Insights
 
-_Generated on: 2026-12-19 07:11 UTC_
+_Generated on: 2026-12-20 07:20 UTC_
 
-## 12 hard-rule hits in my job matcher. Only 8 of them changed a decision
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Yesterday I wrote about counting which hard rules my job matcher's labels actually test . The short version: the tool has eight "blockers", and my 20 hand-labelled postings only ever triggered two of them. A reader in...
-- Link: https://dev.to/matt_cheegyuu/12-hard-rule-hits-in-my-job-matcher-only-8-of-them-changed-a-decision-4ecp
-
----
-
-## A Tiny Chrome Extension for My Coffee Breaks
+## Anthropic's Rattle Proves Your Code Correct Down to the Machine Bytes, and Blocks the Build When It Can't
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: I launched another browser extension — Biscotti ! I wanted to make my coffee breaks a little more enjoyable with some light reading. Not for learning or catching up on the latest news, just for fun. So I decided to bu...
-- Link: https://dev.to/sheep_/a-tiny-chrome-extension-for-my-coffee-breaks-372i
-
----
-
-## AI Coding Agent Rollout: Repository Rules and Review
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: An AI coding agent rollout changes how work enters a repository, how changes are reviewed and how the team decides what can ship. Producing more patches is useful only when those patches become accepted, maintainable...
-- Link: https://dev.to/mecanik-dev/ai-coding-agent-rollout-repository-rules-and-review-p21
+- Summary: What Rattle actually verifies Rattle is a Rust-like language with dependent types. Functions are annotated with contracts written in AnTT, Anthropic's proof assistant, and those contracts become proof obligations over...
+- Link: https://dev.to/manadgertech/anthropics-rattle-proves-your-code-correct-down-to-the-machine-bytes-and-blocks-the-build-when-it-3m1f
 
 ---
 
@@ -38,30 +20,57 @@ _Generated on: 2026-12-19 07:11 UTC_
 
 ---
 
-## Building a Deterministic Auto-Filing Folder Path & Naming Convention Engine for Accounting Docs in TypeScript
+## Continuous Integration With Python: An Introduction
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: When accounting practices collect hundreds of client documents each month—vendor bills, bank statements, GST filings, and signed contracts—manual drag-and-drop filing into Google Drive or local folders breaks fast. Fi...
-- Link: https://dev.to/anerasai/building-a-deterministic-auto-filing-folder-path-naming-convention-engine-for-accounting-docs-in-258
-
----
-
-## E-commerce Trends 2027: 7 Technology Shifts Every Online Business Should Prepare For
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: E-commerce is evolving beyond traditional online stores. In the coming years, building an e-commerce website will require more than product listings, a shopping cart and a payment gateway. Businesses will need faster...
-- Link: https://dev.to/wurkbooktechnologies/e-commerce-trends-2027-7-technology-shifts-every-online-business-should-prepare-for-4nc7
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn the core concepts of continuous integration and set up Python CI that automatically creates environments, installs dependencies, and runs tests.
+- Link: https://realpython.com/python-continuous-integration/
 
 ---
 
-## Free AI Tools to Start Earning Online in 2027 (No Investment Needed)
+## Deep Work and Energy Management OS: A Weekly Time-Block System That Fits Real Energy
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: You do not need a paid software stack to test whether people will pay for a useful online service in 2027. What you need is one narrow problem, a repeatable workflow, and honest expectations. Free tiers can get you to...
-- Link: https://dev.to/waqas_d5c0f80e4d914b535f4/free-ai-tools-to-start-earning-online-in-2027-no-investment-needed-4ad6
+- Summary: Most people end a full week busy every day and still behind on the work that mattered. The calendar was filled by other people's meetings, messages arrived on someone else's schedule, and the important work waited for...
+- Link: https://dev.to/careernote/deep-work-and-energy-management-os-a-weekly-time-block-system-that-fits-real-energy-mbh
+
+---
+
+## Do Developers Write More Code When They Use AI? Evidence From Seven Open-Source Projects
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Do Developers Write More Code When They Use AI? Evidence From Seven Open-Source Projects A matched comparison of 721 developers in seven open-source projects, including PyTorch, Linux and vLLM Roei Shlezinger · Decemb...
+- Link: https://dev.to/roei_shlezinger/do-developers-write-more-code-when-they-use-ai-evidence-from-seven-open-source-projects-2pn4
+
+---
+
+## Does LinkedIn Repost Jobs Automatically? How to Find the Real Posting Date
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Yes — LinkedIn can display a 3-month-old job as "Reposted 2 hours ago" , resetting the freshness badge even when the company already has 400 applicants or an evergreen pipeline. If you are applying to remote tech role...
+- Link: https://dev.to/o__17f57b9d38ea25e687afb/does-linkedin-repost-jobs-automatically-how-to-find-the-real-posting-date-5369
+
+---
+
+## Gemini Helium Draws a Python Reading a Book
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Explore Gemini Helium's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-gemini-helium/
+
+---
+
+## How I Indexed 23,800+ Direct Company ATS Boards to Filter Out Ghost Jobs and Fake Remote Roles
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: If you have applied for remote tech roles in 2026, you have probably hit the same three walls: The 244-applicant queue: By the time a job trends on LinkedIn, it already has 200–300+ applicants. Ghost jobs (>45 days ol...
+- Link: https://dev.to/o__17f57b9d38ea25e687afb/how-i-indexed-23800-direct-company-ats-boards-to-filter-out-ghost-jobs-and-fake-remote-roles-47fl
 
 ---
 
@@ -74,6 +83,24 @@ _Generated on: 2026-12-19 07:11 UTC_
 
 ---
 
+## I Threw Away 8 MB Growing a List From Zero
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: A profiler run on a boring reporting endpoint flagged something I wasn't expecting: a chunk of short-lived allocations on a path that just reads rows and hands them back. No serialization surprise, no hidden LINQ. It...
+- Link: https://dev.to/ssukhpinder/i-threw-away-8-mb-growing-a-list-from-zero-djk
+
+---
+
+## INTELLECT-4 Draws a Python Reading a Book
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Explore INTELLECT-4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-intellect-4/
+
+---
+
 ## Introducing Contributor Cohorts
 
 - Source: freeCodeCamp News
@@ -83,48 +110,39 @@ _Generated on: 2026-12-19 07:11 UTC_
 
 ---
 
-## Mistral 5 Flash Draws a Python Reading a Book
+## LazyApply Alternative With No LinkedIn Ban Risk (Direct ATS Search)
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Explore Mistral 5 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-mistral-5-flash/
-
----
-
-## Mistral 5 Nano Draws a Python Reading a Book
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Explore Mistral 5 Nano's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-mistral-5-nano/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Auto-apply Chrome extensions like LazyApply promise to submit 150 job applications while you make coffee. In practice, two problems usually show up within the first ten days: LinkedIn account restrictions: Operating a...
+- Link: https://dev.to/o__17f57b9d38ea25e687afb/lazyapply-alternative-with-no-linkedin-ban-risk-direct-ats-search-1mka
 
 ---
 
-## OpenAI's New Top AI Model Can Watch Video and Hear Sound
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Real Python's weekly AI news for December 12–18, 2026, explained in plain language: Astra Sees and Hears, orjson Holes, and Gemini Talks Back.
-- Link: https://realpython.com/ai-news-weekly-2026-12-18/
-
----
-
-## Quiz: Preventing SQL Injection Attacks With Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your knowledge of preventing SQL injection in Python with query parameters, safe query composition, and Psycopg's sql module.
-- Link: https://realpython.com/quizzes/prevent-python-sql-injection/
-
----
-
-## Securing Local Builds Against Hidden npm Install Scripts
+## One Loop Engine: Why I Built Praxloop Instead of Chaining Ralph Loop, orcai-mcp, Loop Engineering MCP, and claude-mcp...
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A pull request marked as a routine SEO update can hide executable code directly inside repository commits. In a private codebase for a visa services company, an unannounced file named indexe.cjs slipped through review...
-- Link: https://dev.to/the3ammarketer/securing-local-builds-against-hidden-npm-install-scripts-3cm0
+- Summary: When developers try to keep Claude Code, Cursor, VS Code, or Antigravity working on a project without stopping halfway, they usually end up duct-taping three or four separate tools together: a Ralph Loop script to re-...
+- Link: https://dev.to/demondevx/one-loop-engine-why-i-built-praxloop-instead-of-chaining-ralph-loop-orcai-mcp-loop-engineering-4g70
+
+---
+
+## Quiz: Continuous Integration With Python: An Introduction
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of continuous integration in Python, from automated builds and unit tests to staging environments and deployable artifacts.
+- Link: https://realpython.com/quizzes/python-continuous-integration/
+
+---
+
+## Quiz: Django Migrations: A Primer
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of Django migrations. Practice creating, applying, listing, naming, and unapplying migrations to keep your database in sync.
+- Link: https://realpython.com/quizzes/django-migrations-a-primer/
 
 ---
 
@@ -137,30 +155,12 @@ _Generated on: 2026-12-19 07:11 UTC_
 
 ---
 
-## The Real Python Podcast – Episode #323: Simon Willison: Evolving Skills for AI-Assisted Python Development
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: How are AI coding agents changing the way we build software, and what skills still matter when models write most of the code? This week on the show, Simon Willison returns to share his thoughts on the evolving landsca...
-- Link: https://realpython.com/podcasts/rpp/323/
-
----
-
-## Two of these six stop the clock for your break. One will not let you stand up at all
+## WARN Act and Your Flashlight — What to Return and Document After a Layoff Notice
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Two of these six certification bodies will stop the exam clock while you go to the toilet. Three will let you go and keep counting. One tells you to use the toilet before you check in, because once the exam starts you...
-- Link: https://dev.to/exametics/two-of-these-six-stop-the-clock-for-your-break-one-will-not-let-you-stand-up-at-all-1l8a
-
----
-
-## WARN Act and Your Handover Notes After a Layoff Notice
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Somewhere between the layoff announcement and your last day, a manager may ask for handover notes: a document explaining your projects, your recurring tasks, your key contacts, and where everything lives, so someone e...
-- Link: https://dev.to/layoffatlas/warn-act-and-your-handover-notes-after-a-layoff-notice-5408
+- Summary: A flashlight sounds too small to matter in a layoff. Then the last week arrives, a supervisor asks for company equipment back, and a $40 light you bought yourself is suddenly part of an argument about what belongs to...
+- Link: https://dev.to/layoffatlas/warn-act-and-your-flashlight-what-to-return-and-document-after-a-layoff-notice-9hd
 
 ---
 
@@ -173,11 +173,11 @@ _Generated on: 2026-12-19 07:11 UTC_
 
 ---
 
-## ليه بكتب بالعربي وبحكي بالإنجليزي
+## Why Pasting AI Markdown (Gemini, ChatGPT, NotebookLM) into Docs Breaks—and How to Sanitize It Client-Side in JavaScript
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: أكتر سؤال بيتكرر عليّا: ليه بتكتبي بالعربي وانت شغالة في شركة كل شغلها بالإنجليزي؟ والسؤال ده مش عن اللغة، هو عن حاجة تانية: الناس بتفتكر إن الإنسان بيكتب بلغة واحدة، وإن التبديل ده مجهود زيادة. في الحقيقة التبديل مش...
-- Link: https://dev.to/sarasamy_ai/lyh-bktb-blrby-wbhky-blnjlyzy-3j2e
+- Category: Programming Tips
+- Summary: If you have ever copied a 3,000-word Google Gemini Deep Research report, a NotebookLM briefing, or a ChatGPT technical derivation and pasted it straight into Google Docs or Microsoft Word, you already know how quickly...
+- Link: https://dev.to/dentedmug/why-pasting-ai-markdown-gemini-chatgpt-notebooklm-into-docs-breaks-and-how-to-sanitize-it-4e5l
 
 ---

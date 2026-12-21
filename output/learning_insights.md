@@ -1,13 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-12-20 07:20 UTC_
+_Generated on: 2026-12-21 08:02 UTC_
 
-## Anthropic's Rattle Proves Your Code Correct Down to the Machine Bytes, and Blocks the Build When It Can't
+## 7 Frontier LLMs Write a Zero-Library WebGL Black Hole Shader in 1 Shot (Live Sandboxes)
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: What Rattle actually verifies Rattle is a Rust-like language with dependent types. Functions are annotated with contracts written in AnTT, Anthropic's proof assistant, and those contracts become proof obligations over...
-- Link: https://dev.to/manadgertech/anthropics-rattle-proves-your-code-correct-down-to-the-machine-bytes-and-blocks-the-build-when-it-3m1f
+- Summary: Most LLM coding benchmarks reduce model capability to a single leaderboard percentage. That hides huge differences in how models actually write graphics math, shader pipelines, and interactive browser UIs when given o...
+- Link: https://dev.to/yn_li_49805258125bfc553f5/7-frontier-llms-write-a-zero-library-webgl-black-hole-shader-in-1-shot-live-sandboxes-2e24
+
+---
+
+## A 3.5 CGPA Is Not 87.5 Percent in Pakistan. Here Is Why
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I keep seeing students in Pakistan multiply their CGPA by 25 to get a percentage. It feels neat. A 4.0 becomes 100, a 3.0 becomes 75, and a 3.5 becomes 87.5. The problem is simple. That is not the rule most Pakistani...
+- Link: https://dev.to/ahtasham_khan_b2bf34d50bd/a-35-cgpa-is-not-875-percent-in-pakistan-here-is-why-13lk
 
 ---
 
@@ -20,57 +29,30 @@ _Generated on: 2026-12-20 07:20 UTC_
 
 ---
 
-## Continuous Integration With Python: An Introduction
+## Build an LLM RAG Chatbot With LangChain
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn the core concepts of continuous integration and set up Python CI that automatically creates environments, installs dependencies, and runs tests.
-- Link: https://realpython.com/python-continuous-integration/
+- Summary: Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app.
+- Link: https://realpython.com/build-llm-rag-chatbot-with-langchain/
 
 ---
 
-## Deep Work and Energy Management OS: A Weekly Time-Block System That Fits Real Energy
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most people end a full week busy every day and still behind on the work that mattered. The calendar was filled by other people's meetings, messages arrived on someone else's schedule, and the important work waited for...
-- Link: https://dev.to/careernote/deep-work-and-energy-management-os-a-weekly-time-block-system-that-fits-real-energy-mbh
-
----
-
-## Do Developers Write More Code When They Use AI? Evidence From Seven Open-Source Projects
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Do Developers Write More Code When They Use AI? Evidence From Seven Open-Source Projects A matched comparison of 721 developers in seven open-source projects, including PyTorch, Linux and vLLM Roei Shlezinger · Decemb...
-- Link: https://dev.to/roei_shlezinger/do-developers-write-more-code-when-they-use-ai-evidence-from-seven-open-source-projects-2pn4
-
----
-
-## Does LinkedIn Repost Jobs Automatically? How to Find the Real Posting Date
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Yes — LinkedIn can display a 3-month-old job as "Reposted 2 hours ago" , resetting the freshness badge even when the company already has 400 applicants or an evergreen pipeline. If you are applying to remote tech role...
-- Link: https://dev.to/o__17f57b9d38ea25e687afb/does-linkedin-repost-jobs-automatically-how-to-find-the-real-posting-date-5369
-
----
-
-## Gemini Helium Draws a Python Reading a Book
+## Exploring HTTPS With Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Explore Gemini Helium's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-gemini-helium/
+- Summary: See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.
+- Link: https://realpython.com/python-https/
 
 ---
 
-## How I Indexed 23,800+ Direct Company ATS Boards to Filter Out Ghost Jobs and Fake Remote Roles
+## How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: If you have applied for remote tech roles in 2026, you have probably hit the same three walls: The 244-applicant queue: By the time a job trends on LinkedIn, it already has 200–300+ applicants. Ghost jobs (>45 days ol...
-- Link: https://dev.to/o__17f57b9d38ea25e687afb/how-i-indexed-23800-direct-company-ats-boards-to-filter-out-ghost-jobs-and-fake-remote-roles-47fl
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a
+- Link: https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/
 
 ---
 
@@ -83,21 +65,12 @@ _Generated on: 2026-12-20 07:20 UTC_
 
 ---
 
-## I Threw Away 8 MB Growing a List From Zero
+## Installing Python 3 Without Breaking Your PATH (Windows, macOS & Linux)
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A profiler run on a boring reporting endpoint flagged something I wasn't expecting: a chunk of short-lived allocations on a path that just reads rows and hands them back. No serialization surprise, no hidden LINQ. It...
-- Link: https://dev.to/ssukhpinder/i-threw-away-8-mb-growing-a-list-from-zero-djk
-
----
-
-## INTELLECT-4 Draws a Python Reading a Book
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Explore INTELLECT-4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-intellect-4/
+- Summary: Most beginners don't get stuck on Python syntax — they get stuck 5 minutes earlier when they type python in the terminal and see: 'python' is not recognized as an internal or external command Here is the clean way to...
+- Link: https://dev.to/tutocore/installing-python-3-without-breaking-your-path-windows-macos-linux-2ij1
 
 ---
 
@@ -110,39 +83,57 @@ _Generated on: 2026-12-20 07:20 UTC_
 
 ---
 
-## LazyApply Alternative With No LinkedIn Ban Risk (Direct ATS Search)
+## Invalid Syntax in Python: What It Means and How to Fix It
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn what SyntaxError: invalid syntax means in Python and how to fix it. See common causes like missing quotes, brackets, and misspelled keywords.
+- Link: https://realpython.com/invalid-syntax-python/
+
+---
+
+## Nine businesses, eight dead routes: what a contact-form hunt actually yields
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Auto-apply Chrome extensions like LazyApply promise to submit 150 job applications while you make coffee. In practice, two problems usually show up within the first ten days: LinkedIn account restrictions: Operating a...
-- Link: https://dev.to/o__17f57b9d38ea25e687afb/lazyapply-alternative-with-no-linkedin-ban-risk-direct-ats-search-1mka
+- Summary: I went looking for a contact form on nine businesses this week. Sixteen candidate rows. Nine of the faults I found were artifacts of my own reading, two survived a second look, and one message actually went out. The n...
+- Link: https://dev.to/ziadtaha/nine-businesses-eight-dead-routes-what-a-contact-form-hunt-actually-yields-kl2
 
 ---
 
-## One Loop Engine: Why I Built Praxloop Instead of Chaining Ralph Loop, orcai-mcp, Loop Engineering MCP, and claude-mcp...
+## NumberFormatException on a Google Play price? isDigit() accepts digits toDouble() can't read
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: When developers try to keep Claude Code, Cursor, VS Code, or Antigravity working on a project without stopping halfway, they usually end up duct-taping three or four separate tools together: a Ralph Loop script to re-...
-- Link: https://dev.to/demondevx/one-loop-engine-why-i-built-praxloop-instead-of-chaining-ralph-loop-orcai-mcp-loop-engineering-4g70
+- Summary: Play Console showed one new crash in Keyrain, our piano app: java.lang.NumberFormatException , in a function that turns a price such as "£14.99" into a number. It had unit tests, including prices in rupiah and roubles...
+- Link: https://dev.to/onibaku/numberformatexception-on-a-google-play-price-isdigit-accepts-digits-todouble-cant-read-263i
 
 ---
 
-## Quiz: Continuous Integration With Python: An Introduction
+## PURPOSE.md: a minimal feature map for coding agents
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your understanding of continuous integration in Python, from automated builds and unit tests to staging environments and deployable artifacts.
-- Link: https://realpython.com/quizzes/python-continuous-integration/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: So we’ve all heard it by now. Building is no longer the hard thing. So what is then? We run long loops. An agent builds a feature, another one reviews it, a third one fixes what the review found. We have overnight run...
+- Link: https://dev.to/linards_liepenieks/purposemd-a-minimal-feature-map-for-coding-agents-5p1
 
 ---
 
-## Quiz: Django Migrations: A Primer
+## Python's deque: Implement Efficient Queues and Stacks
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Test your understanding of Django migrations. Practice creating, applying, listing, naming, and unapplying migrations to keep your database in sync.
-- Link: https://realpython.com/quizzes/django-migrations-a-primer/
+- Summary: Use a Python deque to efficiently append and pop elements from both ends of a sequence, build queues and stacks, and set maxlen for history buffers.
+- Link: https://realpython.com/python-deque/
+
+---
+
+## Python's sum(): The Pythonic Way to Sum Values
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use Python's sum() to add numeric values, concatenate lists and tuples, and pick better alternatives when sum() falls short.
+- Link: https://realpython.com/python-sum-function/
 
 ---
 
@@ -155,29 +146,38 @@ _Generated on: 2026-12-20 07:20 UTC_
 
 ---
 
-## WARN Act and Your Flashlight — What to Return and Document After a Layoff Notice
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: A flashlight sounds too small to matter in a layoff. Then the last week arrives, a supervisor asks for company equipment back, and a $40 light you bought yourself is suddenly part of an argument about what belongs to...
-- Link: https://dev.to/layoffatlas/warn-act-and-your-flashlight-what-to-return-and-document-after-a-layoff-notice-9hd
-
----
-
-## What Happens When RSA Encryption Actually Breaks
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr
-- Link: https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/
-
----
-
-## Why Pasting AI Markdown (Gemini, ChatGPT, NotebookLM) into Docs Breaks—and How to Sanitize It Client-Side in JavaScript
+## Static Guard-Path Auditing and Weak Bisimulation Across 48,835 MCP Functions (Zero Execution)
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: If you have ever copied a 3,000-word Google Gemini Deep Research report, a NotebookLM briefing, or a ChatGPT technical derivation and pasted it straight into Google Docs or Microsoft Word, you already know how quickly...
-- Link: https://dev.to/dentedmug/why-pasting-ai-markdown-gemini-chatgpt-notebooklm-into-docs-breaks-and-how-to-sanitize-it-4e5l
+- Summary: When an AI coding agent edits a repository or you drop an external Model Context Protocol (MCP) server into your stack, two failure modes slip past ordinary linters and unit tests: A control-flow path from an entrypoi...
+- Link: https://dev.to/osukeaso/static-guard-path-auditing-and-weak-bisimulation-across-48835-mcp-functions-zero-execution-2bp6
+
+---
+
+## The invoice bridge that breaks four ways
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Connecting a Salla store to e-invoicing is not one API call. The bridge reads the order, sends an invoice to the provider that is integrated with the tax authority, and writes the invoice number back onto the order. I...
+- Link: https://dev.to/ziadtaha/the-invoice-bridge-that-breaks-four-ways-1aii
+
+---
+
+## What 95 posts and 1,102 views taught me about which posts get read
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I have 95 posts on this site and 1,102 views across all of them. Median post: about 8 views. Top post: 82. The gap between those two numbers is the whole lesson. The top ten, by views: Amazon Ergo pricing: what it cos...
+- Link: https://dev.to/ziadtaha/what-95-posts-and-1102-views-taught-me-about-which-posts-get-read-4dhg
+
+---
+
+## ابدأ من هنا: عشرة مقالات بالترتيب
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: لو داخل من هنا أول مرة، الترتيب ده هو اللي بيجاوب الأسئلة اللي بتتسأل قبل ما تدفع لحد. 1. تكلفة إنشاء متجر إلكتروني في السعودية: إيه اللي بيحدد الرقم https://dev.to/ziadtaha/tklf-nsh-mtjr-lktrwny-fy-lswdy-yh-lly-byhdd...
+- Link: https://dev.to/ziadtaha/bd-mn-hn-shr-mqlt-bltrtyb-4471
 
 ---

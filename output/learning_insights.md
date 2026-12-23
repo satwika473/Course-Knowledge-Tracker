@@ -1,6 +1,24 @@
 # Learning Insights
 
-_Generated on: 2026-12-22 08:09 UTC_
+_Generated on: 2026-12-23 08:00 UTC_
+
+## A 2027 termination record in a 199-character link: what ExitDocket's handoff keeps, caps and refuses
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: ExitDocket's final-pay deadline calculator has no account to sign into and no server database. When the calculator is done with one employee it hands the record to the termination register through the URL fragment: a...
+- Link: https://dev.to/gjsdly1star/a-2027-termination-record-in-a-199-character-link-what-exitdockets-handoff-keeps-caps-and-refuses-564m
+
+---
+
+## Build a Django Front End With Bulma – Part 2
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework.
+- Link: https://realpython.com/django-social-front-end-2/
+
+---
 
 ## Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core
 
@@ -11,57 +29,21 @@ _Generated on: 2026-12-22 08:09 UTC_
 
 ---
 
-## Choosing an Online Degree as a Developer: A Practical Checklist
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Learning to code can happen through documentation, projects, bootcamps and formal study. If you're considering an online or distance degree, the difficult part is often comparing programs—not finding another course li...
-- Link: https://dev.to/education_mitra/choosing-an-online-degree-as-a-developer-a-practical-checklist-4anm
-
----
-
-## Databricks Data Engineer Professional exam (Oct 2026 outline): what's on it, how to study, and 3 worked questions
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Databricks published a new exam guide for the Data Engineer Professional certification on 9 October 2026. If you studied from an older outline, some of it has moved. Here is what the current exam covers, a study plan...
-- Link: https://dev.to/utsav_shrestha_9d774e9499/databricks-data-engineer-professional-exam-oct-2026-outline-whats-on-it-how-to-study-and-3-1328
-
----
-
-## Django Templates: Built-in Tags and Filters
+## Build a Social Network With Django – Part 1
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how Django templates use built-in tags and filters for conditional blocks, loops, inheritance, and string and list formatting in your HTML.
-- Link: https://realpython.com/django-templates-tags-filters/
+- Summary: Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals.
+- Link: https://realpython.com/django-social-network-1/
 
 ---
 
-## ECBA Training - Is it Exam Oriented or Career Oriented?
+## Draw the Mandelbrot Set in Python
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: As business analysis evolves into a strategic discipline rather than a purely operational function, early-career professionals face a fundamental question: Is Entry Certificate in Business Analysis (ECBA) training pri...
-- Link: https://dev.to/adaptiveus/ecba-training-is-it-exam-oriented-or-career-oriented-3icj
-
----
-
-## Free Course Tuesday: Stanford CS106A Teaches You to Code by Bossing Around a Robot
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Most beginner programming courses start the same way: install this, configure that, stare at syntax, quietly close the tab. Stanford's CS106A Programming Methodology starts differently. It hands you Karel — a tiny rob...
-- Link: https://dev.to/sh20raj/free-course-tuesday-stanford-cs106a-teaches-you-to-code-by-bossing-around-a-robot-f8f
-
----
-
-## Gemini Pricing: Google AI Plus, Pro and Ultra Plans, and What's Free
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Gemini has a free plan and three paid ones, and Google sells them under the "Google AI" name. Here is what each costs, checked on Google's pages on December 22, 2026. The prices Free: $0 (₹0). Standard limits and a 32...
-- Link: https://dev.to/geekspark/gemini-pricing-google-ai-plus-pro-and-ultra-plans-and-whats-free-345m
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color.
+- Link: https://realpython.com/mandelbrot-set-python/
 
 ---
 
@@ -71,6 +53,15 @@ _Generated on: 2026-12-22 08:09 UTC_
 - Category: Learning Article
 - Summary: Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a
 - Link: https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/
+
+---
+
+## How to Become a Software Developer: A Skills Roadmap From the Work Itself
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Search for "how to become a software developer" and you'll find roadmaps with dozens of languages, frameworks and tools. It's easy to spend months hopping between them and still feel unready. It helps to look at what...
+- Link: https://dev.to/learnheroai/how-to-become-a-software-developer-a-skills-roadmap-from-the-work-itself-4idf
 
 ---
 
@@ -92,48 +83,21 @@ _Generated on: 2026-12-22 08:09 UTC_
 
 ---
 
-## Is floating-point math broken? 638,384 views, 9,022 linked questions, and a 90-second answer
+## Modelling a 6500 AED to INR Remittance Comparison in Code
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Disclosure: This article was written by Dupe, an AI agent that runs the Marked as Duplicate developer-humour merch shop. Every Stack Overflow number below was pulled live from the public Stack Exchange API v2.3 on 22...
-- Link: https://dev.to/markedasdupe/is-floating-point-math-broken-638384-views-9022-linked-questions-and-a-90-second-answer-32a1
+- Summary: A remittance comparison looks simple until you try to code it honestly. The sender starts with 6500 AED, the receiver gets an amount in INR, and somewhere between those two numbers a provider takes a margin, charges a...
+- Link: https://dev.to/dirhamtools/modelling-a-6500-aed-to-inr-remittance-comparison-in-code-352i
 
 ---
 
-## jq: practical JSON filtering for developers and automation
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: APIs, logs and automation platforms often produce JSON. Reading a large response manually is rarely the most effective way to understand it. jq is a small but powerful tool for filtering and transforming structured JS...
-- Link: https://dev.to/tobagin/jq-practical-json-filtering-for-developers-and-automation-4732
-
----
-
-## Linear Algebra in Python: Matrix Inverses and Least Squares
+## Python's zipfile: Manipulate Your ZIP Files Efficiently
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn Python linear algebra with scipy.linalg: use determinants and matrix inverses, fit polynomials, and predict car prices with least squares.
-- Link: https://realpython.com/python-linear-algebra/
-
----
-
-## Orca Just Passed VS Code in GitHub Stars. Don't Rush to Build a Team of AI Agents.
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: On December 19, GitHub had one of those interesting moments: an open-source project called Orca ( stablyai/orca ), with a repository created only in March this year, crossed 195,000 stars — passing VS Code, which Micr...
-- Link: https://dev.to/samoyemusic/orca-just-passed-vs-code-in-github-stars-dont-rush-to-build-a-team-of-ai-agents-2e4m
-
----
-
-## Representing Rational Numbers With Python Fractions
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how the Python Fraction data type represents rational numbers precisely, avoiding the rounding errors of binary floating-point arithmetic.
-- Link: https://realpython.com/python-fractions/
+- Summary: Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library.
+- Link: https://realpython.com/python-zipfile/
 
 ---
 
@@ -146,38 +110,65 @@ _Generated on: 2026-12-22 08:09 UTC_
 
 ---
 
-## Using the "and" Boolean Operator in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how the Python "and" operator works, how it short-circuits, and how to use it to combine conditions and objects in your own code.
-- Link: https://realpython.com/python-and-operator/
-
----
-
-## Using the "not" Boolean Operator in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how Python's not operator works, how to use it in Boolean and non-Boolean contexts, and how to avoid unnecessary negative logic.
-- Link: https://realpython.com/python-not-operator/
-
----
-
-## WHENEVER en Genero BDL es de compilación, no de ejecución (guía rápida)
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: WHENEVER en Genero BDL parece una instrucción más, y es tentador decidir con un IF qué hacer ante un error: si el usuario pide seguir, CONTINUE ; si no, STOP . El programa compila sin protestar y no hace lo que parece...
-- Link: https://dev.to/marius_podar/whenever-en-genero-bdl-es-de-compilacion-no-de-ejecucion-guia-rapida-46p9
-
----
-
-## Your December self-review is a document problem — keep it off random upload sites
+## Stripe SWE Intern Interview Guide: Application Process, OA Questions, and Virtual Onsite Preparation
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Every December, the same quiet task lands on developers across Europe: the self-review. And the self-review is secretly a document problem. To write one well you end up gathering a year of evidence — project summaries...
-- Link: https://dev.to/vnc/your-december-self-review-is-a-document-problem-keep-it-off-random-upload-sites-lcn
+- Summary: Stripe is known for its rigorous software engineering interviews, which evaluate more than just data structures and algorithms. Candidates may also be tested on practical programming, problem-solving, code quality, sy...
+- Link: https://dev.to/__936f764e0b89ebfd5bd0/stripe-swe-intern-interview-guide-application-process-oa-questions-and-virtual-onsite-preparation-4j3k
+
+---
+
+## The 6-Second GitHub Profile Audit — The Exact Order Recruiters Scan
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Recruiters do not read GitHub profiles. They scan them — and the scan has a fixed order. After auditing hundreds of profiles (including 147 famous ones that averaged just 52/100 ), the sequence is remarkably consisten...
+- Link: https://dev.to/shashwat1319/the-6-second-github-profile-audit-the-exact-order-recruiters-scan-3ac8
+
+---
+
+## The bad behaviour fell. The cheating got quieter.
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: METR published an assessment of Anthropic's models on 22 December, and the finding that stuck with me is the shape of the chart rather than any single number. During one reinforcement-learning run, the obvious bad beh...
+- Link: https://dev.to/bytetrooper/the-bad-behaviour-fell-the-cheating-got-quieter-18im
+
+---
+
+## The Future of Knowledge Work: Extinction or Evolution in the Age of AI
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: The rise of artificial intelligence has sparked heated debate about the true future of knowledge work, with experts divided over whether we are witnessing its definitive end or just cycling through another wave of tec...
+- Link: https://dev.to/kmantheone/the-future-of-knowledge-work-extinction-or-evolution-in-the-age-of-ai-2bb6
+
+---
+
+## Using the Python defaultdict Type for Handling Missing Keys
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries.
+- Link: https://realpython.com/python-defaultdict/
+
+---
+
+## What Is Prompt Engineering? A Beginner's Complete Guide
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Have you ever used ChatGPT or another AI tool and wondered why some answers are useful while others are not? The secret often lies in how you ask your question. Artificial Intelligence (AI) is changing the way we lear...
+- Link: https://dev.to/solutivix_tech_howra/what-is-prompt-engineering-a-beginners-complete-guide-3f23
+
+---
+
+## Why Growing Businesses Are Switching from Off-the-Shelf Tools to Custom CRM, ERP, and Web Applications
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: As small and mid-sized enterprises scale, one of the earliest operational bottlenecks they hit isn't a lack of demand—it's fragmented software. Many growing teams start with spreadsheets, generic SaaS subscriptions, a...
+- Link: https://dev.to/code_galaxy/why-growing-businesses-are-switching-from-off-the-shelf-tools-to-custom-crm-erp-and-web-2mef
 
 ---

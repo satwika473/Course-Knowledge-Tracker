@@ -1,24 +1,6 @@
 # Learning Insights
 
-_Generated on: 2026-12-23 08:00 UTC_
-
-## A 2027 termination record in a 199-character link: what ExitDocket's handoff keeps, caps and refuses
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: ExitDocket's final-pay deadline calculator has no account to sign into and no server database. When the calculator is done with one employee it hands the record to the termination register through the URL fragment: a...
-- Link: https://dev.to/gjsdly1star/a-2027-termination-record-in-a-199-character-link-what-exitdockets-handoff-keeps-caps-and-refuses-564m
-
----
-
-## Build a Django Front End With Bulma – Part 2
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework.
-- Link: https://realpython.com/django-social-front-end-2/
-
----
+_Generated on: 2026-12-24 08:00 UTC_
 
 ## Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core
 
@@ -29,21 +11,21 @@ _Generated on: 2026-12-23 08:00 UTC_
 
 ---
 
-## Build a Social Network With Django – Part 1
+## Do four words make Claude's visuals better? What they add and what they cost
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals.
-- Link: https://realpython.com/django-social-network-1/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: I'm building Crela , a marketplace for desktop apps where every build goes through an automated security review before it is listed. This article first appeared on the Crela blog. 232 words: a design prompt in Anthrop...
+- Link: https://dev.to/crela/do-four-words-make-claudes-visuals-better-what-they-add-and-what-they-cost-3il
 
 ---
 
-## Draw the Mandelbrot Set in Python
+## How Do You Score a Trivia Game With 40 Correct Answers?
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color.
-- Link: https://realpython.com/mandelbrot-set-python/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Give each accepted answer an identity, then assign points to that identity in the context of a particular question. Otherwise, adding a spelling variant can change the score of someone who never used it. I work on Kri...
+- Link: https://dev.to/graycreate/how-do-you-score-a-trivia-game-with-40-correct-answers-5g2
 
 ---
 
@@ -56,15 +38,6 @@ _Generated on: 2026-12-23 08:00 UTC_
 
 ---
 
-## How to Become a Software Developer: A Skills Roadmap From the Work Itself
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Search for "how to become a software developer" and you'll find roadmaps with dozens of languages, frameworks and tools. It's easy to spend months hopping between them and still feel unready. It helps to look at what...
-- Link: https://dev.to/learnheroai/how-to-become-a-software-developer-a-skills-roadmap-from-the-work-itself-4idf
-
----
-
 ## How to Build a Typosquatting Checker for Your Domain in Python
 
 - Source: freeCodeCamp News
@@ -74,30 +47,111 @@ _Generated on: 2026-12-23 08:00 UTC_
 
 ---
 
-## How to Handle Errors and Retries in n8n Workflows
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s
-- Link: https://www.freecodecamp.org/news/n8n-error-handling-and-retries/
-
----
-
-## Modelling a 6500 AED to INR Remittance Comparison in Code
+## How to Create a Personal Christmas Card with AI — A Developer's Christmas Story 🎄
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A remittance comparison looks simple until you try to code it honestly. The sender starts with 6500 AED, the receiver gets an amount in INR, and somewhere between those two numbers a provider takes a margin, charges a...
-- Link: https://dev.to/dirhamtools/modelling-a-6500-aed-to-inr-remittance-comparison-in-code-352i
+- Summary: Christmas is here, and 2027 is just around the corner. This holiday season, I want to explore a simple question: Can AI help us create a Christmas card that actually feels personal? In this article, I'll share two Chr...
+- Link: https://dev.to/ice_arthas_2cef94b87321a4/how-to-create-a-personal-christmas-card-with-ai-a-developers-christmas-story-2422
 
 ---
 
-## Python's zipfile: Manipulate Your ZIP Files Efficiently
+## How TypeScript 7.1 Makes Coding Agents Smarter
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads the codebase,
+- Link: https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/
+
+---
+
+## I'm Exhausted.
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The wa...
+- Link: https://dev.to/eayurt/im-exhausted-1gj6
+
+---
+
+## It Works on My Machine": A 10-Minute Check Before You Share Your Project
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: You finish a project, push it to GitHub and send the link to someone. Ten minutes later they reply: "It doesn't start." It still runs perfectly for you. That's the annoying part, because your computer is hiding the pr...
+- Link: https://dev.to/silgate_hiring/it-works-on-my-machine-a-10-minute-check-before-you-share-your-project-5aee
+
+---
+
+## Modulo String Formatting in Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library.
-- Link: https://realpython.com/python-zipfile/
+- Summary: Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases.
+- Link: https://realpython.com/python-modulo-string-formatting/
+
+---
+
+## My Scraper Re-Saved Data That Hadn’t Changed. Fixing That and Polling Less Often Halved Its CPU
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: 99.6% of what a polling app re-read was unchanged. Its CPU on a shared server halved, but disk writes fell only a third. My side project watches property-listing sites and alerts me to new listings and price drops. Ev...
+- Link: https://dev.to/artiomleo/my-scraper-re-saved-data-that-hadnt-changed-fixing-that-and-polling-less-often-halved-its-cpu-5apd
+
+---
+
+## Prettify Your Data Structures With Pretty Print in Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Use Python's pprint module to pretty print dictionaries, lists, and JSON data, and tune the output with parameters like depth, indent, and width.
+- Link: https://realpython.com/python-pretty-print/
+
+---
+
+## Providing Multiple Constructors in Your Python Classes
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods.
+- Link: https://realpython.com/python-multiple-constructors/
+
+---
+
+## Python Zip Imports: Distribute Modules and Packages Quickly
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport.
+- Link: https://realpython.com/python-zip-import/
+
+---
+
+## Python's all(): Check Your Iterables for Truthiness
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases.
+- Link: https://realpython.com/python-all/
+
+---
+
+## Senior and Staff System Design Interview Prep Platforms in 2026: Subscriptions, One-Time Bundles and Which One Fits Y...
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most Senior and Staff candidates do not fail a system design round because they never heard of sharding. They fail because the second half of the round turns into follow-up questions, and their answers stay at the lev...
+- Link: https://dev.to/devrim_ozcay_77596289f06b/senior-and-staff-system-design-interview-prep-platforms-in-2026-subscriptions-one-time-bundles-3b7a
+
+---
+
+## Senior vs Staff System Design Interview: The Follow-Up Questions That Get Candidates Down-Leveled
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most candidates who get down-leveled in a system design round did not draw a wrong architecture. They drew a reasonable one, explained it clearly, and then lost the level in the last twenty minutes, when the interview...
+- Link: https://dev.to/devrim_ozcay_77596289f06b/senior-vs-staff-system-design-interview-the-follow-up-questions-that-get-candidates-down-leveled-bpb
 
 ---
 
@@ -110,65 +164,20 @@ _Generated on: 2026-12-23 08:00 UTC_
 
 ---
 
-## Stripe SWE Intern Interview Guide: Application Process, OA Questions, and Virtual Onsite Preparation
+## Upskilling Stack for Working Engineers in 2027: What to Learn First and Why
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Stripe is known for its rigorous software engineering interviews, which evaluate more than just data structures and algorithms. Candidates may also be tested on practical programming, problem-solving, code quality, sy...
-- Link: https://dev.to/__936f764e0b89ebfd5bd0/stripe-swe-intern-interview-guide-application-process-oa-questions-and-virtual-onsite-preparation-4j3k
+- Summary: A practical guide to choosing the right technical skills, applying them at work and building expertise without collecting endless courses. A developer spends two hours every week manually checking application logs, fi...
+- Link: https://dev.to/mahek_rathod_6137282bf899/upskilling-stack-for-working-engineers-in-2027-what-to-learn-first-and-why-3102
 
 ---
 
-## The 6-Second GitHub Profile Audit — The Exact Order Recruiters Scan
+## Why Raw Recall Counts Mislead Car Buyers: Lessons From Comparing NHTSA Datasets
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Recruiters do not read GitHub profiles. They scan them — and the scan has a fixed order. After auditing hundreds of profiles (including 147 famous ones that averaged just 52/100 ), the sequence is remarkably consisten...
-- Link: https://dev.to/shashwat1319/the-6-second-github-profile-audit-the-exact-order-recruiters-scan-3ac8
-
----
-
-## The bad behaviour fell. The cheating got quieter.
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: METR published an assessment of Anthropic's models on 22 December, and the finding that stuck with me is the shape of the chart rather than any single number. During one reinforcement-learning run, the obvious bad beh...
-- Link: https://dev.to/bytetrooper/the-bad-behaviour-fell-the-cheating-got-quieter-18im
-
----
-
-## The Future of Knowledge Work: Extinction or Evolution in the Age of AI
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: The rise of artificial intelligence has sparked heated debate about the true future of knowledge work, with experts divided over whether we are witnessing its definitive end or just cycling through another wave of tec...
-- Link: https://dev.to/kmantheone/the-future-of-knowledge-work-extinction-or-evolution-in-the-age-of-ai-2bb6
-
----
-
-## Using the Python defaultdict Type for Handling Missing Keys
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries.
-- Link: https://realpython.com/python-defaultdict/
-
----
-
-## What Is Prompt Engineering? A Beginner's Complete Guide
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Have you ever used ChatGPT or another AI tool and wondered why some answers are useful while others are not? The secret often lies in how you ask your question. Artificial Intelligence (AI) is changing the way we lear...
-- Link: https://dev.to/solutivix_tech_howra/what-is-prompt-engineering-a-beginners-complete-guide-3f23
-
----
-
-## Why Growing Businesses Are Switching from Off-the-Shelf Tools to Custom CRM, ERP, and Web Applications
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: As small and mid-sized enterprises scale, one of the earliest operational bottlenecks they hit isn't a lack of demand—it's fragmented software. Many growing teams start with spreadsheets, generic SaaS subscriptions, a...
-- Link: https://dev.to/code_galaxy/why-growing-businesses-are-switching-from-off-the-shelf-tools-to-custom-crm-erp-and-web-2mef
+- Summary: When you start working with public automotive safety records from NHTSA, the first instinct is almost always to sort by recall count and call it a day. Fewer recalls equals a safer car. More recalls equals trouble. It...
+- Link: https://dev.to/model_defect/why-raw-recall-counts-mislead-car-buyers-lessons-from-comparing-nhtsa-datasets-1gn4
 
 ---

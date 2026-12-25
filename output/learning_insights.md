@@ -1,58 +1,58 @@
 # Learning Insights
 
-_Generated on: 2026-12-24 08:00 UTC_
+_Generated on: 2026-12-25 08:18 UTC_
 
-## Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core
+## AI in Action: One Product Engineer in India, Running a Whole Desk With One AI Agent
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I am Pranav Vishwakarma, a product engineer from Indore, India. Two to three years of experience, 12+ products shipped across Node.js, Next.js, React, Laravel and Python. No team of my own, no big budget. For the last...
+- Link: https://dev.to/pranav_vishwakarma/ai-in-action-one-product-engineer-in-india-running-a-whole-desk-with-one-ai-agent-4k0l
+
+---
+
+## Christmas presents from the freeCodeCamp community to help you crush it in 2027
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain
-- Link: https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/
+- Summary: The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En
+- Link: https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/
 
 ---
 
-## Do four words make Claude's visuals better? What they add and what they cost
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: I'm building Crela , a marketplace for desktop apps where every build goes through an automated security review before it is listed. This article first appeared on the Crela blog. 232 words: a design prompt in Anthrop...
-- Link: https://dev.to/crela/do-four-words-make-claudes-visuals-better-what-they-add-and-what-they-cost-3il
-
----
-
-## How Do You Score a Trivia Game With 40 Correct Answers?
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Give each accepted answer an identity, then assign points to that identity in the context of a particular question. Otherwise, adding a spelling variant can change the score of someone who never used it. I work on Kri...
-- Link: https://dev.to/graycreate/how-do-you-score-a-trivia-game-with-40-correct-answers-5g2
-
----
-
-## How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS
+## How to Become a Design Engineer: A Beginner's Guide
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a
-- Link: https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/
+- Summary: I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be
+- Link: https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/
 
 ---
 
-## How to Build a Typosquatting Checker for Your Domain in Python
+## How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If
-- Link: https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/
+- Summary: Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h
+- Link: https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/
 
 ---
 
-## How to Create a Personal Christmas Card with AI — A Developer's Christmas Story 🎄
+## How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d
+- Link: https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/
+
+---
+
+## How to Prepare for IT & Non-IT Digital Marketing Placements in Kochi
 
 - Source: DEV Community
-- Category: Programming Tips
-- Summary: Christmas is here, and 2027 is just around the corner. This holiday season, I want to explore a simple question: Can AI help us create a Christmas card that actually feels personal? In this article, I'll share two Chr...
-- Link: https://dev.to/ice_arthas_2cef94b87321a4/how-to-create-a-personal-christmas-card-with-ai-a-developers-christmas-story-2422
+- Category: Career Guidance
+- Summary: Digital marketing skills are no longer limited to advertising agencies. Today, IT companies, hospitals, retail brands, engineering firms, and local businesses across Kerala all hire candidates who can handle SEO, cont...
+- Link: https://dev.to/techiorasacademy_academy/how-to-prepare-for-it-non-it-digital-marketing-placements-in-kochi-n4f
 
 ---
 
@@ -65,21 +65,30 @@ _Generated on: 2026-12-24 08:00 UTC_
 
 ---
 
-## I'm Exhausted.
+## Hy4.1 flash Draws a Python Reading a Book
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The wa...
-- Link: https://dev.to/eayurt/im-exhausted-1gj6
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Explore Hy4.1 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-hy4-1-flash/
 
 ---
 
-## It Works on My Machine": A 10-Minute Check Before You Share Your Project
+## Learning by building: small experiments with useful outcomes
 
 - Source: DEV Community
-- Category: Programming Tips
-- Summary: You finish a project, push it to GitHub and send the link to someone. Ten minutes later they reply: "It doesn't start." It still runs perfectly for you. That's the annoying part, because your computer is hiding the pr...
-- Link: https://dev.to/silgate_hiring/it-works-on-my-machine-a-10-minute-check-before-you-share-your-project-5aee
+- Category: Career Guidance
+- Summary: One of the things I enjoy most about technology is that a small personal project can become a surprisingly effective way to learn. A native desktop application can teach packaging and accessibility. A homelab can teac...
+- Link: https://dev.to/tobagin/learning-by-building-small-experiments-with-useful-outcomes-4bob
+
+---
+
+## Manage Your To-Do Lists Using Python and Django
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a Django to-do list app step by step. You'll design a data model, use the admin interface, and create, update, and delete items.
+- Link: https://realpython.com/django-todo-lists/
 
 ---
 
@@ -92,92 +101,74 @@ _Generated on: 2026-12-24 08:00 UTC_
 
 ---
 
-## My Scraper Re-Saved Data That Hadn’t Changed. Fixing That and Polling Less Often Halved Its CPU
+## Prompt bàn giao phổ quát cho AI Coding Agent: Mẫu và ví dụ
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: 99.6% of what a polling app re-read was unchanged. Its CPU on a shared server halved, but disk writes fell only a third. My side project watches property-listing sites and alerts me to new listings and price drops. Ev...
-- Link: https://dev.to/artiomleo/my-scraper-re-saved-data-that-hadnt-changed-fixing-that-and-polling-less-often-halved-its-cpu-5apd
+- Summary: Cách viết prompt bàn giao chung cho AI coding agent Một prompt bàn giao chung cho AI coding agent cung cấp cho phiên mới đủ bằng chứng để tái hiện một vấn đề và đủ định hướng để biết khi nào nên dừng. Hãy bao gồm mục...
+- Link: https://dev.to/sebbasstian/prompt-ban-giao-pho-quat-cho-ai-coding-agent-mau-va-vi-du-332n
 
 ---
 
-## Prettify Your Data Structures With Pretty Print in Python
+## Prompt universal de handoff para agentes de programação com IA: modelo e exemplo
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Como criar um prompt universal de transferência entre agentes de programação com IA Um prompt universal de transferência entre agentes de programação com IA dá a uma nova sessão evidências suficientes para reproduzir...
+- Link: https://dev.to/lucas_ferreira/prompt-universal-de-handoff-para-agentes-de-programacao-com-ia-modelo-e-exemplo-d34
+
+---
+
+## Quiz: 11 Beginner Tips for Learning Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Use Python's pprint module to pretty print dictionaries, lists, and JSON data, and tune the output with parameters like depth, indent, and width.
-- Link: https://realpython.com/python-pretty-print/
+- Summary: Test your understanding of proven learning strategies for Python beginners, from coding every day and debugging to asking good questions.
+- Link: https://realpython.com/quizzes/python-beginner-tips-video/
 
 ---
 
-## Providing Multiple Constructors in Your Python Classes
+## Quiz: Pydantic: Simplifying Data Validation in Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods.
-- Link: https://realpython.com/python-multiple-constructors/
+- Summary: In this quiz, you'll test your understanding of Pydantic, a powerful data validation library for Python. You'll revisit concepts such as working with data schemas, writing custom validators, validating function argume...
+- Link: https://realpython.com/quizzes/python-pydantic/
 
 ---
 
-## Python Zip Imports: Distribute Modules and Packages Quickly
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport.
-- Link: https://realpython.com/python-zip-import/
-
----
-
-## Python's all(): Check Your Iterables for Truthiness
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases.
-- Link: https://realpython.com/python-all/
-
----
-
-## Senior and Staff System Design Interview Prep Platforms in 2026: Subscriptions, One-Time Bundles and Which One Fits Y...
+## Software Engineer Resume Toolchains in 2026: LaTeX vs Word vs HTML-to-PDF
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Most Senior and Staff candidates do not fail a system design round because they never heard of sharding. They fail because the second half of the round turns into follow-up questions, and their answers stay at the lev...
-- Link: https://dev.to/devrim_ozcay_77596289f06b/senior-and-staff-system-design-interview-prep-platforms-in-2026-subscriptions-one-time-bundles-3b7a
+- Summary: Every time a software engineer updates their resume, the same debate shows up: Keep fighting Overleaf/LaTeX macros, hack a Google Doc, or use a web resume builder? From a hiring manager's and applicant tracking system...
+- Link: https://dev.to/owendev86/software-engineer-resume-toolchains-in-2026-latex-vs-word-vs-html-to-pdf-1kip
 
 ---
 
-## Senior vs Staff System Design Interview: The Follow-Up Questions That Get Candidates Down-Leveled
+## Universeller Übergabe-Prompt für KI-Coding-Agenten: Vorlage und Beispiel
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Ein universeller Übergabe-Prompt für KI-Coding-Agenten gibt einer neuen Session genügend Belege, um ein Problem zu reproduzieren, und genügend Orientierung, um zu wissen, wann sie aufhören muss. Nenne das Ziel, die ge...
+- Link: https://dev.to/emree_demir/universeller-ubergabe-prompt-fur-ki-coding-agenten-vorlage-und-beispiel-1alc
+
+---
+
+## WARN Act and Your Desk Planner After a Layoff Notice
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Most candidates who get down-leveled in a system design round did not draw a wrong architecture. They drew a reasonable one, explained it clearly, and then lost the level in the last twenty minutes, when the interview...
-- Link: https://dev.to/devrim_ozcay_77596289f06b/senior-vs-staff-system-design-interview-the-follow-up-questions-that-get-candidates-down-leveled-bpb
+- Summary: A desk planner is easy to overlook when a layoff notice arrives. It sits next to the keyboard, full of meeting times, reminders, and small notes you wrote to yourself. But in the weeks between a WARN notice and your l...
+- Link: https://dev.to/layoffatlas/warn-act-and-your-desk-planner-after-a-layoff-notice-d4b
 
 ---
 
-## Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da
-- Link: https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/
-
----
-
-## Upskilling Stack for Working Engineers in 2027: What to Learn First and Why
+## برومبت تسليم شامل لوكيل البرمجة بالذكاء الاصطناعي: قالب ومثال
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: A practical guide to choosing the right technical skills, applying them at work and building expertise without collecting endless courses. A developer spends two hours every week manually checking application logs, fi...
-- Link: https://dev.to/mahek_rathod_6137282bf899/upskilling-stack-for-working-engineers-in-2027-what-to-learn-first-and-why-3102
-
----
-
-## Why Raw Recall Counts Mislead Car Buyers: Lessons From Comparing NHTSA Datasets
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: When you start working with public automotive safety records from NHTSA, the first instinct is almost always to sort by recall count and call it a day. Fewer recalls equals a safer car. More recalls equals trouble. It...
-- Link: https://dev.to/model_defect/why-raw-recall-counts-mislead-car-buyers-lessons-from-comparing-nhtsa-datasets-1gn4
+- Category: Programming Tips
+- Summary: موجّه شامل لتسليم وكيل البرمجة بالذكاء الاصطناعي يمنح جلسة جديدة أدلة كافية لإعادة إنتاج مشكلة واحدة وتوجيهًا كافيًا لمعرفة متى تتوقف. أدرج الهدف، والملفات المحددة، وآخر أمر ومخرجاته، والإجراء التالي المسموح به. اطلب...
+- Link: https://dev.to/yusuf_khalidd/brwmbt-tslym-shml-lwkyl-lbrmj-bldhk-lstny-qlb-wmthl-2k6e
 
 ---

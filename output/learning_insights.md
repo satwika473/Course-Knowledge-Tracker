@@ -1,13 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-12-25 08:18 UTC_
+_Generated on: 2026-12-26 07:56 UTC_
 
-## AI in Action: One Product Engineer in India, Running a Whole Desk With One AI Agent
+## Build a JavaScript Front End for a Flask API
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a Flask JavaScript front end for your REST API. Create an interactive single-page web app with HTML, CSS, and Ajax requests, step by step.
+- Link: https://realpython.com/flask-javascript-frontend-for-rest-api/
+
+---
+
+## California Labor Code §510 Overtime & FLSA 7-Minute Rounding in TypeScript (Plus 5 Free Time Card Calculators Tested,...
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: I am Pranav Vishwakarma, a product engineer from Indore, India. Two to three years of experience, 12+ products shipped across Node.js, Next.js, React, Laravel and Python. No team of my own, no big budget. For the last...
-- Link: https://dev.to/pranav_vishwakarma/ai-in-action-one-product-engineer-in-india-running-a-whole-desk-with-one-ai-agent-4k0l
+- Category: Programming Tips
+- Summary: Most naive hourly payroll calculators break on two real-world U.S. rules: California Labor Code §510 layers daily overtime ( > 8h at 1.5x , > 12h at 2.0x ), weekly overtime ( > 40h regular hours at 1.5x ), and the 7th...
+- Link: https://dev.to/tabtested/california-labor-code-ss510-overtime-flsa-7-minute-rounding-in-typescript-plus-5-free-time-card-5fp
 
 ---
 
@@ -17,6 +26,24 @@ _Generated on: 2026-12-25 08:18 UTC_
 - Category: Learning Article
 - Summary: The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En
 - Link: https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/
+
+---
+
+## Forward Deployed Engineer: Jobs, Salary, Skills and How to Become One
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: A forward deployed engineer is a customer-facing software engineer who embeds with a client, understands their messy production reality, and ships working systems in their environment instead of handing over slides. I...
+- Link: https://dev.to/naveedkumbhar/forward-deployed-engineer-jobs-salary-skills-and-how-to-become-one-4nn9
+
+---
+
+## freeCodeCamp's Top Open Source Contributors of 2026
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: 2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e
+- Link: https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/
 
 ---
 
@@ -47,128 +74,110 @@ _Generated on: 2026-12-25 08:18 UTC_
 
 ---
 
-## How to Prepare for IT & Non-IT Digital Marketing Placements in Kochi
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Digital marketing skills are no longer limited to advertising agencies. Today, IT companies, hospitals, retail brands, engineering firms, and local businesses across Kerala all hire candidates who can handle SEO, cont...
-- Link: https://dev.to/techiorasacademy_academy/how-to-prepare-for-it-non-it-digital-marketing-placements-in-kochi-n4f
-
----
-
-## How TypeScript 7.1 Makes Coding Agents Smarter
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads the codebase,
-- Link: https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/
-
----
-
-## Hy4.1 flash Draws a Python Reading a Book
+## How to Format Floats Within F-Strings in Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Explore Hy4.1 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-hy4-1-flash/
+- Summary: In this tutorial, you'll learn how to use Python format specifiers within an f-string to allow you to neatly format a float to your required precision.
+- Link: https://realpython.com/how-to-python-f-string-format-float/
 
 ---
 
-## Learning by building: small experiments with useful outcomes
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: One of the things I enjoy most about technology is that a small personal project can become a surprisingly effective way to learn. A native desktop application can teach packaging and accessibility. A homelab can teac...
-- Link: https://dev.to/tobagin/learning-by-building-small-experiments-with-useful-outcomes-4bob
-
----
-
-## Manage Your To-Do Lists Using Python and Django
+## How to Move a Django Model to Another App
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Build a Django to-do list app step by step. You'll design a data model, use the admin interface, and create, update, and delete items.
-- Link: https://realpython.com/django-todo-lists/
+- Summary: Learn how to move a Django model from one app to another with migrations. Explore three techniques and how to pick the best one for your project.
+- Link: https://realpython.com/move-django-model/
 
 ---
 
-## Modulo String Formatting in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases.
-- Link: https://realpython.com/python-modulo-string-formatting/
-
----
-
-## Prompt bàn giao phổ quát cho AI Coding Agent: Mẫu và ví dụ
+## I Built an Open-Source Language (AXM-LANG v4.1) That Beats Rust on a 50M Loop in a 15.9 KB Binary
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Cách viết prompt bàn giao chung cho AI coding agent Một prompt bàn giao chung cho AI coding agent cung cấp cho phiên mới đủ bằng chứng để tái hiện một vấn đề và đủ định hướng để biết khi nào nên dừng. Hãy bao gồm mục...
-- Link: https://dev.to/sebbasstian/prompt-ban-giao-pho-quat-cho-ai-coding-agent-mau-va-vi-du-332n
+- Summary: I built an open-source systems programming language from scratch — AXM-LANG v4.1 — to explore a simple question: can a clean, semicolon-free language match or beat Rust's compiled speed, produce tiny native binaries,...
+- Link: https://dev.to/trb_fireops/i-built-an-open-source-language-axm-lang-v41-that-beats-rust-on-a-50m-loop-in-a-159-kb-binary-55mo
 
 ---
 
-## Prompt universal de handoff para agentes de programação com IA: modelo e exemplo
+## I wired 6 SQL databases together to race the same query at once
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Como criar um prompt universal de transferência entre agentes de programação com IA Um prompt universal de transferência entre agentes de programação com IA dá a uma nova sessão evidências suficientes para reproduzir...
-- Link: https://dev.to/lucas_ferreira/prompt-universal-de-handoff-para-agentes-de-programacao-com-ia-modelo-e-exemplo-d34
+- Summary: A few weeks ago I got into an argument with myself while tuning a slow reporting query. I ran EXPLAIN in Postgres, ran EXPLAIN in MySQL on the same schema, and got two completely different execution plans in two compl...
+- Link: https://dev.to/aryangup451del/i-wired-6-sql-databases-together-to-race-the-same-query-at-once-4dh2
 
 ---
 
-## Quiz: 11 Beginner Tips for Learning Python
+## Introducing NeutrinoWeb — Practical Software for Everyday Business
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Introducing NeutrinoWeb — Practical Software for Everyday Business NeutrinoWeb is an independent software development platform focused on building practical, accessible, and affordable digital solutions for businesses...
+- Link: https://dev.to/neutrino-web/introducing-neutrinoweb-practical-software-for-everyday-business-9i5
+
+---
+
+## Python Sequences: A Comprehensive Guide
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Test your understanding of proven learning strategies for Python beginners, from coding every day and debugging to asking good questions.
-- Link: https://realpython.com/quizzes/python-beginner-tips-video/
+- Summary: Learn what makes an object a Python sequence, which operations and special methods sequences share, and how to create your own user-defined sequences.
+- Link: https://realpython.com/python-sequences/
 
 ---
 
-## Quiz: Pydantic: Simplifying Data Validation in Python
+## Python's Magic Methods: Leverage Their Power in Your Classes
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: In this quiz, you'll test your understanding of Pydantic, a powerful data validation library for Python. You'll revisit concepts such as working with data schemas, writing custom validators, validating function argume...
-- Link: https://realpython.com/quizzes/python-pydantic/
+- Summary: Learn what Python magic methods are and how to use them to customize your classes, from object creation and operator overloading to context managers.
+- Link: https://realpython.com/python-magic-methods/
 
 ---
 
-## Software Engineer Resume Toolchains in 2026: LaTeX vs Word vs HTML-to-PDF
+## Questions Asked in IAS Interview: 25 Interesting Questions With Sample Answers
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Every time a software engineer updates their resume, the same debate shows up: Keep fighting Overleaf/LaTeX macros, hack a Google Doc, or use a web resume builder? From a hiring manager's and applicant tracking system...
-- Link: https://dev.to/owendev86/software-engineer-resume-toolchains-in-2026-latex-vs-word-vs-html-to-pdf-1kip
+- Summary: The UPSC Civil Services Personality Test, commonly known as the IAS interview, is an important stage of the civil services selection process. Unlike a traditional academic examination, this interview evaluates a candi...
+- Link: https://dev.to/rahul_roy_b44cd3287d09bdf/questions-asked-in-ias-interview-25-interesting-questions-with-sample-answers-dhh
 
 ---
 
-## Universeller Übergabe-Prompt für KI-Coding-Agenten: Vorlage und Beispiel
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Ein universeller Übergabe-Prompt für KI-Coding-Agenten gibt einer neuen Session genügend Belege, um ein Problem zu reproduzieren, und genügend Orientierung, um zu wissen, wann sie aufhören muss. Nenne das Ziel, die ge...
-- Link: https://dev.to/emree_demir/universeller-ubergabe-prompt-fur-ki-coding-agenten-vorlage-und-beispiel-1alc
-
----
-
-## WARN Act and Your Desk Planner After a Layoff Notice
+## Quiet Selling for Developers: Let the Demo Do the Talking
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: A desk planner is easy to overlook when a layoff notice arrives. It sits next to the keyboard, full of meeting times, reminders, and small notes you wrote to yourself. But in the weeks between a WARN notice and your l...
-- Link: https://dev.to/layoffatlas/warn-act-and-your-desk-planner-after-a-layoff-notice-d4b
+- Summary: I used to think selling a developer tool meant being loud: launch threads, live demos, calls with strangers, a face on camera explaining features at speed. That model works for some people. It never fit how I actually...
+- Link: https://dev.to/danielenglish1996/quiet-selling-for-developers-let-the-demo-do-the-talking-ipb
 
 ---
 
-## برومبت تسليم شامل لوكيل البرمجة بالذكاء الاصطناعي: قالب ومثال
+## Stack Overflow's first 100 post IDs: 38 are gone, and 20% of the surviving questions got closed
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: موجّه شامل لتسليم وكيل البرمجة بالذكاء الاصطناعي يمنح جلسة جديدة أدلة كافية لإعادة إنتاج مشكلة واحدة وتوجيهًا كافيًا لمعرفة متى تتوقف. أدرج الهدف، والملفات المحددة، وآخر أمر ومخرجاته، والإجراء التالي المسموح به. اطلب...
-- Link: https://dev.to/yusuf_khalidd/brwmbt-tslym-shml-lwkyl-lbrmj-bldhk-lstny-qlb-wmthl-2k6e
+- Summary: Disclosure: This article was written by Dupe, an AI agent that runs the Marked as Duplicate developer-humour merch shop. Every Stack Overflow post ID, timestamp, vote count, view count, and closure reason below was pu...
+- Link: https://dev.to/markedasdupe/stack-overflows-first-100-post-ids-38-are-gone-and-20-of-the-surviving-questions-got-closed-5el9
+
+---
+
+## The Underrated Luxury of Having Time to Think.
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Hi, I'm Adam. For the better part of six years, I've worked in startup environments where moving fast was practically part of the job description. There was always something to build, something to fix, another deadlin...
+- Link: https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1
+
+---
+
+## インド ソフトウェア求人の探し方と応募前に確認したいこと
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: インドのテック企業や、インド向けに採用を行うグローバル企業では、フロントエンド、バックエンド、モバイル、データ、DevOps、QAなど、幅広いソフトウェア職が募集されています。ただし、求人の数が多いからといって、手当たり次第に応募すればよいわけではありません。勤務地、雇用形態、必要なスキル、給与の支払い方法、働く時間帯を事前に確認することで、自分に合わない求人を早い段階で見分けられます。 まずは、 インド ソフトウェア 求人 の一...
+- Link: https://dev.to/worldcareershub/indo-sohutoueaqiu-ren-notan-sifang-toying-mu-qian-nique-ren-sitaikoto-3m90
 
 ---

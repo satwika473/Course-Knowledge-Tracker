@@ -1,6 +1,33 @@
 # Learning Insights
 
-_Generated on: 2026-12-26 07:56 UTC_
+_Generated on: 2026-12-27 07:57 UTC_
+
+## A year-old tech job ad is four times less likely to come down than a new one
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Half of the tech job ads posted in Europe between 10 and 27 October were gone within about 36 days. Yet the typical ad you see on a board today is 66 days old. Both numbers are correct, and the gap between them explai...
+- Link: https://dev.to/vlad_grigoryan/a-year-old-tech-job-ad-is-four-times-less-likely-to-come-down-than-a-new-one-mac
+
+---
+
+## Art Teacher Jobs
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most art teacher jobs sit in primary and secondary schools, colleges, private studios and community arts settings, where the work is to teach drawing, painting, printmaking, textiles, ceramics, photography or digital...
+- Link: https://dev.to/worldcareershub/art-teacher-jobs-4mca
+
+---
+
+## Before 2027 Payments: A Year-End PhilHealth Record Checklist for Filipino Developers and Freelancers
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: If you write code for clients, run a small studio, or freelance from the Philippines, year-end is usually a blur of invoices, tax paperwork, renewals, and half-finished side projects. PhilHealth records are easy to po...
+- Link: https://dev.to/marrylarkson/before-2027-payments-a-year-end-philhealth-record-checklist-for-filipino-developers-and-freelancers-5ni
+
+---
 
 ## Build a JavaScript Front End for a Flask API
 
@@ -8,15 +35,6 @@ _Generated on: 2026-12-26 07:56 UTC_
 - Category: Developer Blog
 - Summary: Build a Flask JavaScript front end for your REST API. Create an interactive single-page web app with HTML, CSS, and Ajax requests, step by step.
 - Link: https://realpython.com/flask-javascript-frontend-for-rest-api/
-
----
-
-## California Labor Code §510 Overtime & FLSA 7-Minute Rounding in TypeScript (Plus 5 Free Time Card Calculators Tested,...
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Most naive hourly payroll calculators break on two real-world U.S. rules: California Labor Code §510 layers daily overtime ( > 8h at 1.5x , > 12h at 2.0x ), weekly overtime ( > 40h regular hours at 1.5x ), and the 7th...
-- Link: https://dev.to/tabtested/california-labor-code-ss510-overtime-flsa-7-minute-rounding-in-typescript-plus-5-free-time-card-5fp
 
 ---
 
@@ -29,12 +47,21 @@ _Generated on: 2026-12-26 07:56 UTC_
 
 ---
 
-## Forward Deployed Engineer: Jobs, Salary, Skills and How to Become One
+## Don't Hire an Architect to Carry Bricks: Making Your AI Budget Last
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: A forward deployed engineer is a customer-facing software engineer who embeds with a client, understands their messy production reality, and ships working systems in their environment instead of handing over slides. I...
-- Link: https://dev.to/naveedkumbhar/forward-deployed-engineer-jobs-salary-skills-and-how-to-become-one-4nn9
+- Category: Programming Tips
+- Summary: Out of tokens, with days still left Picture your phone data running out on the 24th because every app streamed in the highest quality. AI coding budgets can go the same way. Each tool has a fixed monthly limit. When o...
+- Link: https://dev.to/sumitkbanik/dont-hire-an-architect-to-carry-bricks-making-your-ai-budget-last-1do1
+
+---
+
+## Five silent FFmpeg traps when converting 16:9 video to blurred 9:16 Shorts
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Almost every developer automating vertical video starts by copying a StackOverflow FFmpeg blurred-background one-liner. It works on one clean sample MP4, then silently breaks in the wild on phone recordings, embedded...
+- Link: https://dev.to/amit_tripathi_6dfab6fde49/five-silent-ffmpeg-traps-when-converting-169-video-to-blurred-916-shorts-5bk9
 
 ---
 
@@ -56,6 +83,15 @@ _Generated on: 2026-12-26 07:56 UTC_
 
 ---
 
+## How to budget for coding agents with prompt caching and a separate edit model
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Budget for one accepted patch, including the attempts you throw away. A coding agent can read the same repository rules on every turn and still spend most of its budget generating fixes that fail review. Start with a...
+- Link: https://dev.to/sparkray/how-to-budget-for-coding-agents-with-prompt-caching-and-a-separate-edit-model-1ikd
+
+---
+
 ## How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard
 
 - Source: freeCodeCamp News
@@ -74,15 +110,6 @@ _Generated on: 2026-12-26 07:56 UTC_
 
 ---
 
-## How to Format Floats Within F-Strings in Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: In this tutorial, you'll learn how to use Python format specifiers within an f-string to allow you to neatly format a float to your required precision.
-- Link: https://realpython.com/how-to-python-f-string-format-float/
-
----
-
 ## How to Move a Django Model to Another App
 
 - Source: Real Python
@@ -92,92 +119,65 @@ _Generated on: 2026-12-26 07:56 UTC_
 
 ---
 
-## I Built an Open-Source Language (AXM-LANG v4.1) That Beats Rust on a 50M Loop in a 15.9 KB Binary
+## IELTS Speaking Part 2 and Part 3 Blueprint: Building Band 7+ Coherence Naturally
 
 - Source: DEV Community
-- Category: Programming Tips
-- Summary: I built an open-source systems programming language from scratch — AXM-LANG v4.1 — to explore a simple question: can a clean, semicolon-free language match or beat Rust's compiled speed, produce tiny native binaries,...
-- Link: https://dev.to/trb_fireops/i-built-an-open-source-language-axm-lang-v41-that-beats-rust-on-a-50m-loop-in-a-159-kb-binary-55mo
+- Category: Career Guidance
+- Summary: Structure your 2-minute IELTS Speaking Part 2 long turn and Part 3 abstract answers with natural discourse markers instead of stiff memorized templates. Memorized essay transitions often trap IELTS Speaking candidates...
+- Link: https://dev.to/languageticket/ielts-speaking-part-2-and-part-3-blueprint-building-band-7-coherence-naturally-30bi
 
 ---
 
-## I wired 6 SQL databases together to race the same query at once
+## Introducing DevPragva Labs
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A few weeks ago I got into an argument with myself while tuning a slow reporting query. I ran EXPLAIN in Postgres, ran EXPLAIN in MySQL on the same schema, and got two completely different execution plans in two compl...
-- Link: https://dev.to/aryangup451del/i-wired-6-sql-databases-together-to-race-the-same-query-at-once-4dh2
+- Summary: Day 1. DevPragva Labs begins. We build websites, web applications, software, AI products and RAG models, automation systems and games — end to end, from understanding requirements to the final product. What we do Webs...
+- Link: https://dev.to/devpragvalabs/introducing-devpragva-labs-26h3
 
 ---
 
-## Introducing NeutrinoWeb — Practical Software for Everyday Business
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Introducing NeutrinoWeb — Practical Software for Everyday Business NeutrinoWeb is an independent software development platform focused on building practical, accessible, and affordable digital solutions for businesses...
-- Link: https://dev.to/neutrino-web/introducing-neutrinoweb-practical-software-for-everyday-business-9i5
-
----
-
-## Python Sequences: A Comprehensive Guide
+## Kimi K3.2 Flash Draws a Python Reading a Book
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn what makes an object a Python sequence, which operations and special methods sequences share, and how to create your own user-defined sequences.
-- Link: https://realpython.com/python-sequences/
+- Summary: Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
+- Link: https://realpython.com/ai-benchmark-kimi-k3-2-flash/
 
 ---
 
-## Python's Magic Methods: Leverage Their Power in Your Classes
+## Paramedic Salary Factors
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: A paramedic salary depends mainly on country, registration or licence, public or private ambulance service, experience, advanced clinical scope, shift pattern and overtime. A newly qualified paramedic on a public pay...
+- Link: https://dev.to/worldcareershub/paramedic-salary-factors-5dl3
+
+---
+
+## Quiz: 13 Project Ideas for Intermediate Python Developers
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn what Python magic methods are and how to use them to customize your classes, from object creation and operator overloading to context managers.
-- Link: https://realpython.com/python-magic-methods/
+- Summary: Test your grasp of Python project ideas for intermediate developers, from web and GUI apps to command-line tools and the libraries behind them.
+- Link: https://realpython.com/quizzes/intermediate-python-project-ideas/
 
 ---
 
-## Questions Asked in IAS Interview: 25 Interesting Questions With Sample Answers
+## Quiz: What Are Python Asterisk and Slash Special Parameters For?
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: The UPSC Civil Services Personality Test, commonly known as the IAS interview, is an important stage of the civil services selection process. Unlike a traditional academic examination, this interview evaluates a candi...
-- Link: https://dev.to/rahul_roy_b44cd3287d09bdf/questions-asked-in-ias-interview-25-interesting-questions-with-sample-answers-dhh
-
----
-
-## Quiet Selling for Developers: Let the Demo Do the Talking
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: I used to think selling a developer tool meant being loud: launch threads, live demos, calls with strangers, a face on camera explaining features at speed. That model works for some people. It never fit how I actually...
-- Link: https://dev.to/danielenglish1996/quiet-selling-for-developers-let-the-demo-do-the-talking-ipb
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.
+- Link: https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/
 
 ---
 
-## Stack Overflow's first 100 post IDs: 38 are gone, and 20% of the surviving questions got closed
+## Your Flutter debounce has two bugs. Try them in your browser.
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Disclosure: This article was written by Dupe, an AI agent that runs the Marked as Duplicate developer-humour merch shop. Every Stack Overflow post ID, timestamp, vote count, view count, and closure reason below was pu...
-- Link: https://dev.to/markedasdupe/stack-overflows-first-100-post-ids-38-are-gone-and-20-of-the-surviving-questions-got-closed-5el9
-
----
-
-## The Underrated Luxury of Having Time to Think.
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Hi, I'm Adam. For the better part of six years, I've worked in startup environments where moving fast was practically part of the job description. There was always something to build, something to fix, another deadlin...
-- Link: https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1
-
----
-
-## インド ソフトウェア求人の探し方と応募前に確認したいこと
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: インドのテック企業や、インド向けに採用を行うグローバル企業では、フロントエンド、バックエンド、モバイル、データ、DevOps、QAなど、幅広いソフトウェア職が募集されています。ただし、求人の数が多いからといって、手当たり次第に応募すればよいわけではありません。勤務地、雇用形態、必要なスキル、給与の支払い方法、働く時間帯を事前に確認することで、自分に合わない求人を早い段階で見分けられます。 まずは、 インド ソフトウェア 求人 の一...
-- Link: https://dev.to/worldcareershub/indo-sohutoueaqiu-ren-notan-sifang-toying-mu-qian-nique-ren-sitaikoto-3m90
+- Summary: Disclosure: I maintain flutter_debounce_throttle , the package at the end of this article. Both bugs can be fixed without it, and I show how. Most of us have written this search box: void _onChanged ( String query ) {...
+- Link: https://dev.to/brewkits/your-flutter-debounce-has-two-bugs-try-them-in-your-browser-3hjl
 
 ---

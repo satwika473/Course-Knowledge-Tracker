@@ -1,42 +1,6 @@
 # Learning Insights
 
-_Generated on: 2026-12-27 07:57 UTC_
-
-## A year-old tech job ad is four times less likely to come down than a new one
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Half of the tech job ads posted in Europe between 10 and 27 October were gone within about 36 days. Yet the typical ad you see on a board today is 66 days old. Both numbers are correct, and the gap between them explai...
-- Link: https://dev.to/vlad_grigoryan/a-year-old-tech-job-ad-is-four-times-less-likely-to-come-down-than-a-new-one-mac
-
----
-
-## Art Teacher Jobs
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most art teacher jobs sit in primary and secondary schools, colleges, private studios and community arts settings, where the work is to teach drawing, painting, printmaking, textiles, ceramics, photography or digital...
-- Link: https://dev.to/worldcareershub/art-teacher-jobs-4mca
-
----
-
-## Before 2027 Payments: A Year-End PhilHealth Record Checklist for Filipino Developers and Freelancers
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: If you write code for clients, run a small studio, or freelance from the Philippines, year-end is usually a blur of invoices, tax paperwork, renewals, and half-finished side projects. PhilHealth records are easy to po...
-- Link: https://dev.to/marrylarkson/before-2027-payments-a-year-end-philhealth-record-checklist-for-filipino-developers-and-freelancers-5ni
-
----
-
-## Build a JavaScript Front End for a Flask API
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build a Flask JavaScript front end for your REST API. Create an interactive single-page web app with HTML, CSS, and Ajax requests, step by step.
-- Link: https://realpython.com/flask-javascript-frontend-for-rest-api/
-
----
+_Generated on: 2026-12-28 08:59 UTC_
 
 ## Christmas presents from the freeCodeCamp community to help you crush it in 2027
 
@@ -47,21 +11,30 @@ _Generated on: 2026-12-27 07:57 UTC_
 
 ---
 
-## Don't Hire an Architect to Carry Bricks: Making Your AI Budget Last
+## Data Clean Room for a Retail Media Network or Ad Platform: Use the One Your Cloud Offers, License a Product, or Build...
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Out of tokens, with days still left Picture your phone data running out on the 24th because every app streamed in the highest quality. AI coding budgets can go the same way. Each tool has a fixed monthly limit. When o...
-- Link: https://dev.to/sumitkbanik/dont-hire-an-architect-to-carry-bricks-making-your-ai-budget-last-1do1
+- Summary: Originally published at ambrain.org . What a data clean room does for a retail media network, publisher or ad platform, what it does not do, and how to choose between your cloud's clean room, a licensed product and yo...
+- Link: https://dev.to/ambrainorg/data-clean-room-for-a-retail-media-network-or-ad-platform-use-the-one-your-cloud-offers-license-a-33be
 
 ---
 
-## Five silent FFmpeg traps when converting 16:9 video to blurred 9:16 Shorts
+## Exploring HTTPS With Python
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Almost every developer automating vertical video starts by copying a StackOverflow FFmpeg blurred-background one-liner. It works on one clean sample MP4, then silently breaks in the wild on phone recordings, embedded...
-- Link: https://dev.to/amit_tripathi_6dfab6fde49/five-silent-ffmpeg-traps-when-converting-169-video-to-blurred-916-shorts-5bk9
+- Source: Real Python
+- Category: Developer Blog
+- Summary: See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.
+- Link: https://realpython.com/python-https/
+
+---
+
+## Flask Project Structure: Build a Scalable Web App
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Set up a scalable Flask project structure for your Python web app using packages, an application factory, blueprints, and Jinja templates.
+- Link: https://realpython.com/flask-project/
 
 ---
 
@@ -74,21 +47,21 @@ _Generated on: 2026-12-27 07:57 UTC_
 
 ---
 
+## How Freshers in India Can Track Government and Tech Job Openings Without Missing Deadlines
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Finding the right job opening is only the first step. For freshers in India, the bigger challenge is tracking eligibility criteria, vacancy details and application deadlines across many official notifications. A simpl...
+- Link: https://dev.to/winbighire/how-freshers-in-india-can-track-government-and-tech-job-openings-without-missing-deadlines-1kaj
+
+---
+
 ## How to Become a Design Engineer: A Beginner's Guide
 
 - Source: freeCodeCamp News
 - Category: Learning Article
 - Summary: I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be
 - Link: https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/
-
----
-
-## How to budget for coding agents with prompt caching and a separate edit model
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Budget for one accepted patch, including the attempts you throw away. A coding agent can read the same repository rules on every turn and still spend most of its budget generating fixes that fail review. Start with a...
-- Link: https://dev.to/sparkray/how-to-budget-for-coding-agents-with-prompt-caching-and-a-separate-edit-model-1ikd
 
 ---
 
@@ -101,6 +74,15 @@ _Generated on: 2026-12-27 07:57 UTC_
 
 ---
 
+## How to Build a Python GUI Application With wxPython
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application.
+- Link: https://realpython.com/python-gui-with-wxpython/
+
+---
+
 ## How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx
 
 - Source: freeCodeCamp News
@@ -110,74 +92,92 @@ _Generated on: 2026-12-27 07:57 UTC_
 
 ---
 
-## How to Move a Django Model to Another App
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to move a Django model from one app to another with migrations. Explore three techniques and how to pick the best one for your project.
-- Link: https://realpython.com/move-django-model/
-
----
-
-## IELTS Speaking Part 2 and Part 3 Blueprint: Building Band 7+ Coherence Naturally
+## How to get a company's open jobs into Google Sheets (Greenhouse, Lever, Ashby)
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Structure your 2-minute IELTS Speaking Part 2 long turn and Part 3 abstract answers with natural discourse markers instead of stiff memorized templates. Memorized essay transitions often trap IELTS Speaking candidates...
-- Link: https://dev.to/languageticket/ielts-speaking-part-2-and-part-3-blueprint-building-band-7-coherence-naturally-30bi
+- Summary: Sales people and recruiters often want the same list: which roles did these companies open this week? The answer is public. It just sits on twenty different career pages. Many career pages are a front for a job board...
+- Link: https://dev.to/voiddo/how-to-get-a-companys-open-jobs-into-google-sheets-greenhouse-lever-ashby-52ce
 
 ---
 
-## Introducing DevPragva Labs
+## How to Measure Your Mouse DPI Accurately: A Technical Guide Using JavaScript
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Day 1. DevPragva Labs begins. We build websites, web applications, software, AI products and RAG models, automation systems and games — end to end, from understanding requirements to the final product. What we do Webs...
-- Link: https://dev.to/devpragvalabs/introducing-devpragva-labs-26h3
+- Summary: Have you ever set your gaming mouse to 800 DPI, only to get a different result when testing it with an online DPI analyzer? This can happen even when your mouse is working normally. The value selected in your mouse so...
+- Link: https://dev.to/muhammad_sohail/how-to-measure-your-mouse-dpi-accurately-a-technical-guide-using-javascript-4kl7
 
 ---
 
-## Kimi K3.2 Flash Draws a Python Reading a Book
+## LTN Compute Launches With NVIDIA as Founding Investor: Gigawatt AI Factory Planned in India, but Chennai Starts at 25...
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: India's next AI factory now has a name, a founding investor, and a very large number attached to it. On December 28, 2026, Vyoma.AI, the digital infrastructure arm of Larsen & Toubro, formally unveiled LTN Compute, an...
+- Link: https://dev.to/paullovelace/ltn-compute-launches-with-nvidia-as-founding-investor-gigawatt-ai-factory-planned-in-india-but-22k1
+
+---
+
+## MCP vs API Calls: Which Should You Use for Python LLM Apps?
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.
-- Link: https://realpython.com/ai-benchmark-kimi-k3-2-flash/
+- Summary: MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself.
+- Link: https://realpython.com/mcp-vs-api/
 
 ---
 
-## Paramedic Salary Factors
+## Plot With pandas: Python Data Visualization for Beginners
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Create a pandas plot to explore your data. Learn which plot types pandas offers and when to use histograms, scatter plots, bar charts, and pie plots.
+- Link: https://realpython.com/pandas-plot-python/
+
+---
+
+## String Functions in Python
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: A paramedic salary depends mainly on country, registration or licence, public or private ambulance service, experience, advanced clinical scope, shift pattern and overtime. A newly qualified paramedic on a public pay...
-- Link: https://dev.to/worldcareershub/paramedic-salary-factors-5dl3
+- Summary: String Data type String Data type is frequently used in python to interact with the computer. String is denoted as "Str". It is an alphabetical input given inside these quotes "Mark Tony" or 'Mark Tony'. Apart from al...
+- Link: https://dev.to/mark_tony_160702/string-functions-in-python-pp6
 
 ---
 
-## Quiz: 13 Project Ideas for Intermediate Python Developers
+## The 20-Minute Subscription Audit Every Developer Should Do Before January
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your grasp of Python project ideas for intermediate developers, from web and GUI apps to command-line tools and the libraries behind them.
-- Link: https://realpython.com/quizzes/intermediate-python-project-ideas/
-
----
-
-## Quiz: What Are Python Asterisk and Slash Special Parameters For?
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.
-- Link: https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: A domain for a side project you never started. A cloud server you forgot to turn off. An AI tool you tried once in March. Each one looks small. The problem is that they keep renewing without asking you . The end of th...
+- Link: https://dev.to/robertadam987_/the-20-minute-subscription-audit-every-developer-should-do-before-january-1056
 
 ---
 
-## Your Flutter debounce has two bugs. Try them in your browser.
+## Ultradian Rhythms for Deep Work: Designing Focus Sessions Around 90-Minute Cycles
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most advice about focus treats attention as a switch: either you are "in the zone" or you are not. A more useful model treats it as a wave. Across the day, alertness rises and falls in cycles, and working with those c...
+- Link: https://dev.to/auranotch/ultradian-rhythms-for-deep-work-designing-focus-sessions-around-90-minute-cycles-50lc
+
+---
+
+## We wrote a compiler in machine code. ZandP 0.4.0 adds text, lists and dicts.
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Disclosure: I maintain flutter_debounce_throttle , the package at the end of this article. Both bugs can be fixed without it, and I show how. Most of us have written this search box: void _onChanged ( String query ) {...
-- Link: https://dev.to/brewkits/your-flutter-debounce-has-two-bugs-try-them-in-your-browser-3hjl
+- Summary: ZandP is a small programming language we are building at Zandrix. The syntax will look familiar if you write Python. There is no Python under it, and no C or assembler either. The first compiler, stage-0, was written...
+- Link: https://dev.to/zandrixlabs/we-wrote-a-compiler-in-machine-code-zandp-040-adds-text-lists-and-dicts-13h7
+
+---
+
+## Why Crypto Backtests Break Without Fees, Funding, and Spot vs. Perpetual Separation
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: When developers and systematic traders build their first crypto backtester, the equity curve almost always looks cleaner in simulation than in real fill history. Most of the gap comes down to three data-modeling mista...
+- Link: https://dev.to/robod/why-crypto-backtests-break-without-fees-funding-and-spot-vs-perpetual-separation-h54
 
 ---

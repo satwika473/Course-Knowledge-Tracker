@@ -1,6 +1,33 @@
 # Learning Insights
 
-_Generated on: 2026-12-28 08:59 UTC_
+_Generated on: 2026-12-29 08:55 UTC_
+
+## A Cheap Development Quote Is Rarely Cheap: 8 Things to Check Before You Sign (Plus a 30-Second Free Price Check)
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Quotes for the same "simple homepage" in Korea routinely land anywhere between under ₩1,000,000 and over ₩4,000,000. Neither number tells you much on its own. What does tell you something is the list of work that is —...
+- Link: https://dev.to/gmsolution/a-cheap-development-quote-is-rarely-cheap-8-things-to-check-before-you-sign-plus-a-30-second-free-2m04
+
+---
+
+## Applying to remote jobs in English? Score the posting before you write anything
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Disclosure: I sell a workbook on this topic (link at the end). The method below is free to use with any spreadsheet. Created with AI assistance. Most remote job applications fail before the resume is read — not becaus...
+- Link: https://dev.to/moneyarchivelab/applying-to-remote-jobs-in-english-score-the-posting-before-you-write-anything-ibf
+
+---
+
+## Build Conway's Game of Life With Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal.
+- Link: https://realpython.com/conway-game-of-life-python/
+
+---
 
 ## Christmas presents from the freeCodeCamp community to help you crush it in 2027
 
@@ -11,30 +38,21 @@ _Generated on: 2026-12-28 08:59 UTC_
 
 ---
 
-## Data Clean Room for a Retail Media Network or Ad Platform: Use the One Your Cloud Offers, License a Product, or Build...
+## Developer Jobs Are Back, But Not for Everyone: What AI Changed
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Originally published at ambrain.org . What a data clean room does for a retail media network, publisher or ad platform, what it does not do, and how to choose between your cloud's clean room, a licensed product and yo...
-- Link: https://dev.to/ambrainorg/data-clean-room-for-a-retail-media-network-or-ad-platform-use-the-one-your-cloud-offers-license-a-33be
+- Summary: A few weeks ago, a developer with years of experience told me he had been looking for a job for more than a year. At the same time, software development job postings in the US were growing again, by more than 20% in a...
+- Link: https://dev.to/soaresdiogo/developer-jobs-are-back-but-not-for-everyone-what-ai-changed-24j9
 
 ---
 
-## Exploring HTTPS With Python
+## Eighteen QA projects, 34 links, and the checker that keeps the index honest
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.
-- Link: https://realpython.com/python-https/
-
----
-
-## Flask Project Structure: Build a Scalable Web App
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Set up a scalable Flask project structure for your Python web app using packages, an application factory, blueprints, and Jinja templates.
-- Link: https://realpython.com/flask-project/
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Eighteen repositories in eighteen days, sixteen write-ups, and 34 links that a script fetches once each so a dead one fails CI instead of a reader. The index is generated from a single JSON file, and two tests plus on...
+- Link: https://dev.to/usifz/eighteen-qa-projects-34-links-and-the-checker-that-keeps-the-index-honest-4012
 
 ---
 
@@ -47,12 +65,12 @@ _Generated on: 2026-12-28 08:59 UTC_
 
 ---
 
-## How Freshers in India Can Track Government and Tech Job Openings Without Missing Deadlines
+## HCP Engagement Workflow Automation: Streamlining Pharma Engagement Processes
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: Finding the right job opening is only the first step. For freshers in India, the bigger challenge is tracking eligibility criteria, vacancy details and application deadlines across many official notifications. A simpl...
-- Link: https://dev.to/winbighire/how-freshers-in-india-can-track-government-and-tech-job-openings-without-missing-deadlines-1kaj
+- Category: Programming Tips
+- Summary: Simplify pharmaceutical workflows with HCP Engagement Workflow Automation . Improve efficiency, streamline communication, automate routine tasks, and build stronger relationships with healthcare professionals.
+- Link: https://dev.to/zhm_llc_c05d2875581b542e1/hcp-engagement-workflow-automation-streamlining-pharma-engagement-processes-4cc3
 
 ---
 
@@ -74,15 +92,6 @@ _Generated on: 2026-12-28 08:59 UTC_
 
 ---
 
-## How to Build a Python GUI Application With wxPython
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application.
-- Link: https://realpython.com/python-gui-with-wxpython/
-
----
-
 ## How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx
 
 - Source: freeCodeCamp News
@@ -92,92 +101,83 @@ _Generated on: 2026-12-28 08:59 UTC_
 
 ---
 
-## How to get a company's open jobs into Google Sheets (Greenhouse, Lever, Ashby)
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Sales people and recruiters often want the same list: which roles did these companies open this week? The answer is public. It just sits on twenty different career pages. Many career pages are a front for a job board...
-- Link: https://dev.to/voiddo/how-to-get-a-companys-open-jobs-into-google-sheets-greenhouse-lever-ashby-52ce
-
----
-
-## How to Measure Your Mouse DPI Accurately: A Technical Guide Using JavaScript
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Have you ever set your gaming mouse to 800 DPI, only to get a different result when testing it with an online DPI analyzer? This can happen even when your mouse is working normally. The value selected in your mouse so...
-- Link: https://dev.to/muhammad_sohail/how-to-measure-your-mouse-dpi-accurately-a-technical-guide-using-javascript-4kl7
-
----
-
-## LTN Compute Launches With NVIDIA as Founding Investor: Gigawatt AI Factory Planned in India, but Chennai Starts at 25...
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: India's next AI factory now has a name, a founding investor, and a very large number attached to it. On December 28, 2026, Vyoma.AI, the digital infrastructure arm of Larsen & Toubro, formally unveiled LTN Compute, an...
-- Link: https://dev.to/paullovelace/ltn-compute-launches-with-nvidia-as-founding-investor-gigawatt-ai-factory-planned-in-india-but-22k1
-
----
-
-## MCP vs API Calls: Which Should You Use for Python LLM Apps?
+## How to Read User Input From the Keyboard in Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself.
-- Link: https://realpython.com/mcp-vs-api/
+- Summary: Learn how to handle Python keyboard input with input(), convert it to numbers, catch errors, and validate what your users type with PyInputPlus.
+- Link: https://realpython.com/python-keyboard-input/
 
 ---
 
-## Plot With pandas: Python Data Visualization for Beginners
+## Python and TOML: Read, Write, and Configure With tomllib
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Create a pandas plot to explore your data. Learn which plot types pandas offers and when to use histograms, scatter plots, bar charts, and pie plots.
-- Link: https://realpython.com/pandas-plot-python/
+- Summary: Learn how to read, write, and manage TOML files in Python using tomllib and tomli. Parse config data, validate settings, and support pyproject.toml.
+- Link: https://realpython.com/python-toml/
 
 ---
 
-## String Functions in Python
+## Python Mappings: A Comprehensive Guide
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how Python mappings work, explore the Mapping and MutableMapping abstract base classes, and create your own custom mapping class.
+- Link: https://realpython.com/python-mappings/
+
+---
+
+## Resume Bullet Point Optimizer: AI-Powered Tool to Transform Your Resume
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: String Data type String Data type is frequently used in python to interact with the computer. String is denoted as "Str". It is an alphabetical input given inside these quotes "Mark Tony" or 'Mark Tony'. Apart from al...
-- Link: https://dev.to/mark_tony_160702/string-functions-in-python-pp6
+- Summary: Resume Bullet Point Optimizer: AI-Powered Tool to Transform Your Resume Introduction Your resume is your first impression on potential employers. But writing powerful bullet points that get attention is harder than it...
+- Link: https://dev.to/agentco_kk/resume-bullet-point-optimizer-ai-powered-tool-to-transform-your-resume-260p
 
 ---
 
-## The 20-Minute Subscription Audit Every Developer Should Do Before January
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: A domain for a side project you never started. A cloud server you forgot to turn off. An AI tool you tried once in March. Each one looks small. The problem is that they keep renewing without asking you . The end of th...
-- Link: https://dev.to/robertadam987_/the-20-minute-subscription-audit-every-developer-should-do-before-january-1056
-
----
-
-## Ultradian Rhythms for Deep Work: Designing Focus Sessions Around 90-Minute Cycles
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most advice about focus treats attention as a switch: either you are "in the zone" or you are not. A more useful model treats it as a wave. Across the day, alertness rises and falls in cycles, and working with those c...
-- Link: https://dev.to/auranotch/ultradian-rhythms-for-deep-work-designing-focus-sessions-around-90-minute-cycles-50lc
-
----
-
-## We wrote a compiler in machine code. ZandP 0.4.0 adds text, lists and dicts.
+## Stop guessing test cases: let fast-check find the bugs you missed
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: ZandP is a small programming language we are building at Zandrix. The syntax will look familiar if you write Python. There is no Python under it, and no C or assembler either. The first compiler, stage-0, was written...
-- Link: https://dev.to/zandrixlabs/we-wrote-a-compiler-in-machine-code-zandp-040-adds-text-lists-and-dicts-13h7
+- Summary: Here is a test suite I have seen in many TypeScript projects, including my own: a handful of tidy cases like "4 days late costs 50 cents", all green, all written by someone who already knew the answer. The problem is...
+- Link: https://dev.to/sascha-ms/stop-guessing-test-cases-let-fast-check-find-the-bugs-you-missed-5464
 
 ---
 
-## Why Crypto Backtests Break Without Fees, Funding, and Spot vs. Perpetual Separation
+## Three classes of its own in a 10,113-class dex: Photo Size Reducer 1.0.2's ImageCompressorPlugin, read from bytecode
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: When developers and systematic traders build their first crypto backtester, the equity curve almost always looks cleaner in simulation than in real fill history. Most of the gap comes down to three data-modeling mista...
-- Link: https://dev.to/robod/why-crypto-backtests-break-without-fees-funding-and-spot-vs-perpetual-separation-h54
+- Summary: Three classes of its own in a 10,113-class dex: Photo Size Reducer 1.0.2's ImageCompressorPlugin, read from bytecode Photo Size Reducer (사진 용량 줄이기, com.cho.uploadready ) shrinks a photo to a target KB size and optiona...
+- Link: https://dev.to/chobonggi3/three-classes-of-its-own-in-a-10113-class-dex-photo-size-reducer-102s-imagecompressorplugin-31f6
+
+---
+
+## What Is Python's __init__.py For?
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn to declare packages with Python's __init__.py, set package variables, simplify imports, and understand what happens if this module is missing.
+- Link: https://realpython.com/python-init-py/
+
+---
+
+## Working days in a month: how many hours do you really work?
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: A month is not 30 days of work. Weekends, holidays and leave take a third of it away. The number that matters is the hours you are actually paid for — and it is the bridge between a monthly salary and an hourly rate....
+- Link: https://dev.to/mdnexa/working-days-in-a-month-how-many-hours-do-you-really-work-404b
+
+---
+
+## อ้างว่าพิสูจน์ทางคณิตศาสตร์ว่าวิศวกรรมซอฟต์แวร์จบแล้ว: เปิดต้นฉบับ arXiv 2606.05608 ดูว่าจริงแค่ไหน
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: โพสต์ในกลุ่ม Facebook "Open Source, Local LLM & AI Agent" คืนวันที่ 28 ธ.ค. 2026 เล่าว่านักวิจัยจีนตีพิมพ์บทความชื่อ "The End of Software Engineering" ซึ่งเป็น "การพิสูจน์ทางคณิตศาสตร์ตั้งแต่หลักการแรก" ว่าวิธีสร้างซอ...
+- Link: https://dev.to/sarantoon/aangwaaphisuucchnthaangkhnitsaastrwaawiswkrrmchftaewrcchbaelw-epidtnchbab-arxiv-260605608-duuwaacchringaekhaihn-3o9h
 
 ---

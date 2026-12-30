@@ -1,31 +1,31 @@
 # Learning Insights
 
-_Generated on: 2026-12-29 08:55 UTC_
+_Generated on: 2026-12-30 08:47 UTC_
 
-## A Cheap Development Quote Is Rarely Cheap: 8 Things to Check Before You Sign (Plus a 30-Second Free Price Check)
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Quotes for the same "simple homepage" in Korea routinely land anywhere between under ₩1,000,000 and over ₩4,000,000. Neither number tells you much on its own. What does tell you something is the list of work that is —...
-- Link: https://dev.to/gmsolution/a-cheap-development-quote-is-rarely-cheap-8-things-to-check-before-you-sign-plus-a-30-second-free-2m04
-
----
-
-## Applying to remote jobs in English? Score the posting before you write anything
+## 42% of 24,037 tech jobs fill in the salary field. Many of the rest hide it in the text
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Disclosure: I sell a workbook on this topic (link at the end). The method below is free to use with any spreadsheet. Created with AI assistance. Most remote job applications fail before the resume is read — not becaus...
-- Link: https://dev.to/moneyarchivelab/applying-to-remote-jobs-in-english-score-the-posting-before-you-write-anything-ibf
+- Summary: Of 24,037 open jobs at 106 tech companies, 10,023 have a number in the job board's own salary field. That is 42%. The other 14,014 leave the field empty. An empty field does not always mean the pay is hidden, and that...
+- Link: https://dev.to/voiddo/42-of-24037-tech-jobs-fill-in-the-salary-field-many-of-the-rest-hide-it-in-the-text-1m2b
 
 ---
 
-## Build Conway's Game of Life With Python
+## AI Course in Madurai: Build Your Future with Artificial Intelligence Skills
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal.
-- Link: https://realpython.com/conway-game-of-life-python/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Artificial Intelligence (AI) is transforming the way businesses operate, making everyday tasks faster, smarter, and more efficient. From automated customer support and smart assistants to data analysis and predictive...
+- Link: https://dev.to/adams01/ai-course-in-madurai-build-your-future-with-artificial-intelligence-skills-o16
+
+---
+
+## An AI flagged a $508 invoice discrepancy. Can you find it?
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: A supplier billed the City and County of Denver $13,257.50. Gemini 3.8 Flash added up the charges and got $13,765.50. I'd have taken that warning seriously. The subtraction works. The harder question is where the extr...
+- Link: https://dev.to/vishal_rajput/an-ai-flagged-a-508-invoice-discrepancy-can-you-find-it-4gjk
 
 ---
 
@@ -38,24 +38,6 @@ _Generated on: 2026-12-29 08:55 UTC_
 
 ---
 
-## Developer Jobs Are Back, But Not for Everyone: What AI Changed
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: A few weeks ago, a developer with years of experience told me he had been looking for a job for more than a year. At the same time, software development job postings in the US were growing again, by more than 20% in a...
-- Link: https://dev.to/soaresdiogo/developer-jobs-are-back-but-not-for-everyone-what-ai-changed-24j9
-
----
-
-## Eighteen QA projects, 34 links, and the checker that keeps the index honest
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Eighteen repositories in eighteen days, sixteen write-ups, and 34 links that a script fetches once each so a dead one fails CI instead of a reader. The index is generated from a single JSON file, and two tests plus on...
-- Link: https://dev.to/usifz/eighteen-qa-projects-34-links-and-the-checker-that-keeps-the-index-honest-4012
-
----
-
 ## freeCodeCamp's Top Open Source Contributors of 2026
 
 - Source: freeCodeCamp News
@@ -65,12 +47,12 @@ _Generated on: 2026-12-29 08:55 UTC_
 
 ---
 
-## HCP Engagement Workflow Automation: Streamlining Pharma Engagement Processes
+## Hands-On Linear Programming: Optimization With Python
 
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Simplify pharmaceutical workflows with HCP Engagement Workflow Automation . Improve efficiency, streamline communication, automate routine tasks, and build stronger relationships with healthcare professionals.
-- Link: https://dev.to/zhm_llc_c05d2875581b542e1/hcp-engagement-workflow-automation-streamlining-pharma-engagement-processes-4cc3
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to solve optimization problems in Python with linear programming. Use SciPy and PuLP to define models, add constraints, and find solutions.
+- Link: https://realpython.com/linear-programming-python/
 
 ---
 
@@ -92,6 +74,15 @@ _Generated on: 2026-12-29 08:55 UTC_
 
 ---
 
+## How to Build a Clean Weekly Report & 9-Box SOP Manual (Korean Template Kit)
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Written with AI assistance and checked line by line. The 14-page kit linked at the end is my own product (Backpro Note); the method below is free to use, and all names, amounts and dates in the examples are fictional....
+- Link: https://dev.to/backpronote/how-to-build-a-clean-weekly-report-9-box-sop-manual-korean-template-kit-cjj
+
+---
+
 ## How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx
 
 - Source: freeCodeCamp News
@@ -101,83 +92,92 @@ _Generated on: 2026-12-29 08:55 UTC_
 
 ---
 
-## How to Read User Input From the Keyboard in Python
+## My physics dig tower kept collapsing on its own. Fix: blocks stay static until their support is removed
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to handle Python keyboard input with input(), convert it to numbers, catch errors, and validate what your users type with PyInputPlus.
-- Link: https://realpython.com/python-keyboard-input/
-
----
-
-## Python and TOML: Read, Write, and Configure With tomllib
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to read, write, and manage TOML files in Python using tomllib and tomli. Parse config data, validate settings, and support pyproject.toml.
-- Link: https://realpython.com/python-toml/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Hexcavate is a small browser game: tap blocks out of a tower so a glowing hex lamp falls deeper. Depth is the score. Physics is planck.js (2D), rendering is three.js. The problem With every block as a dynamic rigid bo...
+- Link: https://dev.to/edwin777/my-physics-dig-tower-kept-collapsing-on-its-own-fix-blocks-stay-static-until-their-support-is-pif
 
 ---
 
-## Python Mappings: A Comprehensive Guide
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how Python mappings work, explore the Mapping and MutableMapping abstract base classes, and create your own custom mapping class.
-- Link: https://realpython.com/python-mappings/
-
----
-
-## Resume Bullet Point Optimizer: AI-Powered Tool to Transform Your Resume
+## New Grad 2027 Software Engineer Jobs at H-1B Sponsor Companies
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Resume Bullet Point Optimizer: AI-Powered Tool to Transform Your Resume Introduction Your resume is your first impression on potential employers. But writing powerful bullet points that get attention is harder than it...
-- Link: https://dev.to/agentco_kk/resume-bullet-point-optimizer-ai-powered-tool-to-transform-your-resume-260p
+- Summary: Amazon, TikTok, ByteDance, Stripe, Roku and Notion all have new grad software engineer jobs open for 2027 or early-career starts, and all of them have filed for H-1B workers before. But a filing record doesn't mean th...
+- Link: https://dev.to/harshitasthana/new-grad-2027-software-engineer-jobs-at-h-1b-sponsor-companies-g06
 
 ---
 
-## Stop guessing test cases: let fast-check find the bugs you missed
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Here is a test suite I have seen in many TypeScript projects, including my own: a handful of tidy cases like "4 days late costs 50 cents", all green, all written by someone who already knew the answer. The problem is...
-- Link: https://dev.to/sascha-ms/stop-guessing-test-cases-let-fast-check-find-the-bugs-you-missed-5464
-
----
-
-## Three classes of its own in a 10,113-class dex: Photo Size Reducer 1.0.2's ImageCompressorPlugin, read from bytecode
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Three classes of its own in a 10,113-class dex: Photo Size Reducer 1.0.2's ImageCompressorPlugin, read from bytecode Photo Size Reducer (사진 용량 줄이기, com.cho.uploadready ) shrinks a photo to a target KB size and optiona...
-- Link: https://dev.to/chobonggi3/three-classes-of-its-own-in-a-10113-class-dex-photo-size-reducer-102s-imagecompressorplugin-31f6
-
----
-
-## What Is Python's __init__.py For?
+## Python's Assignment Operator: Write Robust Assignments
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn to declare packages with Python's __init__.py, set package variables, simplify imports, and understand what happens if this module is missing.
-- Link: https://realpython.com/python-init-py/
+- Summary: Learn how to use Python's assignment operators to write assignment statements that create, initialize, and update variables in your code.
+- Link: https://realpython.com/python-assignment-operator/
 
 ---
 
-## Working days in a month: how many hours do you really work?
+## Ruff: A Modern Python Linter for Error-Free and Maintainable Code
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: A month is not 30 days of work. Weekends, holidays and leave take a third of it away. The number that matters is the hours you are actually paid for — and it is the bridge between a monthly salary and an hourly rate....
-- Link: https://dev.to/mdnexa/working-days-in-a-month-how-many-hours-do-you-really-work-404b
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use Ruff, an extremely fast Python linter and formatter, to check your code for errors, fix them automatically, and keep it readable.
+- Link: https://realpython.com/ruff-python/
 
 ---
 
-## อ้างว่าพิสูจน์ทางคณิตศาสตร์ว่าวิศวกรรมซอฟต์แวร์จบแล้ว: เปิดต้นฉบับ arXiv 2606.05608 ดูว่าจริงแค่ไหน
+## SOLID Design Principles: Improve Object-Oriented Python Code
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to apply SOLID design principles in Python and build maintainable, reusable, and testable object-oriented code.
+- Link: https://realpython.com/solid-principles-python/
+
+---
+
+## System Design, Part 5: Caching
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: โพสต์ในกลุ่ม Facebook "Open Source, Local LLM & AI Agent" คืนวันที่ 28 ธ.ค. 2026 เล่าว่านักวิจัยจีนตีพิมพ์บทความชื่อ "The End of Software Engineering" ซึ่งเป็น "การพิสูจน์ทางคณิตศาสตร์ตั้งแต่หลักการแรก" ว่าวิธีสร้างซอ...
-- Link: https://dev.to/sarantoon/aangwaaphisuucchnthaangkhnitsaastrwaawiswkrrmchftaewrcchbaelw-epidtnchbab-arxiv-260605608-duuwaacchringaekhaihn-3o9h
+- Summary: Part 4 put the data in a database. This part explains how to stop asking the database the same question a thousand times. What is caching A cache is a copy of something expensive, kept closer to where it is needed. Th...
+- Link: https://dev.to/dharmesh-y/system-design-part-5-caching-245l
+
+---
+
+## System Design, Part 6: Load Balancer
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Part 5 made repeated reads cheaper. This part handles the other problem: too many requests for one machine. What is a load balancer A load balancer is a server that sits in front of several servers and spreads request...
+- Link: https://dev.to/dharmesh-y/system-design-part-6-load-balancer-2495
+
+---
+
+## The Python Standard REPL: Try Out Code and Ideas Quickly
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: The Python REPL gives you instant feedback as you code. Learn to use this powerful tool to type, run, debug, edit, and explore Python interactively.
+- Link: https://realpython.com/python-repl/
+
+---
+
+## We Audited 24,761 Direct-ATS Job Postings: 55.2% of "Remote" Roles Are US-Only, Only 4.0% Are Worldwide
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: If you've searched for a remote job outside the US recently, you already know the drill: click "Remote," read five paragraphs, and discover "Must reside in the United States" buried at the bottom — or apply to a listi...
+- Link: https://dev.to/vincent_huang/we-audited-24761-direct-ats-job-postings-552-of-remote-roles-are-us-only-only-40-are-1bin
+
+---
+
+## Your profile says one thing. Your posts say another.
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: I see this often with founders. The headline says they help one kind of client. The bio lists five services. The posts talk about whatever felt interesting that week. None of it is wrong on its own. Together, it makes...
+- Link: https://dev.to/growitbuddy/your-profile-says-one-thing-your-posts-say-another-2eim
 
 ---

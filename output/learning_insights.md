@@ -1,31 +1,22 @@
 # Learning Insights
 
-_Generated on: 2026-12-30 08:47 UTC_
+_Generated on: 2026-12-31 08:46 UTC_
 
-## 42% of 24,037 tech jobs fill in the salary field. Many of the rest hide it in the text
+## 2026 in a nut shell..
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Of 24,037 open jobs at 106 tech companies, 10,023 have a number in the job board's own salary field. That is 42%. The other 14,014 leave the field empty. An empty field does not always mean the pay is hidden, and that...
-- Link: https://dev.to/voiddo/42-of-24037-tech-jobs-fill-in-the-salary-field-many-of-the-rest-hide-it-in-the-text-1m2b
+- Summary: What a wonderful year it has been! Looking back, 2026 has been a year filled with lessons, growth, and experiences that have shaped me both professionally and personally. Professionally, 2026 gave me the opportunity t...
+- Link: https://dev.to/peprah12git/2026-in-a-nut-shell-1hj6
 
 ---
 
-## AI Course in Madurai: Build Your Future with Artificial Intelligence Skills
+## Automated Sanitization of Structured JSON Logs in Python: Architecture, Trade-offs, and the NDJSON Throughput Wall
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Artificial Intelligence (AI) is transforming the way businesses operate, making everyday tasks faster, smarter, and more efficient. From automated customer support and smart assistants to data analysis and predictive...
-- Link: https://dev.to/adams01/ai-course-in-madurai-build-your-future-with-artificial-intelligence-skills-o16
-
----
-
-## An AI flagged a $508 invoice discrepancy. Can you find it?
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: A supplier billed the City and County of Denver $13,257.50. Gemini 3.8 Flash added up the charges and got $13,765.50. I'd have taken that warning seriously. The subtraction works. The harder question is where the extr...
-- Link: https://dev.to/vishal_rajput/an-ai-flagged-a-508-invoice-discrepancy-can-you-find-it-4gjk
+- Summary: The Limits and Trade-offs of Automated JSON Log Sanitization in Python: Hitting the Performance Wall on Large NDJSON Streams Securing log output in production is one of the highest-priority requirements in modern web...
+- Link: https://dev.to/toai/automated-sanitization-of-structured-json-logs-in-python-architecture-trade-offs-and-the-ndjson-4l9f
 
 ---
 
@@ -47,15 +38,6 @@ _Generated on: 2026-12-30 08:47 UTC_
 
 ---
 
-## Hands-On Linear Programming: Optimization With Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to solve optimization problems in Python with linear programming. Use SciPy and PuLP to define models, add constraints, and find solutions.
-- Link: https://realpython.com/linear-programming-python/
-
----
-
 ## How to Become a Design Engineer: A Beginner's Guide
 
 - Source: freeCodeCamp News
@@ -74,12 +56,12 @@ _Generated on: 2026-12-30 08:47 UTC_
 
 ---
 
-## How to Build a Clean Weekly Report & 9-Box SOP Manual (Korean Template Kit)
+## How to Convert XML to JSON Without Uploading Your Data to a Server
 
 - Source: DEV Community
-- Category: Career Guidance
-- Summary: Written with AI assistance and checked line by line. The 14-page kit linked at the end is my own product (Backpro Note); the method below is free to use, and all names, amounts and dates in the examples are fictional....
-- Link: https://dev.to/backpronote/how-to-build-a-clean-weekly-report-9-box-sop-manual-korean-template-kit-cjj
+- Category: Programming Tips
+- Summary: Working with XML and JSON is a common requirement when integrating APIs, maintaining legacy applications or debugging production issues. One concern with online conversion tools is uploading potentially sensitive data...
+- Link: https://dev.to/nishant_sharma_88/how-to-convert-xml-to-json-without-uploading-your-data-to-a-server-1267
 
 ---
 
@@ -92,92 +74,110 @@ _Generated on: 2026-12-30 08:47 UTC_
 
 ---
 
-## My physics dig tower kept collapsing on its own. Fix: blocks stay static until their support is removed
+## Learn IP Address Concepts With Python's ipaddress Module
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Inspect and manipulate IP addresses as Python objects with Python's ipaddress module, and learn the composition pattern behind its API.
+- Link: https://realpython.com/python-ipaddress-module/
+
+---
+
+## Make the Agent Test Its Own Ideas Before It Builds
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Hexcavate is a small browser game: tap blocks out of a tower so a glowing hex lamp falls deeper. Depth is the score. Physics is planck.js (2D), rendering is three.js. The problem With every block as a dynamic rigid bo...
-- Link: https://dev.to/edwin777/my-physics-dig-tower-kept-collapsing-on-its-own-fix-blocks-stay-static-until-their-support-is-pif
+- Summary: Every engineering team has a few ideas saved for a quiet afternoon. The afternoon rarely comes. AI made writing code faster. It did not make deciding what to write any more rigorous — if anything, the first plausible...
+- Link: https://dev.to/bhaskar4006/make-the-agent-test-its-own-ideas-before-it-builds-al1
 
 ---
 
-## New Grad 2027 Software Engineer Jobs at H-1B Sponsor Companies
+## Master's in Information Technology Online: What You Study and Is It Worth It
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Amazon, TikTok, ByteDance, Stripe, Roku and Notion all have new grad software engineer jobs open for 2027 or early-career starts, and all of them have filed for H-1B workers before. But a filing record doesn't mean th...
-- Link: https://dev.to/harshitasthana/new-grad-2027-software-engineer-jobs-at-h-1b-sponsor-companies-g06
+- Summary: An online master's in information technology is a postgraduate degree for people who plan, run, secure and improve the technology that organisations depend on, studied remotely so that you can keep working. A Master's...
+- Link: https://dev.to/oxfordedueu/masters-in-information-technology-online-what-you-study-and-is-it-worth-it-2eik
 
 ---
 
-## Python's Assignment Operator: Write Robust Assignments
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use Python's assignment operators to write assignment statements that create, initialize, and update variables in your code.
-- Link: https://realpython.com/python-assignment-operator/
-
----
-
-## Ruff: A Modern Python Linter for Error-Free and Maintainable Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use Ruff, an extremely fast Python linter and formatter, to check your code for errors, fix them automatically, and keep it readable.
-- Link: https://realpython.com/ruff-python/
-
----
-
-## SOLID Design Principles: Improve Object-Oriented Python Code
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to apply SOLID design principles in Python and build maintainable, reusable, and testable object-oriented code.
-- Link: https://realpython.com/solid-principles-python/
-
----
-
-## System Design, Part 5: Caching
+## My checker approved a wrong function. The missing test was 65,538 numbers long
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Part 4 put the data in a database. This part explains how to stop asking the database the same question a thousand times. What is caching A cache is a copy of something expensive, kept closer to where it is needed. Th...
-- Link: https://dev.to/dharmesh-y/system-design-part-5-caching-245l
+- Summary: When you rewrite a function, there is an obvious way to check the new version: run both on the same inputs and compare. I had a checker built on that idea. It approved a rewrite that was wrong. The real rewrite was in...
+- Link: https://dev.to/8syncdev/my-checker-approved-a-wrong-function-the-missing-test-was-65538-numbers-long-26bd
 
 ---
 
-## System Design, Part 6: Load Balancer
+## My XDR Did Not Know Imperva Existed. So I Taught It to Block IPs.
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Part 5 made repeated reads cheaper. This part handles the other problem: too many requests for one machine. What is a load balancer A load balancer is a server that sits in front of several servers and spreads request...
-- Link: https://dev.to/dharmesh-y/system-design-part-6-load-balancer-2495
+- Summary: A Cortex XDR playbook that blocks malicious IPs on Imperva WAF through the API. We built it so subsidiary teams could lose admin access without turning the central team into a manual blocking desk. The problem was the...
+- Link: https://dev.to/odigiedavididemudia/my-xdr-did-not-know-imperva-existed-so-i-taught-it-to-block-ips-19a3
 
 ---
 
-## The Python Standard REPL: Try Out Code and Ideas Quickly
+## NumPy's max() and maximum(): Find Extreme Values in Arrays
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: The Python REPL gives you instant feedback as you code. Learn to use this powerful tool to type, run, debug, edit, and explore Python interactively.
-- Link: https://realpython.com/python-repl/
+- Summary: Learn how to use NumPy's max() and maximum() functions to find extreme values in arrays, handle missing data, and compare arrays with broadcasting.
+- Link: https://realpython.com/numpy-max-maximum/
 
 ---
 
-## We Audited 24,761 Direct-ATS Job Postings: 55.2% of "Remote" Roles Are US-Only, Only 4.0% Are Worldwide
+## Point72 SWE Intern Interview Guide
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: If you've searched for a remote job outside the US recently, you already know the drill: click "Remote," read five paragraphs, and discover "Must reside in the United States" buried at the bottom — or apply to a listi...
-- Link: https://dev.to/vincent_huang/we-audited-24761-direct-ats-job-postings-552-of-remote-roles-are-us-only-only-40-are-1bin
+- Summary: Point72 SWE Intern Interview Overview The Point72 Software Engineer Intern interview process evaluates candidates across coding ability, problem-solving skills, software engineering fundamentals, and communication. As...
+- Link: https://dev.to/__936f764e0b89ebfd5bd0/point72-swe-intern-interview-guide-109d
 
 ---
 
-## Your profile says one thing. Your posts say another.
+## Python's assert: Debug and Test Your Code Like a Pro
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Use Python's assert statement to document, debug, and test your code, and learn why you shouldn't rely on assertions to validate data in production.
+- Link: https://realpython.com/python-assert-statement/
+
+---
+
+## Python's reduce(): From Functional to Pythonic Style
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how Python's reduce() works and how to use it effectively. You'll also explore modern, Pythonic tools that can replace it in your code.
+- Link: https://realpython.com/python-reduce-function/
+
+---
+
+## Quiz: Why Is It Important to Close Files in Python?
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Test your understanding of why closing files matters in Python, from file descriptors and open file limits to buffered writes and context managers.
+- Link: https://realpython.com/quizzes/why-close-file-python/
+
+---
+
+## The client asked for 'one small addition' — here's the 5-line change order that keeps the price honest
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: I see this often with founders. The headline says they help one kind of client. The bio lists five services. The posts talk about whatever felt interesting that week. None of it is wrong on its own. Together, it makes...
-- Link: https://dev.to/growitbuddy/your-profile-says-one-thing-your-posts-say-another-2eim
+- Summary: Scope creep rarely arrives as a big request. It arrives as a friendly message in the middle of the project — a slide added to the deck, a colour swapped after approval, a third location for the shoot, "can we also get...
+- Link: https://dev.to/isfhiphopster/the-client-asked-for-one-small-addition-heres-the-5-line-change-order-that-keeps-the-price-45k6
+
+---
+
+## The End-of-Day Shutdown Ritual: Closing Open Loops So Your Brain Can Actually Stop Working
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most knowledge workers do not end their workday. They abandon it. The laptop closes mid-thought, a half-written function sits in the editor, three browser tabs hold "things to check later," and the brain keeps chewing...
+- Link: https://dev.to/auranotch/the-end-of-day-shutdown-ritual-closing-open-loops-so-your-brain-can-actually-stop-working-2kke
 
 ---

@@ -1,31 +1,58 @@
 # Learning Insights
 
-_Generated on: 2026-12-31 08:46 UTC_
+_Generated on: 2027-01-01 08:59 UTC_
 
-## 2026 in a nut shell..
+## 2026: a year of building and what I'm taking into 2027
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: What a wonderful year it has been! Looking back, 2026 has been a year filled with lessons, growth, and experiences that have shaped me both professionally and personally. Professionally, 2026 gave me the opportunity t...
-- Link: https://dev.to/peprah12git/2026-in-a-nut-shell-1hj6
+- Summary: As a new year begins, I've been reflecting on the projects and technical questions that occupied much of my time in 2026. Native Linux application development, open-source distribution, agentic AI architecture and my...
+- Link: https://dev.to/tobagin/2026-a-year-of-building-and-what-im-taking-into-2027-4aec
 
 ---
 
-## Automated Sanitization of Structured JSON Logs in Python: Architecture, Trade-offs, and the NDJSON Throughput Wall
+## 2027 US Minimum Wage Dataset: 16 States Raised Jan 1, Plus Local City Overrides
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: On January 1, 2027, 16 U.S. states and dozens of cities and counties raised their minimum wages at midnight. If you build payroll, scheduling, restaurant POS, or HR tools, hardcoding one rate per state breaks fast onc...
+- Link: https://dev.to/wagehourengine/2027-us-minimum-wage-dataset-16-states-raised-jan-1-plus-local-city-overrides-1mn7
+
+---
+
+## An AI use policy for your business: the minimum you have to write down
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Let us start with the uncomfortable fact: AI is already being used in your business . Somebody pastes text into a chat to write it better, somebody summarises a long document, somebody translates an email. It happens...
+- Link: https://dev.to/guillermo_alejandroubeda/an-ai-use-policy-for-your-business-the-minimum-you-have-to-write-down-24h3
+
+---
+
+## Arrow Lambdas with map and filter in Nevaarize
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: The Limits and Trade-offs of Automated JSON Log Sanitization in Python: Hitting the Performance Wall on Large NDJSON Streams Securing log output in production is one of the highest-priority requirements in modern web...
-- Link: https://dev.to/toai/automated-sanitization-of-structured-json-logs-in-python-architecture-trade-offs-and-the-ndjson-4l9f
+- Summary: Writing a six-line while loop with an index variable, a temporary result array, and a push call just to filter even numbers out of a list feels heavy when your brain already knows the exact rule in one phrase. In v0.1...
+- Link: https://dev.to/gtkrshnaaa/arrow-lambdas-with-map-and-filter-in-nevaarize-57fe
 
 ---
 
-## Christmas presents from the freeCodeCamp community to help you crush it in 2027
+## Bypassing the GIL for Parallel Processing in Python
 
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En
-- Link: https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn Python parallel processing techniques that sidestep the GIL, from processes to NumPy, Cython, and ctypes, and speed up your CPU-bound code.
+- Link: https://realpython.com/python-parallel-processing/
+
+---
+
+## Create and Modify PDF Files in Python
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Use Python to create PDF files and modify them. You'll extract text, merge files, crop and rotate pages, encrypt documents, and build new PDFs.
+- Link: https://realpython.com/creating-modifying-pdf/
 
 ---
 
@@ -38,15 +65,6 @@ _Generated on: 2026-12-31 08:46 UTC_
 
 ---
 
-## How to Become a Design Engineer: A Beginner's Guide
-
-- Source: freeCodeCamp News
-- Category: Learning Article
-- Summary: I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be
-- Link: https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/
-
----
-
 ## How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard
 
 - Source: freeCodeCamp News
@@ -56,128 +74,110 @@ _Generated on: 2026-12-31 08:46 UTC_
 
 ---
 
-## How to Convert XML to JSON Without Uploading Your Data to a Server
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Working with XML and JSON is a common requirement when integrating APIs, maintaining legacy applications or debugging production issues. One concern with online conversion tools is uploading potentially sensitive data...
-- Link: https://dev.to/nishant_sharma_88/how-to-convert-xml-to-json-without-uploading-your-data-to-a-server-1267
-
----
-
-## How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx
+## How to Build a Spin the Wheel App with HTML, CSS, and JavaScript
 
 - Source: freeCodeCamp News
 - Category: Learning Article
-- Summary: A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d
-- Link: https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/
+- Summary: A spin-the-wheel picker is one of the most fun and practical front-end projects you can build. People use random wheels for classroom activities, giveaways, team standups, and everyday decisions like
+- Link: https://www.freecodecamp.org/news/build-a-spin-the-wheel-app-with-html-css-and-javascript/
 
 ---
 
-## Learn IP Address Concepts With Python's ipaddress Module
+## How to Integrate Local LLMs With Ollama and Python
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Inspect and manipulate IP addresses as Python objects with Python's ipaddress module, and learn the composition pattern behind its API.
-- Link: https://realpython.com/python-ipaddress-module/
+- Summary: Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency.
+- Link: https://realpython.com/ollama-python/
 
 ---
 
-## Make the Agent Test Its Own Ideas Before It Builds
+## How to Write to a File in Go and When to Use Each Approach
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways
+- Link: https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/
+
+---
+
+## How Wearables Detect Signs of Sleep Apnea Using Blood Oxygen and Breathing Rate
+
+- Source: freeCodeCamp News
+- Category: Learning Article
+- Summary: Sleep is often the one time in a day when your body can actually take a break. You lie down, close your eyes, and let the tiredness take over. Your breathing continues in the background and you probab
+- Link: https://www.freecodecamp.org/news/wearables-detect-sleep-apnea/
+
+---
+
+## I Changed My Availability, So Why Am I Still Scheduled? 3 Lessons for Builders
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Every engineering team has a few ideas saved for a quiet afternoon. The afternoon rarely comes. AI made writing code faster. It did not make deciding what to write any more rigorous — if anything, the first plausible...
-- Link: https://dev.to/bhaskar4006/make-the-agent-test-its-own-ideas-before-it-builds-al1
+- Summary: "I changed my availability. Why am I still on the schedule?" If you have ever built or supported anything that schedules people, you have probably heard some version of this. The change was saved, nothing crashed, and...
+- Link: https://dev.to/shaonshahnewaz/i-changed-my-availability-so-why-am-i-still-scheduled-3-lessons-for-builders-722
 
 ---
 
-## Master's in Information Technology Online: What You Study and Is It Worth It
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: An online master's in information technology is a postgraduate degree for people who plan, run, secure and improve the technology that organisations depend on, studied remotely so that you can keep working. A Master's...
-- Link: https://dev.to/oxfordedueu/masters-in-information-technology-online-what-you-study-and-is-it-worth-it-2eik
-
----
-
-## My checker approved a wrong function. The missing test was 65,538 numbers long
+## Microsoft MAI Cyber 2 Flash Finds 85.14% of Bugs at 11% of GPT-6 Cyber Cost, but Precision Stays Unpublished
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: When you rewrite a function, there is an obvious way to check the new version: run both on the same inputs and compare. I had a checker built on that idea. It approved a rewrite that was wrong. The real rewrite was in...
-- Link: https://dev.to/8syncdev/my-checker-approved-a-wrong-function-the-missing-test-was-65538-numbers-long-26bd
+- Summary: Microsoft put MAI Cyber 2 Flash inside MDASH, its AI vulnerability scanner, on 31 December 2026, and the headline number is a cost ratio, not a detection score. In Microsoft's internal MDASH evaluation, the model reco...
+- Link: https://dev.to/paullovelace/microsoft-mai-cyber-2-flash-finds-8514-of-bugs-at-11-of-gpt-6-cyber-cost-but-precision-stays-1n9e
 
 ---
 
-## My XDR Did Not Know Imperva Existed. So I Taught It to Block IPs.
+## Python's __all__: Packages, Modules, and Wildcard Imports
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how the Python __all__ variable controls wildcard imports, so you can choose which names your modules and packages expose as their public API.
+- Link: https://realpython.com/python-all-attribute/
+
+---
+
+## Reading and Writing Files Safely with stdlib io
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: A Cortex XDR playbook that blocks malicious IPs on Imperva WAF through the API. We built it so subsidiary teams could lose admin access without turning the central team into a manual blocking desk. The problem was the...
-- Link: https://dev.to/odigiedavididemudia/my-xdr-did-not-know-imperva-existed-so-i-taught-it-to-block-ips-19a3
+- Summary: Writing straight over an existing config file works smoothly on your laptop ninety-nine times out of a hundred. On the hundredth run, a script gets interrupted, a container runs out of disk space, or a process gets ki...
+- Link: https://dev.to/gtkrshnaaa/reading-and-writing-files-safely-with-stdlib-io-2p89
 
 ---
 
-## NumPy's max() and maximum(): Find Extreme Values in Arrays
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to use NumPy's max() and maximum() functions to find extreme values in arrays, handle missing data, and compare arrays with broadcasting.
-- Link: https://realpython.com/numpy-max-maximum/
-
----
-
-## Point72 SWE Intern Interview Guide
+## Small Online Income Experiments That Teach You What Actually Sells
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Point72 SWE Intern Interview Overview The Point72 Software Engineer Intern interview process evaluates candidates across coding ability, problem-solving skills, software engineering fundamentals, and communication. As...
-- Link: https://dev.to/__936f764e0b89ebfd5bd0/point72-swe-intern-interview-guide-109d
+- Summary: Most people who want extra income online start with a big question. They ask which idea will make serious money. That question sounds smart, but it often leads to months of reading and no real test. A smaller question...
+- Link: https://dev.to/muhammadjunaid/small-online-income-experiments-that-teach-you-what-actually-sells-2ddi
 
 ---
 
-## Python's assert: Debug and Test Your Code Like a Pro
+## Structs and Safe Map Lookups with m.get in Nevaarize
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Use Python's assert statement to document, debug, and test your code, and learn why you shouldn't rely on assertions to validate data in production.
-- Link: https://realpython.com/python-assert-statement/
-
----
-
-## Python's reduce(): From Functional to Pythonic Style
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how Python's reduce() works and how to use it effectively. You'll also explore modern, Pythonic tools that can replace it in your code.
-- Link: https://realpython.com/python-reduce-function/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Every dynamic script starts happily with a quick map literal. You toss a few keys into {"host": "127.0.0.1", "port": 8080} , pass it to a helper function, and keep moving. That works wonderfully right up until a key i...
+- Link: https://dev.to/gtkrshnaaa/structs-and-safe-map-lookups-with-mget-in-nevaarize-46fj
 
 ---
 
-## Quiz: Why Is It Important to Close Files in Python?
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Test your understanding of why closing files matters in Python, from file descriptors and open file limits to buffered writes and context managers.
-- Link: https://realpython.com/quizzes/why-close-file-python/
-
----
-
-## The client asked for 'one small addition' — here's the 5-line change order that keeps the price honest
+## WARN Act and Your Chainsaw After a Layoff Notice
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Scope creep rarely arrives as a big request. It arrives as a friendly message in the middle of the project — a slide added to the deck, a colour swapped after approval, a third location for the shoot, "can we also get...
-- Link: https://dev.to/isfhiphopster/the-client-asked-for-one-small-addition-heres-the-5-line-change-order-that-keeps-the-price-45k6
+- Summary: A chainsaw is one of the easiest tools to argue about on the way out of a job. It may live in your garage, ride in a company truck, or sit in a shop cage with three other saws that look almost identical. A WARN notice...
+- Link: https://dev.to/layoffatlas/warn-act-and-your-chainsaw-after-a-layoff-notice-1j5k
 
 ---
 
-## The End-of-Day Shutdown Ritual: Closing Open Loops So Your Brain Can Actually Stop Working
+## When Do You Use an Ellipsis in Python?
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Most knowledge workers do not end their workday. They abandon it. The laptop closes mid-thought, a half-written function sits in the editor, three browser tabs hold "things to check later," and the brain keeps chewing...
-- Link: https://dev.to/auranotch/the-end-of-day-shutdown-ritual-closing-open-loops-so-your-brain-can-actually-stop-working-2kke
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn when to use the Python ellipsis literal as a placeholder for unwritten code, in type hints for tuples and callables, and to slice NumPy arrays.
+- Link: https://realpython.com/python-ellipsis/
 
 ---

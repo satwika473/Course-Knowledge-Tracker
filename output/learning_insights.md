@@ -1,58 +1,49 @@
 # Learning Insights
 
-_Generated on: 2027-01-01 08:59 UTC_
+_Generated on: 2027-01-02 08:39 UTC_
 
-## 2026: a year of building and what I'm taking into 2027
-
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: As a new year begins, I've been reflecting on the projects and technical questions that occupied much of my time in 2026. Native Linux application development, open-source distribution, agentic AI architecture and my...
-- Link: https://dev.to/tobagin/2026-a-year-of-building-and-what-im-taking-into-2027-4aec
-
----
-
-## 2027 US Minimum Wage Dataset: 16 States Raised Jan 1, Plus Local City Overrides
+## Before You Accept a UAE Job Offer, Price the Gratuity Too
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: On January 1, 2027, 16 U.S. states and dozens of cities and counties raised their minimum wages at midnight. If you build payroll, scheduling, restaurant POS, or HR tools, hardcoding one rate per state breaks fast onc...
-- Link: https://dev.to/wagehourengine/2027-us-minimum-wage-dataset-16-states-raised-jan-1-plus-local-city-overrides-1mn7
+- Summary: A job offer is usually judged by one number: the monthly salary. In the UAE, that is only part of the package. Your end-of-service gratuity is deferred pay, and the way an offer splits basic salary from allowances can...
+- Link: https://dev.to/salarylark/before-you-accept-a-uae-job-offer-price-the-gratuity-too-2082
 
 ---
 
-## An AI use policy for your business: the minimum you have to write down
+## Build a Tic-Tac-Toe Game Engine With an AI Player in Python
 
-- Source: DEV Community
-- Category: Career Guidance
-- Summary: Let us start with the uncomfortable fact: AI is already being used in your business . Somebody pastes text into a chat to write it better, somebody summarises a long document, somebody translates an email. It happens...
-- Link: https://dev.to/guillermo_alejandroubeda/an-ai-use-policy-for-your-business-the-minimum-you-have-to-write-down-24h3
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Build a tic-tac-toe game engine with an unbeatable AI player in Python using the minimax algorithm, then add a console front end to play against it.
+- Link: https://realpython.com/tic-tac-toe-ai-python/
 
 ---
 
-## Arrow Lambdas with map and filter in Nevaarize
+## Comparing Delta and United in XBRL: refinery revenue, sale-leaseback gains, and two United entities
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: Writing a six-line while loop with an index variable, a temporary result array, and a push call just to filter even numbers out of a list feels heavy when your brain already knows the exact rule in one phrase. In v0.1...
-- Link: https://dev.to/gtkrshnaaa/arrow-lambdas-with-map-and-filter-in-nevaarize-57fe
+- Summary: Delta and United both reported substantial revenue growth for the quarter ended September 30, 2026. Delta's Q3 revenue rose 21.1% to $20,186 million, from $16,673 million a year earlier. United's rose 17.4% to $17,875...
+- Link: https://dev.to/shai_solomon_7ef3aea6e943/comparing-delta-and-united-in-xbrl-refinery-revenue-sale-leaseback-gains-and-two-united-entities-21nc
 
 ---
 
-## Bypassing the GIL for Parallel Processing in Python
+## Enterprise AI Gateways for Claude Code & Video APIs (2027)
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn Python parallel processing techniques that sidestep the GIL, from processes to NumPy, Cython, and ctypes, and speed up your CPU-bound code.
-- Link: https://realpython.com/python-parallel-processing/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Detong · HopBase Partner — I’m an independent HopBase partner and may earn a referral commission. I compared public documentation on 2027-01-02 and ran zero live paid benchmarks . The checks below are a proposed accep...
+- Link: https://dev.to/hopbase_ai/enterprise-ai-gateways-for-claude-code-video-apis-2027-d5d
 
 ---
 
-## Create and Modify PDF Files in Python
+## for all vibecoders something for the new yr
 
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Use Python to create PDF files and modify them. You'll extract text, merge files, crop and rotate pages, encrypt documents, and build new PDFs.
-- Link: https://realpython.com/creating-modifying-pdf/
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: State of vibecoding and why you should avoid the hype Phaustin Karani Phaustin Karani Phaustin Karani Follow Jan 2 State of vibecoding and why you should avoid the hype # ai # webdev # productivity # vibecoding Add Co...
+- Link: https://dev.to/karaniph/for-all-vibecoders-something-for-the-new-yr-543j
 
 ---
 
@@ -83,15 +74,6 @@ _Generated on: 2027-01-01 08:59 UTC_
 
 ---
 
-## How to Integrate Local LLMs With Ollama and Python
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how to integrate your Python projects with local models (LLMs) using Ollama for enhanced privacy and cost efficiency.
-- Link: https://realpython.com/ollama-python/
-
----
-
 ## How to Write to a File in Go and When to Use Each Approach
 
 - Source: freeCodeCamp News
@@ -110,74 +92,92 @@ _Generated on: 2027-01-01 08:59 UTC_
 
 ---
 
-## I Changed My Availability, So Why Am I Still Scheduled? 3 Lessons for Builders
+## KB vs MB: Handling 1000 vs 1024 in Upload Size Limits
 
 - Source: DEV Community
 - Category: Programming Tips
-- Summary: "I changed my availability. Why am I still on the schedule?" If you have ever built or supported anything that schedules people, you have probably heard some version of this. The change was saved, nothing crashed, and...
-- Link: https://dev.to/shaonshahnewaz/i-changed-my-availability-so-why-am-i-still-scheduled-3-lessons-for-builders-722
+- Summary: "Maximum file size 2 MB" sounds unambiguous until a user uploads a 2,050,000 byte file and your server rejects it even though Windows shows the file as 1.96 MB. The cause is the old 1000 vs 1024 question. Here is a sh...
+- Link: https://dev.to/resizekboffiical/kb-vs-mb-handling-1000-vs-1024-in-upload-size-limits-434i
 
 ---
 
-## Microsoft MAI Cyber 2 Flash Finds 85.14% of Bugs at 11% of GPT-6 Cyber Cost, but Precision Stays Unpublished
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Microsoft put MAI Cyber 2 Flash inside MDASH, its AI vulnerability scanner, on 31 December 2026, and the headline number is a cost ratio, not a detection score. In Microsoft's internal MDASH evaluation, the model reco...
-- Link: https://dev.to/paullovelace/microsoft-mai-cyber-2-flash-finds-8514-of-bugs-at-11-of-gpt-6-cyber-cost-but-precision-stays-1n9e
-
----
-
-## Python's __all__: Packages, Modules, and Wildcard Imports
-
-- Source: Real Python
-- Category: Developer Blog
-- Summary: Learn how the Python __all__ variable controls wildcard imports, so you can choose which names your modules and packages expose as their public API.
-- Link: https://realpython.com/python-all-attribute/
-
----
-
-## Reading and Writing Files Safely with stdlib io
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Writing straight over an existing config file works smoothly on your laptop ninety-nine times out of a hundred. On the hundredth run, a script gets interrupted, a container runs out of disk space, or a process gets ki...
-- Link: https://dev.to/gtkrshnaaa/reading-and-writing-files-safely-with-stdlib-io-2p89
-
----
-
-## Small Online Income Experiments That Teach You What Actually Sells
+## Late Client Payments Are Normal. A Cash Buffer Makes Them Boring.
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: Most people who want extra income online start with a big question. They ask which idea will make serious money. That question sounds smart, but it often leads to months of reading and no real test. A smaller question...
-- Link: https://dev.to/muhammadjunaid/small-online-income-experiments-that-teach-you-what-actually-sells-2ddi
+- Summary: Freelance income rarely arrives on a neat schedule. A client approves late. An invoice sits in a queue. A platform holds a payout for a few extra days. None of this means your business is failing. It means your cash f...
+- Link: https://dev.to/muhammadjunaid/late-client-payments-are-normal-a-cash-buffer-makes-them-boring-3cn6
 
 ---
 
-## Structs and Safe Map Lookups with m.get in Nevaarize
-
-- Source: DEV Community
-- Category: Programming Tips
-- Summary: Every dynamic script starts happily with a quick map literal. You toss a few keys into {"host": "127.0.0.1", "port": 8080} , pass it to a helper function, and keep moving. That works wonderfully right up until a key i...
-- Link: https://dev.to/gtkrshnaaa/structs-and-safe-map-lookups-with-mget-in-nevaarize-46fj
-
----
-
-## WARN Act and Your Chainsaw After a Layoff Notice
+## My first Medium story was about Flutter. Here is what 527 taught me
 
 - Source: DEV Community
 - Category: Career Guidance
-- Summary: A chainsaw is one of the easiest tools to argue about on the way out of a job. It may live in your garage, ride in a company truck, or sit in a shop cage with three other saws that look almost identical. A WARN notice...
-- Link: https://dev.to/layoffatlas/warn-act-and-your-chainsaw-after-a-layoff-notice-1j5k
+- Summary: On 17 June 2023 I published my first Medium story. It compared three ways to manage state in a Flutter app. Three months later I stopped writing, and for nine months I published nothing. This story is based on my own...
+- Link: https://dev.to/sebuzdugan/my-first-medium-story-was-about-flutter-here-is-what-527-taught-me-4p4c
 
 ---
 
-## When Do You Use an Ellipsis in Python?
+## One of these six lets you in on a single ID. Four demand two, and one has never published a list
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Nobody fails a certification exam in the car park. But people are turned away at the check-in desk every week, and almost always for the same reason: the identification they brought does not satisfy a rule they never...
+- Link: https://dev.to/exametics/one-of-these-six-lets-you-in-on-a-single-id-four-demand-two-and-one-has-never-published-a-list-14cm
+
+---
+
+## Python for Data Analysis: A Practical Guide
 
 - Source: Real Python
 - Category: Developer Blog
-- Summary: Learn when to use the Python ellipsis literal as a placeholder for unwritten code, in type hints for tuples and callables, and to slice NumPy arrays.
-- Link: https://realpython.com/python-ellipsis/
+- Summary: In this tutorial, you'll learn data analysis with Python by following a structured workflow with pandas, Matplotlib, and scikit-learn.
+- Link: https://realpython.com/python-for-data-analysis/
+
+---
+
+## Recording Field Data With No Signal
+
+- Source: DEV Community
+- Category: Programming Tips
+- Summary: Rivers do not come with good reception. Someone standing on a bank takes photos, fills in a form and presses save, and the phone may not reach a server for hours. The citizen-science apps I work on have to treat that...
+- Link: https://dev.to/sid110307/recording-field-data-with-no-signal-1nio
+
+---
+
+## SpaceX's New Grok 5 Model Takes On Anthropic and OpenAI
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Real Python's weekly AI news for December 26, 2026–January 1, 2027, explained in plain language: Grok 5, an AI Add-On Attack, and Encryption Advice.
+- Link: https://realpython.com/ai-news-weekly-2027-01-01/
+
+---
+
+## Stop guessing your freelance rate: a formulas-first profit calculator (free template)
+
+- Source: DEV Community
+- Category: Career Guidance
+- Summary: Most freelance rate advice is a one-liner: "divide your salary by 2,000 hours and add 30%." That ignores the two things that actually decide whether a project made money: unbillable work and costs you never invoice ....
+- Link: https://dev.to/bingyangliu/stop-guessing-your-freelance-rate-a-formulas-first-profit-calculator-free-template-dp4
+
+---
+
+## What Are Mixin Classes in Python?
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: Learn how to use Python mixin classes to write modular, reusable, and flexible code with practical examples and design tips.
+- Link: https://realpython.com/python-mixin/
+
+---
+
+## Why Is It Important to Close Files in Python?
+
+- Source: Real Python
+- Category: Developer Blog
+- Summary: See why it's important to close files in Python, what happens when you hit the open file limit, and how a crash can cost you unwritten data.
+- Link: https://realpython.com/why-close-file-python/
 
 ---
